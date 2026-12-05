@@ -1,1172 +1,208 @@
 [
   {
     "bookmaker": "betpawa",
-    "equipe_1": "Chelsea FC",
-    "equipe_2": "Liverpool FC",
+    "equipe_1": "CA Osasuna",
+    "equipe_2": "Elche CF",
     "1X2": {
-      "V1": "3.48",
-      "X": "3.88",
-      "V2": "1.98"
+      "V1": "2.0",
+      "X": "3.44",
+      "V2": "3.85"
     },
     "Total_2.5": {
-      "Plus de": "1.51",
-      "Moins de": "2.51"
+      "Plus de": "2.14",
+      "Moins de": "1.69"
     },
     "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
     "statut": "ok",
     "Totals": {
       "0.5": {
-        "Plus de": "1.01",
-        "Moins de": "14.41"
+        "Plus de": "1.06",
+        "Moins de": "8.57"
       },
       "1.5": {
-        "Plus de": "1.15",
-        "Moins de": "5.31"
+        "Plus de": "1.36",
+        "Moins de": "3.07"
       },
       "2.5": {
-        "Plus de": "1.51",
-        "Moins de": "2.51"
+        "Plus de": "2.14",
+        "Moins de": "1.69"
       },
       "3.5": {
-        "Plus de": "2.26",
-        "Moins de": "1.62"
+        "Plus de": "3.89",
+        "Moins de": "1.25"
       },
       "4.5": {
-        "Plus de": "3.91",
-        "Moins de": "1.24"
-      },
-      "5.5": {
-        "Plus de": "7.2",
-        "Moins de": "1.09"
+        "Plus de": "7.96",
+        "Moins de": "1.07"
       }
     },
-    "debut": "2026-12-05T12:30:00Z",
-    "competition": "Premier League",
-    "competition_id": "11965"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Racing Santander",
-    "equipe_2": "RC Deportivo de A Coruna",
-    "1X2": {
-      "V1": "2.32",
-      "X": "3.74",
-      "V2": "2.85"
-    },
-    "Total_2.5": {
-      "Plus de": "1.53",
-      "Moins de": "2.46"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.01",
-        "Moins de": "14.17"
-      },
-      "1.5": {
-        "Plus de": "1.15",
-        "Moins de": "5.21"
-      },
-      "2.5": {
-        "Plus de": "1.53",
-        "Moins de": "2.46"
-      },
-      "3.5": {
-        "Plus de": "2.3",
-        "Moins de": "1.6"
-      },
-      "4.5": {
-        "Plus de": "4.02",
-        "Moins de": "1.23"
-      },
-      "5.5": {
-        "Plus de": "7.46",
-        "Moins de": "1.08"
-      }
-    },
-    "debut": "2026-12-05T13:00:00Z",
+    "debut": "2026-12-06T13:00:00Z",
     "competition": "LaLiga",
     "competition_id": "12039"
   },
   {
     "bookmaker": "betpawa",
-    "equipe_1": "Bayer Leverkusen",
-    "equipe_2": "Borussia Monchengladbach",
+    "equipe_1": "Newcastle United",
+    "equipe_2": "Sunderland AFC",
     "1X2": {
-      "V1": "1.35",
-      "X": "6.03",
-      "V2": "7.1"
+      "V1": "1.81",
+      "X": "3.74",
+      "V2": "4.37"
     },
     "Total_2.5": {
-      "Plus de": "1.3",
-      "Moins de": "3.46"
+      "Plus de": "1.89",
+      "Moins de": "1.88"
     },
     "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "1.5": {
-        "Plus de": "1.08",
-        "Moins de": "7.63"
-      },
-      "2.5": {
-        "Plus de": "1.3",
-        "Moins de": "3.46"
-      },
-      "3.5": {
-        "Plus de": "1.77",
-        "Moins de": "2.02"
-      },
-      "4.5": {
-        "Plus de": "2.73",
-        "Moins de": "1.44"
-      },
-      "5.5": {
-        "Plus de": "4.64",
-        "Moins de": "1.18"
-      }
-    },
-    "debut": "2026-12-05T14:30:00Z",
-    "competition": "Bundesliga",
-    "competition_id": "12110"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "FC Augsburg",
-    "equipe_2": "1. FC Cologne",
-    "1X2": {
-      "V1": "1.98",
-      "X": "4.03",
-      "V2": "3.37"
-    },
-    "Total_2.5": {
-      "Plus de": "1.43",
-      "Moins de": "2.76"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "1.5": {
-        "Plus de": "1.12",
-        "Moins de": "5.99"
-      },
-      "2.5": {
-        "Plus de": "1.43",
-        "Moins de": "2.76"
-      },
-      "3.5": {
-        "Plus de": "2.07",
-        "Moins de": "1.73"
-      },
-      "4.5": {
-        "Plus de": "3.47",
-        "Moins de": "1.3"
-      },
-      "5.5": {
-        "Plus de": "6.24",
-        "Moins de": "1.11"
-      }
-    },
-    "debut": "2026-12-05T14:30:00Z",
-    "competition": "Bundesliga",
-    "competition_id": "12110"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Union Berlin",
-    "equipe_2": "Hamburger SV",
-    "1X2": {
-      "V1": "2.5",
-      "X": "3.39",
-      "V2": "2.82"
-    },
-    "Total_2.5": {
-      "Plus de": "1.81",
-      "Moins de": "1.97"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
     "statut": "ok",
     "Totals": {
       "0.5": {
         "Plus de": "1.04",
-        "Moins de": "10.6"
+        "Moins de": "10.15"
       },
       "1.5": {
-        "Plus de": "1.25",
-        "Moins de": "3.89"
+        "Plus de": "1.28",
+        "Moins de": "3.61"
       },
       "2.5": {
-        "Plus de": "1.81",
-        "Moins de": "1.97"
+        "Plus de": "1.89",
+        "Moins de": "1.88"
       },
       "3.5": {
-        "Plus de": "2.98",
-        "Moins de": "1.38"
-      },
-      "4.5": {
-        "Plus de": "5.74",
-        "Moins de": "1.13"
-      },
-      "5.5": {
-        "Plus de": "11.12",
-        "Moins de": "1.03"
-      }
-    },
-    "debut": "2026-12-05T14:30:00Z",
-    "competition": "Bundesliga",
-    "competition_id": "12110"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "SC Freiburg",
-    "equipe_2": "TSG Hoffenheim",
-    "1X2": {
-      "V1": "1.79",
-      "X": "4.08",
-      "V2": "4.07"
-    },
-    "Total_2.5": {
-      "Plus de": "1.52",
-      "Moins de": "2.48"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.01",
-        "Moins de": "14.37"
-      },
-      "1.5": {
-        "Plus de": "1.15",
-        "Moins de": "5.24"
-      },
-      "2.5": {
-        "Plus de": "1.52",
-        "Moins de": "2.48"
-      },
-      "3.5": {
-        "Plus de": "2.3",
-        "Moins de": "1.6"
-      },
-      "4.5": {
-        "Plus de": "3.98",
-        "Moins de": "1.24"
-      },
-      "5.5": {
-        "Plus de": "7.41",
-        "Moins de": "1.08"
-      }
-    },
-    "debut": "2026-12-05T14:30:00Z",
-    "competition": "Bundesliga",
-    "competition_id": "12110"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "RB Leipzig",
-    "equipe_2": "FSV Mainz",
-    "1X2": {
-      "V1": "1.52",
-      "X": "4.92",
-      "V2": "5.29"
-    },
-    "Total_2.5": {
-      "Plus de": "1.37",
-      "Moins de": "3.05"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "1.5": {
-        "Plus de": "1.1",
-        "Moins de": "6.7"
-      },
-      "2.5": {
-        "Plus de": "1.37",
-        "Moins de": "3.05"
-      },
-      "3.5": {
-        "Plus de": "1.92",
-        "Moins de": "1.85"
-      },
-      "4.5": {
-        "Plus de": "3.07",
-        "Moins de": "1.36"
-      },
-      "5.5": {
-        "Plus de": "5.43",
-        "Moins de": "1.14"
-      }
-    },
-    "debut": "2026-12-05T14:30:00Z",
-    "competition": "Bundesliga",
-    "competition_id": "12110"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "AFC Bournemouth",
-    "equipe_2": "Hull City",
-    "1X2": {
-      "V1": "1.36",
-      "X": "5.25",
-      "V2": "8.15"
-    },
-    "Total_2.5": {
-      "Plus de": "1.68",
-      "Moins de": "2.15"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.02",
-        "Moins de": "12.59"
-      },
-      "1.5": {
-        "Plus de": "1.21",
-        "Moins de": "4.27"
-      },
-      "2.5": {
-        "Plus de": "1.68",
-        "Moins de": "2.15"
-      },
-      "3.5": {
-        "Plus de": "2.73",
-        "Moins de": "1.44"
-      },
-      "4.5": {
-        "Plus de": "4.98",
-        "Moins de": "1.16"
-      },
-      "5.5": {
-        "Plus de": "9.8",
-        "Moins de": "1.04"
-      }
-    },
-    "debut": "2026-12-05T15:00:00Z",
-    "competition": "Premier League",
-    "competition_id": "11965"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Manchester United",
-    "equipe_2": "Coventry City",
-    "1X2": {
-      "V1": "1.57",
-      "X": "4.62",
-      "V2": "5.12"
-    },
-    "Total_2.5": {
-      "Plus de": "1.46",
-      "Moins de": "2.65"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "1.5": {
-        "Plus de": "1.13",
-        "Moins de": "5.68"
-      },
-      "2.5": {
-        "Plus de": "1.46",
-        "Moins de": "2.65"
-      },
-      "3.5": {
-        "Plus de": "2.16",
-        "Moins de": "1.68"
-      },
-      "4.5": {
-        "Plus de": "3.64",
-        "Moins de": "1.27"
-      },
-      "5.5": {
-        "Plus de": "6.69",
-        "Moins de": "1.1"
-      }
-    },
-    "debut": "2026-12-05T15:00:00Z",
-    "competition": "Premier League",
-    "competition_id": "11965"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Aston Villa",
-    "equipe_2": "Crystal Palace",
-    "1X2": {
-      "V1": "1.65",
-      "X": "4.18",
-      "V2": "4.9"
-    },
-    "Total_2.5": {
-      "Plus de": "1.62",
-      "Moins de": "2.26"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.02",
-        "Moins de": "12.9"
-      },
-      "1.5": {
-        "Plus de": "1.19",
-        "Moins de": "4.62"
-      },
-      "2.5": {
-        "Plus de": "1.62",
-        "Moins de": "2.26"
-      },
-      "3.5": {
-        "Plus de": "2.53",
-        "Moins de": "1.5"
-      },
-      "4.5": {
-        "Plus de": "4.58",
-        "Moins de": "1.19"
-      },
-      "5.5": {
-        "Plus de": "8.69",
-        "Moins de": "1.06"
-      }
-    },
-    "debut": "2026-12-05T15:00:00Z",
-    "competition": "Premier League",
-    "competition_id": "11965"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Leeds United",
-    "equipe_2": "Ipswich Town",
-    "1X2": {
-      "V1": "1.41",
-      "X": "4.95",
-      "V2": "7.31"
-    },
-    "Total_2.5": {
-      "Plus de": "1.7",
-      "Moins de": "2.11"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.02",
-        "Moins de": "12.31"
-      },
-      "1.5": {
-        "Plus de": "1.22",
-        "Moins de": "4.18"
-      },
-      "2.5": {
-        "Plus de": "1.7",
-        "Moins de": "2.11"
-      },
-      "3.5": {
-        "Plus de": "2.77",
-        "Moins de": "1.43"
-      },
-      "4.5": {
-        "Plus de": "5.12",
-        "Moins de": "1.16"
-      },
-      "5.5": {
-        "Plus de": "10.05",
-        "Moins de": "1.04"
-      }
-    },
-    "debut": "2026-12-05T15:00:00Z",
-    "competition": "Premier League",
-    "competition_id": "11965"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Rayo Vallecano",
-    "equipe_2": "Levante UD",
-    "1X2": {
-      "V1": "1.78",
-      "X": "3.93",
-      "V2": "4.27"
-    },
-    "Total_2.5": {
-      "Plus de": "1.64",
-      "Moins de": "2.23"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.02",
-        "Moins de": "12.59"
-      },
-      "1.5": {
-        "Plus de": "1.19",
-        "Moins de": "4.55"
-      },
-      "2.5": {
-        "Plus de": "1.64",
-        "Moins de": "2.23"
-      },
-      "3.5": {
-        "Plus de": "2.57",
-        "Moins de": "1.49"
-      },
-      "4.5": {
-        "Plus de": "4.69",
-        "Moins de": "1.18"
-      },
-      "5.5": {
-        "Plus de": "8.88",
-        "Moins de": "1.06"
-      }
-    },
-    "debut": "2026-12-05T15:15:00Z",
-    "competition": "LaLiga",
-    "competition_id": "12039"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Eintracht Frankfurt",
-    "equipe_2": "Werder Bremen",
-    "1X2": {
-      "V1": "2.08",
-      "X": "3.94",
-      "V2": "3.17"
-    },
-    "Total_2.5": {
-      "Plus de": "1.43",
-      "Moins de": "2.77"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "1.5": {
-        "Plus de": "1.12",
-        "Moins de": "6.06"
-      },
-      "2.5": {
-        "Plus de": "1.43",
-        "Moins de": "2.77"
-      },
-      "3.5": {
-        "Plus de": "2.06",
-        "Moins de": "1.74"
-      },
-      "4.5": {
-        "Plus de": "3.42",
-        "Moins de": "1.3"
-      },
-      "5.5": {
-        "Plus de": "6.12",
-        "Moins de": "1.12"
-      }
-    },
-    "debut": "2026-12-05T17:30:00Z",
-    "competition": "Bundesliga",
-    "competition_id": "12110"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Nottingham Forest",
-    "equipe_2": "Brighton & Hove Albion",
-    "1X2": {
-      "V1": "3.16",
-      "X": "3.35",
-      "V2": "2.3"
-    },
-    "Total_2.5": {
-      "Plus de": "1.98",
-      "Moins de": "1.8"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.05",
-        "Moins de": "9.35"
-      },
-      "1.5": {
-        "Plus de": "1.31",
-        "Moins de": "3.4"
-      },
-      "2.5": {
-        "Plus de": "1.98",
-        "Moins de": "1.8"
-      },
-      "3.5": {
-        "Plus de": "3.45",
-        "Moins de": "1.3"
-      },
-      "4.5": {
-        "Plus de": "6.91",
-        "Moins de": "1.09"
-      },
-      "5.5": {
-        "Plus de": "13.49",
-        "Moins de": "1.01"
-      }
-    },
-    "debut": "2026-12-05T17:30:00Z",
-    "competition": "Premier League",
-    "competition_id": "11965"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Villarreal CF",
-    "equipe_2": "Real Sociedad San Sebastian",
-    "1X2": {
-      "V1": "2.01",
-      "X": "4.06",
-      "V2": "3.26"
-    },
-    "Total_2.5": {
-      "Plus de": "1.4",
-      "Moins de": "2.89"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "1.5": {
-        "Plus de": "1.11",
-        "Moins de": "6.34"
-      },
-      "2.5": {
-        "Plus de": "1.4",
-        "Moins de": "2.89"
-      },
-      "3.5": {
-        "Plus de": "1.99",
-        "Moins de": "1.79"
-      },
-      "4.5": {
-        "Plus de": "3.27",
+        "Plus de": "3.23",
         "Moins de": "1.33"
       },
-      "5.5": {
-        "Plus de": "5.78",
-        "Moins de": "1.13"
-      }
-    },
-    "debut": "2026-12-05T17:30:00Z",
-    "competition": "LaLiga",
-    "competition_id": "12039"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Brentford FC",
-    "equipe_2": "Manchester City",
-    "1X2": {
-      "V1": "3.33",
-      "X": "3.93",
-      "V2": "2.02"
-    },
-    "Total_2.5": {
-      "Plus de": "1.49",
-      "Moins de": "2.59"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.01",
-        "Moins de": "14.81"
-      },
-      "1.5": {
-        "Plus de": "1.14",
-        "Moins de": "5.52"
-      },
-      "2.5": {
-        "Plus de": "1.49",
-        "Moins de": "2.59"
-      },
-      "3.5": {
-        "Plus de": "2.2",
-        "Moins de": "1.65"
-      },
       "4.5": {
-        "Plus de": "3.77",
-        "Moins de": "1.26"
+        "Plus de": "6.31",
+        "Moins de": "1.11"
       },
       "5.5": {
-        "Plus de": "6.91",
-        "Moins de": "1.09"
+        "Plus de": "12.43",
+        "Moins de": "1.02"
       }
     },
-    "debut": "2026-12-05T20:00:00Z",
+    "debut": "2026-12-06T14:00:00Z",
     "competition": "Premier League",
     "competition_id": "11965"
   },
   {
     "bookmaker": "betpawa",
-    "equipe_1": "FC Barcelona",
-    "equipe_2": "RC Celta de Vigo",
+    "equipe_1": "Everton FC",
+    "equipe_2": "Fulham FC",
     "1X2": {
-      "V1": "1.17",
-      "X": "8.07",
-      "V2": "14.45"
+      "V1": "2.38",
+      "X": "3.39",
+      "V2": "2.99"
     },
     "Total_2.5": {
-      "Plus de": "1.38",
-      "Moins de": "2.98"
+      "Plus de": "1.91",
+      "Moins de": "1.86"
     },
     "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
     "statut": "ok",
     "Totals": {
+      "0.5": {
+        "Plus de": "1.04",
+        "Moins de": "9.91"
+      },
       "1.5": {
-        "Plus de": "1.11",
-        "Moins de": "6.42"
+        "Plus de": "1.28",
+        "Moins de": "3.56"
       },
       "2.5": {
-        "Plus de": "1.38",
-        "Moins de": "2.98"
+        "Plus de": "1.91",
+        "Moins de": "1.86"
       },
       "3.5": {
-        "Plus de": "1.97",
-        "Moins de": "1.81"
+        "Plus de": "3.26",
+        "Moins de": "1.33"
       },
       "4.5": {
-        "Plus de": "3.2",
-        "Moins de": "1.34"
+        "Plus de": "6.4",
+        "Moins de": "1.11"
       },
       "5.5": {
-        "Plus de": "5.72",
-        "Moins de": "1.13"
+        "Plus de": "12.56",
+        "Moins de": "1.02"
       }
     },
-    "debut": "2026-12-05T20:00:00Z",
-    "competition": "LaLiga",
-    "competition_id": "12039"
+    "debut": "2026-12-06T14:00:00Z",
+    "competition": "Premier League",
+    "competition_id": "11965"
   },
   {
     "bookmaker": "betpawa",
-    "equipe_1": "Karlsruher SC",
-    "equipe_2": "Holstein Kiel",
+    "equipe_1": "Schalke 04",
+    "equipe_2": "Borussia Dortmund",
     "1X2": {
-      "V1": "2.83",
-      "X": "3.54",
-      "V2": "2.36"
+      "V1": "4.88",
+      "X": "4.28",
+      "V2": "1.64"
     },
     "Total_2.5": {
-      "Plus de": "1.63",
-      "Moins de": "2.19"
+      "Plus de": "1.58",
+      "Moins de": "2.35"
     },
     "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
     "statut": "ok",
     "Totals": {
       "0.5": {
         "Plus de": "1.01",
-        "Moins de": "12.31"
+        "Moins de": "13.66"
       },
       "1.5": {
-        "Plus de": "1.18",
-        "Moins de": "4.46"
+        "Plus de": "1.17",
+        "Moins de": "4.87"
       },
       "2.5": {
-        "Plus de": "1.63",
-        "Moins de": "2.19"
+        "Plus de": "1.58",
+        "Moins de": "2.35"
       },
       "3.5": {
-        "Plus de": "2.57",
-        "Moins de": "1.47"
+        "Plus de": "2.43",
+        "Moins de": "1.54"
       },
       "4.5": {
-        "Plus de": "4.7",
-        "Moins de": "1.17"
+        "Plus de": "4.3",
+        "Moins de": "1.21"
       },
       "5.5": {
-        "Plus de": "8.94",
-        "Moins de": "1.04"
+        "Plus de": "8.12",
+        "Moins de": "1.07"
       }
     },
-    "debut": "2026-12-05T12:00:00Z",
-    "competition": "2. Bundesliga",
-    "competition_id": "12091"
+    "debut": "2026-12-06T14:30:00Z",
+    "competition": "Bundesliga",
+    "competition_id": "12110"
   },
   {
     "bookmaker": "betpawa",
-    "equipe_1": "1 FC Nuremberg",
-    "equipe_2": "VfL Bochum",
+    "equipe_1": "Athletic Bilbao",
+    "equipe_2": "Real Madrid",
     "1X2": {
-      "V1": "2.07",
-      "X": "3.65",
-      "V2": "3.31"
-    },
-    "Total_2.5": {
-      "Plus de": "1.63",
-      "Moins de": "2.19"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.01",
-        "Moins de": "12.45"
-      },
-      "1.5": {
-        "Plus de": "1.18",
-        "Moins de": "4.5"
-      },
-      "2.5": {
-        "Plus de": "1.63",
-        "Moins de": "2.19"
-      },
-      "3.5": {
-        "Plus de": "2.56",
-        "Moins de": "1.47"
-      },
-      "4.5": {
-        "Plus de": "4.67",
-        "Moins de": "1.17"
-      },
-      "5.5": {
-        "Plus de": "8.93",
-        "Moins de": "1.04"
-      }
-    },
-    "debut": "2026-12-05T12:00:00Z",
-    "competition": "2. Bundesliga",
-    "competition_id": "12091"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "1 FC Kaiserslautern",
-    "equipe_2": "Greuther Furth",
-    "1X2": {
-      "V1": "1.89",
-      "X": "3.7",
-      "V2": "3.85"
-    },
-    "Total_2.5": {
-      "Plus de": "1.68",
-      "Moins de": "2.11"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.01",
-        "Moins de": "11.82"
-      },
-      "1.5": {
-        "Plus de": "1.2",
-        "Moins de": "4.25"
-      },
-      "2.5": {
-        "Plus de": "1.68",
-        "Moins de": "2.11"
-      },
-      "3.5": {
-        "Plus de": "2.68",
-        "Moins de": "1.44"
-      },
-      "4.5": {
-        "Plus de": "4.99",
-        "Moins de": "1.15"
-      },
-      "5.5": {
-        "Plus de": "9.56",
-        "Moins de": "1.04"
-      }
-    },
-    "debut": "2026-12-05T12:00:00Z",
-    "competition": "2. Bundesliga",
-    "competition_id": "12091"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Al Hikma",
-    "equipe_2": "Al Akhaa Al Ahli",
-    "1X2": {
-      "V1": "2.04",
-      "X": "3.21",
-      "V2": "3.35"
-    },
-    "Total_2.5": {
-      "Plus de": "1.92",
-      "Moins de": "1.73"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.02",
-        "Moins de": "8.11"
-      },
-      "1.5": {
-        "Plus de": "1.27",
-        "Moins de": "3.18"
-      },
-      "2.5": {
-        "Plus de": "1.92",
-        "Moins de": "1.73"
-      },
-      "3.5": {
-        "Plus de": "3.29",
-        "Moins de": "1.26"
-      },
-      "4.5": {
-        "Plus de": "6.36",
-        "Moins de": "1.06"
-      }
-    },
-    "debut": "2026-12-05T12:15:00Z",
-    "competition": "Premier League",
-    "competition_id": "12069"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Rodina Moscow",
-    "equipe_2": "CSKA Moscow",
-    "1X2": {
-      "V1": "3.97",
-      "X": "4.2",
-      "V2": "1.75"
-    },
-    "Total_2.5": {
-      "Plus de": "1.47",
-      "Moins de": "2.55"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "1.5": {
-        "Plus de": "1.13",
-        "Moins de": "5.42"
-      },
-      "2.5": {
-        "Plus de": "1.47",
-        "Moins de": "2.55"
-      },
-      "3.5": {
-        "Plus de": "2.19",
-        "Moins de": "1.63"
-      },
-      "4.5": {
-        "Plus de": "3.75",
-        "Moins de": "1.25"
-      },
-      "5.5": {
-        "Plus de": "6.91",
-        "Moins de": "1.08"
-      }
-    },
-    "debut": "2026-12-05T12:15:00Z",
-    "competition": "Premier League",
-    "competition_id": "12563"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Muranga Seal",
-    "equipe_2": "Shabana FC",
-    "1X2": {
-      "V1": "2.51",
-      "X": "2.85",
-      "V2": "2.7"
-    },
-    "Total_2.5": {
-      "Plus de": "2.59",
-      "Moins de": "1.4"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "1.5": {
-        "Plus de": "1.52",
-        "Moins de": "2.26"
-      },
-      "2.5": {
-        "Plus de": "2.59",
-        "Moins de": "1.4"
-      }
-    },
-    "debut": "2026-12-05T12:30:00Z",
-    "competition": "Premier League",
-    "competition_id": "12068"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Llandudno FC",
-    "equipe_2": "Cambrian United",
-    "1X2": {
-      "V1": "2.03",
-      "X": "3.67",
-      "V2": "3.19"
-    },
-    "Total_2.5": {
-      "Plus de": "1.56",
-      "Moins de": "2.29"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.01",
-        "Moins de": "10.81"
-      },
-      "1.5": {
-        "Plus de": "1.16",
-        "Moins de": "4.62"
-      },
-      "2.5": {
-        "Plus de": "1.56",
-        "Moins de": "2.29"
-      },
-      "3.5": {
-        "Plus de": "2.39",
-        "Moins de": "1.51"
-      },
-      "4.5": {
-        "Plus de": "4.4",
-        "Moins de": "1.17"
-      },
-      "5.5": {
-        "Plus de": "7.44",
-        "Moins de": "1.06"
-      }
-    },
-    "debut": "2026-12-05T12:30:00Z",
-    "competition": "Premier League",
-    "competition_id": "12342"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Watford FC",
-    "equipe_2": "Millwall FC",
-    "1X2": {
-      "V1": "3.17",
-      "X": "3.47",
-      "V2": "2.24"
-    },
-    "Total_2.5": {
-      "Plus de": "1.79",
-      "Moins de": "1.99"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.03",
-        "Moins de": "10.9"
-      },
-      "1.5": {
-        "Plus de": "1.24",
-        "Moins de": "3.95"
-      },
-      "2.5": {
-        "Plus de": "1.79",
-        "Moins de": "1.99"
-      },
-      "3.5": {
-        "Plus de": "2.94",
-        "Moins de": "1.39"
-      },
-      "4.5": {
-        "Plus de": "5.65",
-        "Moins de": "1.13"
-      },
-      "5.5": {
-        "Plus de": "10.91",
-        "Moins de": "1.03"
-      }
-    },
-    "debut": "2026-12-05T12:30:00Z",
-    "competition": "Championship",
-    "competition_id": "12101"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Bolton Wanderers",
-    "equipe_2": "Blackburn Rovers",
-    "1X2": {
-      "V1": "2.25",
-      "X": "3.57",
-      "V2": "3.08"
-    },
-    "Total_2.5": {
-      "Plus de": "1.7",
-      "Moins de": "2.13"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.02",
-        "Moins de": "11.92"
-      },
-      "1.5": {
-        "Plus de": "1.21",
-        "Moins de": "4.3"
-      },
-      "2.5": {
-        "Plus de": "1.7",
-        "Moins de": "2.13"
-      },
-      "3.5": {
-        "Plus de": "2.7",
-        "Moins de": "1.45"
-      },
-      "4.5": {
-        "Plus de": "5.04",
-        "Moins de": "1.16"
-      },
-      "5.5": {
-        "Plus de": "9.58",
-        "Moins de": "1.05"
-      }
-    },
-    "debut": "2026-12-05T12:30:00Z",
-    "competition": "Championship",
-    "competition_id": "12101"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Middlesbrough FC",
-    "equipe_2": "Derby County",
-    "1X2": {
-      "V1": "1.24",
-      "X": "6.66",
-      "V2": "10.53"
+      "V1": "5.35",
+      "X": "4.79",
+      "V2": "1.53"
     },
     "Total_2.5": {
       "Plus de": "1.44",
-      "Moins de": "2.73"
+      "Moins de": "2.72"
     },
     "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
     "statut": "ok",
     "Totals": {
       "1.5": {
         "Plus de": "1.13",
-        "Moins de": "5.78"
+        "Moins de": "5.8"
       },
       "2.5": {
         "Plus de": "1.44",
-        "Moins de": "2.73"
+        "Moins de": "2.72"
       },
       "3.5": {
         "Plus de": "2.12",
@@ -1177,1153 +213,159 @@
         "Moins de": "1.29"
       },
       "5.5": {
-        "Plus de": "6.45",
-        "Moins de": "1.1"
+        "Plus de": "6.43",
+        "Moins de": "1.11"
       }
     },
-    "debut": "2026-12-05T12:30:00Z",
-    "competition": "Championship",
-    "competition_id": "12101"
+    "debut": "2026-12-06T15:15:00Z",
+    "competition": "LaLiga",
+    "competition_id": "12039"
   },
   {
     "bookmaker": "betpawa",
-    "equipe_1": "Bristol City",
-    "equipe_2": "Swansea City",
+    "equipe_1": "Tottenham Hotspur",
+    "equipe_2": "Arsenal FC",
     "1X2": {
-      "V1": "2.6",
-      "X": "3.5",
-      "V2": "2.64"
+      "V1": "3.91",
+      "X": "3.54",
+      "V2": "1.95"
     },
     "Total_2.5": {
-      "Plus de": "1.81",
-      "Moins de": "1.97"
+      "Plus de": "1.87",
+      "Moins de": "1.9"
     },
     "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
     "statut": "ok",
     "Totals": {
       "0.5": {
-        "Plus de": "1.03",
-        "Moins de": "10.82"
+        "Plus de": "1.04",
+        "Moins de": "10.15"
       },
       "1.5": {
-        "Plus de": "1.25",
-        "Moins de": "3.86"
+        "Plus de": "1.27",
+        "Moins de": "3.68"
       },
       "2.5": {
-        "Plus de": "1.81",
-        "Moins de": "1.97"
+        "Plus de": "1.87",
+        "Moins de": "1.9"
       },
       "3.5": {
+        "Plus de": "3.16",
+        "Moins de": "1.34"
+      },
+      "4.5": {
+        "Plus de": "6.14",
+        "Moins de": "1.11"
+      },
+      "5.5": {
+        "Plus de": "12.05",
+        "Moins de": "1.02"
+      }
+    },
+    "debut": "2026-12-06T16:30:00Z",
+    "competition": "Premier League",
+    "competition_id": "11965"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "SV 07 Elversberg",
+    "equipe_2": "VfB Stuttgart",
+    "1X2": {
+      "V1": "3.57",
+      "X": "4.27",
+      "V2": "1.87"
+    },
+    "Total_2.5": {
+      "Plus de": "1.35",
+      "Moins de": "3.11"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "1.5": {
+        "Plus de": "1.09",
+        "Moins de": "6.94"
+      },
+      "2.5": {
+        "Plus de": "1.35",
+        "Moins de": "3.11"
+      },
+      "3.5": {
+        "Plus de": "1.89",
+        "Moins de": "1.89"
+      },
+      "4.5": {
         "Plus de": "3.01",
         "Moins de": "1.37"
       },
-      "4.5": {
-        "Plus de": "5.77",
-        "Moins de": "1.13"
-      },
       "5.5": {
-        "Plus de": "11.23",
-        "Moins de": "1.03"
-      }
-    },
-    "debut": "2026-12-05T12:30:00Z",
-    "competition": "Championship",
-    "competition_id": "12101"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "ES Hammam Sousse",
-    "equipe_2": "ES Sahel",
-    "1X2": {
-      "V1": "3.25",
-      "X": "2.82",
-      "V2": "2.34"
-    },
-    "Total_2.5": {
-      "Plus de": "2.75",
-      "Moins de": "1.4"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.11",
-        "Moins de": "5.68"
-      },
-      "1.5": {
-        "Plus de": "1.55",
-        "Moins de": "2.29"
-      },
-      "2.5": {
-        "Plus de": "2.75",
-        "Moins de": "1.4"
-      },
-      "3.5": {
-        "Plus de": "5.47",
-        "Moins de": "1.11"
-      },
-      "4.5": {
-        "Plus de": "10.81",
-        "Moins de": "1.01"
-      }
-    },
-    "debut": "2026-12-05T13:00:00Z",
-    "competition": "Ligue 1",
-    "competition_id": "12000"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Maccabi Tel Aviv FC",
-    "equipe_2": "Ironi Tiberias",
-    "1X2": {
-      "V1": "1.09",
-      "X": "9.63",
-      "V2": "17.34"
-    },
-    "Total_2.5": {
-      "Plus de": "1.23",
-      "Moins de": "3.72"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "1.5": {
-        "Plus de": "1.05",
-        "Moins de": "7.85"
-      },
-      "2.5": {
-        "Plus de": "1.23",
-        "Moins de": "3.72"
-      },
-      "3.5": {
-        "Plus de": "1.63",
-        "Moins de": "2.14"
-      },
-      "4.5": {
-        "Plus de": "2.41",
-        "Moins de": "1.5"
-      },
-      "5.5": {
-        "Plus de": "3.91",
-        "Moins de": "1.21"
-      },
-      "6.5": {
-        "Plus de": "6.65",
-        "Moins de": "1.08"
-      }
-    },
-    "debut": "2026-12-05T13:00:00Z",
-    "competition": "Premier League",
-    "competition_id": "12164"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Real Sociedad San Sebastian B",
-    "equipe_2": "CD Leganes",
-    "1X2": {
-      "V1": "2.26",
-      "X": "3.45",
-      "V2": "3.06"
-    },
-    "Total_2.5": {
-      "Plus de": "1.75",
-      "Moins de": "2.0"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.02",
-        "Moins de": "11.0"
-      },
-      "1.5": {
-        "Plus de": "1.22",
-        "Moins de": "3.98"
-      },
-      "2.5": {
-        "Plus de": "1.75",
-        "Moins de": "2.0"
-      },
-      "3.5": {
-        "Plus de": "2.86",
-        "Moins de": "1.39"
-      },
-      "4.5": {
-        "Plus de": "5.44",
-        "Moins de": "1.13"
-      },
-      "5.5": {
-        "Plus de": "10.43",
-        "Moins de": "1.03"
-      }
-    },
-    "debut": "2026-12-05T13:00:00Z",
-    "competition": "LaLiga 2",
-    "competition_id": "12142"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Orlando Pirates FC",
-    "equipe_2": "Rs Berkane",
-    "1X2": {
-      "V1": "1.88",
-      "X": "3.11",
-      "V2": "4.21"
-    },
-    "Total_2.5": {
-      "Plus de": "2.65",
-      "Moins de": "1.42"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.09",
-        "Moins de": "6.05"
-      },
-      "1.5": {
-        "Plus de": "1.52",
-        "Moins de": "2.36"
-      },
-      "2.5": {
-        "Plus de": "2.65",
-        "Moins de": "1.42"
-      },
-      "3.5": {
-        "Plus de": "5.11",
-        "Moins de": "1.13"
-      },
-      "4.5": {
-        "Plus de": "9.83",
-        "Moins de": "1.02"
-      }
-    },
-    "debut": "2026-12-05T13:00:00Z",
-    "competition": "Ligue des Champions CAF",
-    "competition_id": "12743"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Bahir Dar Kenema FC",
-    "equipe_2": "Ethiopia Nigd Bank",
-    "1X2": {
-      "V1": "2.51",
-      "X": "2.56",
-      "V2": "3.02"
-    },
-    "Total_2.5": {
-      "Plus de": null,
-      "Moins de": null
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "1.5": {
-        "Plus de": "1.66",
-        "Moins de": "2.01"
-      }
-    },
-    "debut": "2026-12-05T13:00:00Z",
-    "competition": "Premier League",
-    "competition_id": "12747"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "AC Monza",
-    "equipe_2": "Como 1907",
-    "1X2": {
-      "V1": "6.36",
-      "X": "5.01",
-      "V2": "1.44"
-    },
-    "Total_2.5": {
-      "Plus de": "1.49",
-      "Moins de": "2.56"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.01",
-        "Moins de": "15.01"
-      },
-      "1.5": {
-        "Plus de": "1.14",
-        "Moins de": "5.38"
-      },
-      "2.5": {
-        "Plus de": "1.49",
-        "Moins de": "2.56"
-      },
-      "3.5": {
-        "Plus de": "2.24",
-        "Moins de": "1.63"
-      },
-      "4.5": {
-        "Plus de": "3.81",
-        "Moins de": "1.25"
-      },
-      "5.5": {
-        "Plus de": "7.09",
-        "Moins de": "1.09"
-      }
-    },
-    "debut": "2026-12-05T14:00:00Z",
-    "competition": "Serie A",
-    "competition_id": "12097"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Treowen Stars",
-    "equipe_2": "Llanelli Town",
-    "1X2": {
-      "V1": "1.13",
-      "X": "7.58",
-      "V2": "12.32"
-    },
-    "Total_2.5": {
-      "Plus de": "1.18",
-      "Moins de": "4.08"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "1.5": {
-        "Plus de": "1.06",
-        "Moins de": "6.98"
-      },
-      "2.5": {
-        "Plus de": "1.18",
-        "Moins de": "4.08"
-      },
-      "3.5": {
-        "Plus de": "1.59",
-        "Moins de": "2.17"
-      },
-      "4.5": {
-        "Plus de": "2.37",
-        "Moins de": "1.5"
-      },
-      "5.5": {
-        "Plus de": "3.85",
-        "Moins de": "1.2"
-      },
-      "6.5": {
-        "Plus de": "5.8",
-        "Moins de": "1.09"
-      }
-    },
-    "debut": "2026-12-05T14:00:00Z",
-    "competition": "Cymru Championship South",
-    "competition_id": "12581"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Hibernians FC Paola",
-    "equipe_2": "Hamrun Spartans FC",
-    "1X2": {
-      "V1": "3.62",
-      "X": "3.48",
-      "V2": "1.9"
-    },
-    "Total_2.5": {
-      "Plus de": "1.82",
-      "Moins de": "1.88"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.03",
-        "Moins de": "9.22"
-      },
-      "1.5": {
-        "Plus de": "1.25",
-        "Moins de": "3.59"
-      },
-      "2.5": {
-        "Plus de": "1.82",
-        "Moins de": "1.88"
-      },
-      "3.5": {
-        "Plus de": "3.04",
-        "Moins de": "1.33"
-      },
-      "4.5": {
-        "Plus de": "5.68",
-        "Moins de": "1.11"
-      },
-      "5.5": {
-        "Plus de": "9.83",
-        "Moins de": "1.02"
-      }
-    },
-    "debut": "2026-12-05T14:00:00Z",
-    "competition": "Premier League",
-    "competition_id": "12336"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Sua Flamingoes",
-    "equipe_2": "Mochudi Centre Chiefs",
-    "1X2": {
-      "V1": "2.79",
-      "X": "2.75",
-      "V2": "2.51"
-    },
-    "Total_2.5": {
-      "Plus de": "2.56",
-      "Moins de": "1.41"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "1.5": {
-        "Plus de": "1.48",
-        "Moins de": "2.35"
-      },
-      "2.5": {
-        "Plus de": "2.56",
-        "Moins de": "1.41"
-      }
-    },
-    "debut": "2026-12-05T14:00:00Z",
-    "competition": "Premier League",
-    "competition_id": "12290"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Mold Alexandra FC",
-    "equipe_2": "Ruthin Town",
-    "1X2": {
-      "V1": "1.37",
-      "X": "4.81",
-      "V2": "6.25"
-    },
-    "Total_2.5": {
-      "Plus de": "1.38",
-      "Moins de": "2.75"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.01",
-        "Moins de": "9.8"
-      },
-      "1.5": {
-        "Plus de": "1.09",
-        "Moins de": "5.67"
-      },
-      "2.5": {
-        "Plus de": "1.38",
-        "Moins de": "2.75"
-      },
-      "3.5": {
-        "Plus de": "2.05",
-        "Moins de": "1.66"
-      },
-      "4.5": {
-        "Plus de": "3.21",
-        "Moins de": "1.28"
-      },
-      "5.5": {
-        "Plus de": "5.4",
-        "Moins de": "1.1"
-      }
-    },
-    "debut": "2026-12-05T14:00:00Z",
-    "competition": "Cymru Championship, North",
-    "competition_id": "12518"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "FC Ararat-Armenia",
-    "equipe_2": "FC Pyunik Yerevan",
-    "1X2": {
-      "V1": "2.32",
-      "X": "3.24",
-      "V2": "2.85"
-    },
-    "Total_2.5": {
-      "Plus de": "1.93",
-      "Moins de": "1.78"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.04",
-        "Moins de": "8.44"
-      },
-      "1.5": {
-        "Plus de": "1.29",
-        "Moins de": "3.29"
-      },
-      "2.5": {
-        "Plus de": "1.93",
-        "Moins de": "1.78"
-      },
-      "3.5": {
-        "Plus de": "3.29",
-        "Moins de": "1.29"
-      },
-      "4.5": {
-        "Plus de": "6.26",
-        "Moins de": "1.09"
-      },
-      "5.5": {
-        "Plus de": "10.81",
-        "Moins de": "1.01"
-      }
-    },
-    "debut": "2026-12-05T14:00:00Z",
-    "competition": "Premier League",
-    "competition_id": "12833"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Iceland Femmes",
-    "equipe_2": "Portugal Femmes",
-    "1X2": {
-      "V1": "3.25",
-      "X": "3.3",
-      "V2": "2.05"
-    },
-    "Total_2.5": {
-      "Plus de": "1.95",
-      "Moins de": "1.73"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.05",
-        "Moins de": "7.2"
-      },
-      "1.5": {
-        "Plus de": "1.31",
-        "Moins de": "3.1"
-      },
-      "2.5": {
-        "Plus de": "1.95",
-        "Moins de": "1.73"
-      },
-      "3.5": {
-        "Plus de": "3.3",
-        "Moins de": "1.27"
-      },
-      "4.5": {
-        "Plus de": "6.0",
-        "Moins de": "1.09"
-      },
-      "5.5": {
-        "Plus de": "9.2",
-        "Moins de": "1.02"
-      }
-    },
-    "debut": "2026-12-05T14:00:00Z",
-    "competition": "FIFA World Cup, Women, Qualification, UEFA",
-    "competition_id": "408196"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Rathfriland Rangers",
-    "equipe_2": "Newington FC",
-    "1X2": {
-      "V1": "4.7",
-      "X": "4.3",
-      "V2": "1.53"
-    },
-    "Total_2.5": {
-      "Plus de": "1.41",
-      "Moins de": "2.57"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "1.5": {
-        "Plus de": "1.11",
-        "Moins de": "4.97"
-      },
-      "2.5": {
-        "Plus de": "1.41",
-        "Moins de": "2.57"
-      },
-      "3.5": {
-        "Plus de": "2.02",
-        "Moins de": "1.65"
-      },
-      "4.5": {
-        "Plus de": "3.27",
-        "Moins de": "1.26"
-      },
-      "5.5": {
-        "Plus de": "5.37",
-        "Moins de": "1.09"
-      }
-    },
-    "debut": "2026-12-05T14:00:00Z",
-    "competition": "Championship",
-    "competition_id": "12413"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Al Shabab Kuwait",
-    "equipe_2": "Kuwait SC",
-    "1X2": {
-      "V1": "19.13",
-      "X": "9.57",
-      "V2": "1.07"
-    },
-    "Total_2.5": {
-      "Plus de": "1.3",
-      "Moins de": "3.19"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "1.5": {
-        "Plus de": "1.08",
-        "Moins de": "6.65"
-      },
-      "2.5": {
-        "Plus de": "1.3",
-        "Moins de": "3.19"
-      },
-      "3.5": {
-        "Plus de": "1.81",
-        "Moins de": "1.9"
-      },
-      "4.5": {
-        "Plus de": "2.8",
-        "Moins de": "1.38"
-      },
-      "5.5": {
-        "Plus de": "4.72",
+        "Plus de": "5.25",
         "Moins de": "1.15"
       }
     },
-    "debut": "2026-12-05T14:20:00Z",
-    "competition": "Premier League",
-    "competition_id": "12695"
+    "debut": "2026-12-06T16:30:00Z",
+    "competition": "Bundesliga",
+    "competition_id": "12110"
   },
   {
     "bookmaker": "betpawa",
-    "equipe_1": "FK Zenit Saint Petersburg",
-    "equipe_2": "FC Baltika Kaliningrad",
+    "equipe_1": "Getafe CF",
+    "equipe_2": "Valencia CF",
     "1X2": {
-      "V1": "1.45",
-      "X": "4.38",
-      "V2": "7.01"
+      "V1": "2.66",
+      "X": "2.92",
+      "V2": "3.01"
     },
     "Total_2.5": {
-      "Plus de": "1.94",
-      "Moins de": "1.8"
+      "Plus de": "2.79",
+      "Moins de": "1.43"
     },
     "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
     "statut": "ok",
     "Totals": {
       "0.5": {
-        "Plus de": "1.03",
-        "Moins de": "9.8"
+        "Plus de": "1.12",
+        "Moins de": "6.09"
       },
       "1.5": {
-        "Plus de": "1.29",
-        "Moins de": "3.37"
+        "Plus de": "1.57",
+        "Moins de": "2.37"
       },
       "2.5": {
-        "Plus de": "1.94",
-        "Moins de": "1.8"
-      },
-      "3.5": {
-        "Plus de": "3.42",
-        "Moins de": "1.29"
-      },
-      "4.5": {
-        "Plus de": "6.73",
-        "Moins de": "1.09"
-      }
-    },
-    "debut": "2026-12-05T14:30:00Z",
-    "competition": "Premier League",
-    "competition_id": "12563"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Portsmouth FC",
-    "equipe_2": "West Bromwich Albion",
-    "1X2": {
-      "V1": "3.34",
-      "X": "3.35",
-      "V2": "2.21"
-    },
-    "Total_2.5": {
-      "Plus de": "2.11",
-      "Moins de": "1.71"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.06",
-        "Moins de": "8.63"
-      },
-      "1.5": {
-        "Plus de": "1.35",
-        "Moins de": "3.12"
-      },
-      "2.5": {
-        "Plus de": "2.11",
-        "Moins de": "1.71"
-      },
-      "3.5": {
-        "Plus de": "3.81",
-        "Moins de": "1.25"
-      },
-      "4.5": {
-        "Plus de": "7.82",
-        "Moins de": "1.07"
-      },
-      "5.5": {
-        "Plus de": "15.02",
-        "Moins de": "1.01"
-      }
-    },
-    "debut": "2026-12-05T15:00:00Z",
-    "competition": "Championship",
-    "competition_id": "12101"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Charlton Athletic",
-    "equipe_2": "Birmingham City",
-    "1X2": {
-      "V1": "3.73",
-      "X": "3.67",
-      "V2": "1.96"
-    },
-    "Total_2.5": {
-      "Plus de": "1.79",
-      "Moins de": "2.0"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.03",
-        "Moins de": "11.1"
-      },
-      "1.5": {
-        "Plus de": "1.24",
-        "Moins de": "3.95"
-      },
-      "2.5": {
-        "Plus de": "1.79",
-        "Moins de": "2.0"
-      },
-      "3.5": {
-        "Plus de": "2.93",
-        "Moins de": "1.39"
-      },
-      "4.5": {
-        "Plus de": "5.58",
-        "Moins de": "1.14"
-      },
-      "5.5": {
-        "Plus de": "10.91",
-        "Moins de": "1.03"
-      }
-    },
-    "debut": "2026-12-05T15:00:00Z",
-    "competition": "Championship",
-    "competition_id": "12101"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Stoke City",
-    "equipe_2": "Queens Park Rangers",
-    "1X2": {
-      "V1": "2.71",
-      "X": "3.11",
-      "V2": "2.78"
-    },
-    "Total_2.5": {
-      "Plus de": "2.17",
-      "Moins de": "1.67"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.07",
-        "Moins de": "8.11"
-      },
-      "1.5": {
-        "Plus de": "1.36",
-        "Moins de": "3.06"
-      },
-      "2.5": {
-        "Plus de": "2.17",
-        "Moins de": "1.67"
-      },
-      "3.5": {
-        "Plus de": "3.91",
-        "Moins de": "1.24"
-      },
-      "4.5": {
-        "Plus de": "8.12",
-        "Moins de": "1.07"
-      }
-    },
-    "debut": "2026-12-05T15:00:00Z",
-    "competition": "Championship",
-    "competition_id": "12101"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Partick Thistle FC",
-    "equipe_2": "Dunfermline Athletic FC",
-    "1X2": {
-      "V1": "2.12",
-      "X": "3.45",
-      "V2": "3.35"
-    },
-    "Total_2.5": {
-      "Plus de": "2.03",
-      "Moins de": "1.73"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.04",
-        "Moins de": "9.19"
-      },
-      "1.5": {
-        "Plus de": "1.33",
-        "Moins de": "3.15"
-      },
-      "2.5": {
-        "Plus de": "2.03",
-        "Moins de": "1.73"
-      },
-      "3.5": {
-        "Plus de": "3.45",
-        "Moins de": "1.28"
-      },
-      "4.5": {
-        "Plus de": "7.37",
-        "Moins de": "1.07"
-      }
-    },
-    "debut": "2026-12-05T15:00:00Z",
-    "competition": "Championship",
-    "competition_id": "12282"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Stenhousemuir FC",
-    "equipe_2": "Ayr United FC",
-    "1X2": {
-      "V1": "2.71",
-      "X": "3.16",
-      "V2": "2.67"
-    },
-    "Total_2.5": {
-      "Plus de": "2.21",
-      "Moins de": "1.62"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.06",
-        "Moins de": "8.15"
-      },
-      "1.5": {
-        "Plus de": "1.38",
-        "Moins de": "2.9"
-      },
-      "2.5": {
-        "Plus de": "2.21",
-        "Moins de": "1.62"
-      },
-      "3.5": {
-        "Plus de": "4.15",
-        "Moins de": "1.21"
-      },
-      "4.5": {
-        "Plus de": "8.87",
-        "Moins de": "1.04"
-      }
-    },
-    "debut": "2026-12-05T15:00:00Z",
-    "competition": "Championship",
-    "competition_id": "12282"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Al-Muharraq SC",
-    "equipe_2": "Aali",
-    "1X2": {
-      "V1": "1.25",
-      "X": "5.59",
-      "V2": "9.64"
-    },
-    "Total_2.5": {
-      "Plus de": "1.65",
-      "Moins de": "2.11"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.01",
-        "Moins de": "10.81"
-      },
-      "1.5": {
-        "Plus de": "1.2",
-        "Moins de": "4.04"
-      },
-      "2.5": {
-        "Plus de": "1.65",
-        "Moins de": "2.11"
-      },
-      "3.5": {
-        "Plus de": "2.65",
-        "Moins de": "1.42"
-      },
-      "4.5": {
-        "Plus de": "4.72",
-        "Moins de": "1.15"
-      },
-      "5.5": {
-        "Plus de": "8.61",
-        "Moins de": "1.04"
-      }
-    },
-    "debut": "2026-12-05T15:00:00Z",
-    "competition": "Premier League",
-    "competition_id": "12568"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Sweden Femmes",
-    "equipe_2": "Scotland Femmes",
-    "1X2": {
-      "V1": "1.37",
-      "X": "4.4",
-      "V2": "7.0"
-    },
-    "Total_2.5": {
-      "Plus de": "1.76",
-      "Moins de": "1.92"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.03",
-        "Moins de": "8.2"
-      },
-      "1.5": {
-        "Plus de": "1.24",
-        "Moins de": "3.5"
-      },
-      "2.5": {
-        "Plus de": "1.76",
-        "Moins de": "1.92"
-      },
-      "3.5": {
-        "Plus de": "2.85",
-        "Moins de": "1.35"
-      },
-      "4.5": {
-        "Plus de": "5.0",
-        "Moins de": "1.12"
-      },
-      "5.5": {
-        "Plus de": "8.2",
-        "Moins de": "1.03"
-      }
-    },
-    "debut": "2026-12-05T15:00:00Z",
-    "competition": "FIFA World Cup, Women, Qualification, UEFA",
-    "competition_id": "408196"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Norwich City",
-    "equipe_2": "Wrexham AFC",
-    "1X2": {
-      "V1": "1.79",
-      "X": "3.85",
-      "V2": "4.33"
-    },
-    "Total_2.5": {
-      "Plus de": "1.8",
-      "Moins de": "1.98"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.03",
-        "Moins de": "11.02"
-      },
-      "1.5": {
-        "Plus de": "1.25",
-        "Moins de": "3.87"
-      },
-      "2.5": {
-        "Plus de": "1.8",
-        "Moins de": "1.98"
-      },
-      "3.5": {
-        "Plus de": "3.0",
-        "Moins de": "1.38"
-      },
-      "4.5": {
-        "Plus de": "5.72",
-        "Moins de": "1.13"
-      },
-      "5.5": {
-        "Plus de": "11.2",
-        "Moins de": "1.03"
-      }
-    },
-    "debut": "2026-12-05T15:00:00Z",
-    "competition": "Championship",
-    "competition_id": "12101"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Wolverhampton Wanderers",
-    "equipe_2": "Southampton FC",
-    "1X2": {
-      "V1": "1.7",
-      "X": "4.09",
-      "V2": "4.57"
-    },
-    "Total_2.5": {
-      "Plus de": "1.68",
-      "Moins de": "2.14"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.02",
-        "Moins de": "12.29"
-      },
-      "1.5": {
-        "Plus de": "1.21",
-        "Moins de": "4.3"
-      },
-      "2.5": {
-        "Plus de": "1.68",
-        "Moins de": "2.14"
-      },
-      "3.5": {
-        "Plus de": "2.7",
-        "Moins de": "1.45"
-      },
-      "4.5": {
-        "Plus de": "4.97",
-        "Moins de": "1.16"
-      },
-      "5.5": {
-        "Plus de": "9.64",
-        "Moins de": "1.05"
-      }
-    },
-    "debut": "2026-12-05T15:00:00Z",
-    "competition": "Championship",
-    "competition_id": "12101"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Bamber Bridge",
-    "equipe_2": "Curzon Ashton FC",
-    "1X2": {
-      "V1": "4.91",
-      "X": "4.25",
-      "V2": "1.51"
-    },
-    "Total_2.5": {
-      "Plus de": "1.59",
-      "Moins de": "2.12"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "1.5": {
-        "Plus de": "1.16",
-        "Moins de": "4.14"
-      },
-      "2.5": {
-        "Plus de": "1.59",
-        "Moins de": "2.12"
-      },
-      "3.5": {
-        "Plus de": "2.51",
+        "Plus de": "2.79",
         "Moins de": "1.43"
       },
-      "4.5": {
-        "Plus de": "4.42",
-        "Moins de": "1.14"
+      "3.5": {
+        "Plus de": "5.68",
+        "Moins de": "1.13"
       },
-      "5.5": {
-        "Plus de": "8.11",
+      "4.5": {
+        "Plus de": "12.31",
         "Moins de": "1.02"
       }
     },
-    "debut": "2026-12-05T15:00:00Z",
-    "competition": "Northern Premier League, Premier Division",
-    "competition_id": "12061"
+    "debut": "2026-12-06T17:30:00Z",
+    "competition": "LaLiga",
+    "competition_id": "12039"
   },
   {
     "bookmaker": "betpawa",
-    "equipe_1": "Cardiff City",
-    "equipe_2": "Lincoln City",
+    "equipe_1": "Atletico Madrid",
+    "equipe_2": "Real Betis Seville",
     "1X2": {
-      "V1": "1.75",
-      "X": "4.26",
-      "V2": "4.11"
+      "V1": "1.58",
+      "X": "4.52",
+      "V2": "5.06"
     },
     "Total_2.5": {
       "Plus de": "1.5",
       "Moins de": "2.55"
     },
     "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
     "statut": "ok",
     "Totals": {
       "0.5": {
@@ -2351,701 +393,663 @@
         "Moins de": "1.09"
       }
     },
-    "debut": "2026-12-05T15:00:00Z",
-    "competition": "Championship",
-    "competition_id": "12101"
+    "debut": "2026-12-06T20:00:00Z",
+    "competition": "LaLiga",
+    "competition_id": "12039"
   },
   {
     "bookmaker": "betpawa",
-    "equipe_1": "Annagh United FC",
-    "equipe_2": "Loughgall FC",
+    "equipe_1": "Sevilla FC",
+    "equipe_2": "Malaga CF",
     "1X2": {
-      "V1": "1.72",
-      "X": "3.8",
-      "V2": "3.85"
+      "V1": "1.42",
+      "X": "4.79",
+      "V2": "7.33"
     },
     "Total_2.5": {
-      "Plus de": "1.55",
-      "Moins de": "2.19"
+      "Plus de": "1.77",
+      "Moins de": "2.02"
     },
     "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.01",
-        "Moins de": "8.93"
-      },
-      "1.5": {
-        "Plus de": "1.16",
-        "Moins de": "4.17"
-      },
-      "2.5": {
-        "Plus de": "1.55",
-        "Moins de": "2.19"
-      },
-      "3.5": {
-        "Plus de": "2.37",
-        "Moins de": "1.48"
-      },
-      "4.5": {
-        "Plus de": "3.96",
-        "Moins de": "1.18"
-      },
-      "5.5": {
-        "Plus de": "6.74",
-        "Moins de": "1.05"
-      }
-    },
-    "debut": "2026-12-05T15:00:00Z",
-    "competition": "Championship",
-    "competition_id": "12413"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Queens Park FC",
-    "equipe_2": "Arbroath FC",
-    "1X2": {
-      "V1": "2.95",
-      "X": "3.1",
-      "V2": "2.51"
-    },
-    "Total_2.5": {
-      "Plus de": "2.21",
-      "Moins de": "1.62"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.06",
-        "Moins de": "7.8"
-      },
-      "1.5": {
-        "Plus de": "1.38",
-        "Moins de": "2.9"
-      },
-      "2.5": {
-        "Plus de": "2.21",
-        "Moins de": "1.62"
-      },
-      "3.5": {
-        "Plus de": "4.15",
-        "Moins de": "1.21"
-      },
-      "4.5": {
-        "Plus de": "8.87",
-        "Moins de": "1.04"
-      }
-    },
-    "debut": "2026-12-05T15:00:00Z",
-    "competition": "Championship",
-    "competition_id": "12282"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Manama Club",
-    "equipe_2": "East Riffa",
-    "1X2": {
-      "V1": "2.69",
-      "X": "3.32",
-      "V2": "2.45"
-    },
-    "Total_2.5": {
-      "Plus de": "1.89",
-      "Moins de": "1.82"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.04",
-        "Moins de": "8.61"
-      },
-      "1.5": {
-        "Plus de": "1.27",
-        "Moins de": "3.38"
-      },
-      "2.5": {
-        "Plus de": "1.89",
-        "Moins de": "1.82"
-      },
-      "3.5": {
-        "Plus de": "3.19",
-        "Moins de": "1.3"
-      },
-      "4.5": {
-        "Plus de": "6.1",
-        "Moins de": "1.09"
-      },
-      "5.5": {
-        "Plus de": "10.81",
-        "Moins de": "1.01"
-      }
-    },
-    "debut": "2026-12-05T15:00:00Z",
-    "competition": "Premier League",
-    "competition_id": "12568"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Ards FC",
-    "equipe_2": "Warrenpoint Town FC",
-    "1X2": {
-      "V1": "2.28",
-      "X": "3.35",
-      "V2": "2.75"
-    },
-    "Total_2.5": {
-      "Plus de": "1.7",
-      "Moins de": "1.95"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.02",
-        "Moins de": "8.15"
-      },
-      "1.5": {
-        "Plus de": "1.21",
-        "Moins de": "3.67"
-      },
-      "2.5": {
-        "Plus de": "1.7",
-        "Moins de": "1.95"
-      },
-      "3.5": {
-        "Plus de": "2.72",
-        "Moins de": "1.37"
-      },
-      "4.5": {
-        "Plus de": "4.74",
-        "Moins de": "1.12"
-      },
-      "5.5": {
-        "Plus de": "7.73",
-        "Moins de": "1.03"
-      }
-    },
-    "debut": "2026-12-05T15:00:00Z",
-    "competition": "Championship",
-    "competition_id": "12413"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Strabane Athletic FC",
-    "equipe_2": "Queens University",
-    "1X2": {
-      "V1": "3.85",
-      "X": "3.65",
-      "V2": "1.77"
-    },
-    "Total_2.5": {
-      "Plus de": "1.6",
-      "Moins de": "2.11"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.02",
-        "Moins de": "8.5"
-      },
-      "1.5": {
-        "Plus de": "1.17",
-        "Moins de": "4.04"
-      },
-      "2.5": {
-        "Plus de": "1.6",
-        "Moins de": "2.11"
-      },
-      "3.5": {
-        "Plus de": "2.45",
-        "Moins de": "1.44"
-      },
-      "4.5": {
-        "Plus de": "4.17",
-        "Moins de": "1.16"
-      },
-      "5.5": {
-        "Plus de": "6.97",
-        "Moins de": "1.05"
-      }
-    },
-    "debut": "2026-12-05T15:00:00Z",
-    "competition": "Championship",
-    "competition_id": "12413"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Greenock Morton FC",
-    "equipe_2": "Inverness Caledonian Thistle FC",
-    "1X2": {
-      "V1": "5.18",
-      "X": "3.95",
-      "V2": "1.63"
-    },
-    "Total_2.5": {
-      "Plus de": "1.82",
-      "Moins de": "1.92"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.02",
-        "Moins de": "10.68"
-      },
-      "1.5": {
-        "Plus de": "1.23",
-        "Moins de": "3.93"
-      },
-      "2.5": {
-        "Plus de": "1.82",
-        "Moins de": "1.92"
-      },
-      "3.5": {
-        "Plus de": "3.15",
-        "Moins de": "1.33"
-      },
-      "4.5": {
-        "Plus de": "5.9",
-        "Moins de": "1.11"
-      },
-      "5.5": {
-        "Plus de": "11.81",
-        "Moins de": "1.01"
-      }
-    },
-    "debut": "2026-12-05T15:00:00Z",
-    "competition": "Championship",
-    "competition_id": "12282"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Austria Femmes",
-    "equipe_2": "Switzerland Femmes",
-    "1X2": {
-      "V1": "2.75",
-      "X": "3.2",
-      "V2": "2.36"
-    },
-    "Total_2.5": {
-      "Plus de": "2.06",
-      "Moins de": "1.66"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.06",
-        "Moins de": "6.8"
-      },
-      "1.5": {
-        "Plus de": "1.34",
-        "Moins de": "2.9"
-      },
-      "2.5": {
-        "Plus de": "2.06",
-        "Moins de": "1.66"
-      },
-      "3.5": {
-        "Plus de": "3.55",
-        "Moins de": "1.24"
-      },
-      "4.5": {
-        "Plus de": "6.4",
-        "Moins de": "1.07"
-      },
-      "5.5": {
-        "Plus de": "9.6",
-        "Moins de": "1.01"
-      }
-    },
-    "debut": "2026-12-05T15:10:00Z",
-    "competition": "FIFA World Cup, Women, Qualification, UEFA",
-    "competition_id": "408196"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "CE Sabadell FC",
-    "equipe_2": "SD Eibar",
-    "1X2": {
-      "V1": "2.62",
-      "X": "3.2",
-      "V2": "2.73"
-    },
-    "Total_2.5": {
-      "Plus de": "2.24",
-      "Moins de": "1.61"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.06",
-        "Moins de": "7.89"
-      },
-      "1.5": {
-        "Plus de": "1.38",
-        "Moins de": "2.88"
-      },
-      "2.5": {
-        "Plus de": "2.24",
-        "Moins de": "1.61"
-      },
-      "3.5": {
-        "Plus de": "4.15",
-        "Moins de": "1.21"
-      },
-      "4.5": {
-        "Plus de": "8.66",
-        "Moins de": "1.05"
-      }
-    },
-    "debut": "2026-12-05T15:15:00Z",
-    "competition": "LaLiga 2",
-    "competition_id": "12142"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Hapoel Petah Tikva FC",
-    "equipe_2": "Hapoel Ironi Kiryat Shmona FC",
-    "1X2": {
-      "V1": "2.64",
-      "X": "3.32",
-      "V2": "2.5"
-    },
-    "Total_2.5": {
-      "Plus de": "1.89",
-      "Moins de": "1.81"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.04",
-        "Moins de": "8.61"
-      },
-      "1.5": {
-        "Plus de": "1.27",
-        "Moins de": "3.38"
-      },
-      "2.5": {
-        "Plus de": "1.89",
-        "Moins de": "1.81"
-      },
-      "3.5": {
-        "Plus de": "3.19",
-        "Moins de": "1.3"
-      },
-      "4.5": {
-        "Plus de": "6.1",
-        "Moins de": "1.09"
-      },
-      "5.5": {
-        "Plus de": "10.81",
-        "Moins de": "1.01"
-      }
-    },
-    "debut": "2026-12-05T15:30:00Z",
-    "competition": "Premier League",
-    "competition_id": "12164"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Hapoel Ramat Gan Givatayim FC",
-    "equipe_2": "Hapoel Jerusalem FC",
-    "1X2": {
-      "V1": "2.65",
-      "X": "3.38",
-      "V2": "2.46"
-    },
-    "Total_2.5": {
-      "Plus de": "1.79",
-      "Moins de": "1.91"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
     "statut": "ok",
     "Totals": {
       "0.5": {
         "Plus de": "1.03",
-        "Moins de": "9.22"
+        "Moins de": "10.88"
       },
       "1.5": {
-        "Plus de": "1.24",
-        "Moins de": "3.64"
+        "Plus de": "1.25",
+        "Moins de": "3.87"
       },
       "2.5": {
-        "Plus de": "1.79",
-        "Moins de": "1.91"
+        "Plus de": "1.77",
+        "Moins de": "2.02"
       },
       "3.5": {
-        "Plus de": "2.95",
-        "Moins de": "1.35"
+        "Plus de": "2.94",
+        "Moins de": "1.39"
       },
       "4.5": {
-        "Plus de": "5.51",
-        "Moins de": "1.11"
+        "Plus de": "5.46",
+        "Moins de": "1.14"
       },
       "5.5": {
-        "Plus de": "9.83",
-        "Moins de": "1.02"
+        "Plus de": "10.31",
+        "Moins de": "1.04"
       }
     },
-    "debut": "2026-12-05T16:00:00Z",
-    "competition": "Premier League",
-    "competition_id": "12164"
+    "debut": "2026-12-07T20:00:00Z",
+    "competition": "LaLiga",
+    "competition_id": "12039"
   },
   {
     "bookmaker": "betpawa",
-    "equipe_1": "TSV Hartberg",
-    "equipe_2": "Grazer AK 1902",
+    "equipe_1": "Viking FK",
+    "equipe_2": "Feyenoord Rotterdam",
     "1X2": {
-      "V1": "1.74",
-      "X": "4.08",
-      "V2": "4.33"
+      "V1": "2.58",
+      "X": "4.0",
+      "V2": "2.42"
     },
     "Total_2.5": {
-      "Plus de": "1.58",
-      "Moins de": "2.34"
+      "Plus de": "1.37",
+      "Moins de": "3.01"
     },
     "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
     "statut": "ok",
     "Totals": {
       "0.5": {
         "Plus de": "1.01",
-        "Moins de": "13.48"
+        "Moins de": "15.21"
       },
       "1.5": {
-        "Plus de": "1.17",
-        "Moins de": "4.8"
+        "Plus de": "1.1",
+        "Moins de": "6.55"
       },
       "2.5": {
-        "Plus de": "1.58",
-        "Moins de": "2.34"
+        "Plus de": "1.37",
+        "Moins de": "3.01"
       },
       "3.5": {
-        "Plus de": "2.45",
-        "Moins de": "1.53"
+        "Plus de": "1.91",
+        "Moins de": "1.86"
       },
       "4.5": {
-        "Plus de": "4.34",
-        "Moins de": "1.21"
+        "Plus de": "3.06",
+        "Moins de": "1.36"
       },
       "5.5": {
-        "Plus de": "8.21",
-        "Moins de": "1.07"
+        "Plus de": "5.28",
+        "Moins de": "1.15"
       }
     },
-    "debut": "2026-12-05T16:00:00Z",
-    "competition": "Bundesliga",
-    "competition_id": "12339"
+    "debut": "2026-12-08T17:45:00Z",
+    "competition": "Ligue des Champions UEFA",
+    "competition_id": "12541"
   },
   {
     "bookmaker": "betpawa",
-    "equipe_1": "Norway Femmes",
-    "equipe_2": "Wales Femmes",
+    "equipe_1": "Villarreal CF",
+    "equipe_2": "Sabah Masazir",
     "1X2": {
-      "V1": "1.16",
-      "X": "6.2",
-      "V2": "13.0"
+      "V1": "1.17",
+      "X": "8.51",
+      "V2": "13.41"
+    },
+    "Total_2.5": {
+      "Plus de": "1.24",
+      "Moins de": "3.9"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "1.5": {
+        "Plus de": "1.06",
+        "Moins de": "8.52"
+      },
+      "2.5": {
+        "Plus de": "1.24",
+        "Moins de": "3.9"
+      },
+      "3.5": {
+        "Plus de": "1.64",
+        "Moins de": "2.23"
+      },
+      "4.5": {
+        "Plus de": "2.4",
+        "Moins de": "1.55"
+      },
+      "5.5": {
+        "Plus de": "3.9",
+        "Moins de": "1.24"
+      },
+      "6.5": {
+        "Plus de": "6.74",
+        "Moins de": "1.1"
+      }
+    },
+    "debut": "2026-12-08T17:45:00Z",
+    "competition": "Ligue des Champions UEFA",
+    "competition_id": "12541"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "AEK Athens",
+    "equipe_2": "Galatasaray Istanbul",
+    "1X2": {
+      "V1": "2.5",
+      "X": "3.73",
+      "V2": "2.62"
     },
     "Total_2.5": {
       "Plus de": "1.53",
-      "Moins de": "2.3"
+      "Moins de": "2.47"
     },
     "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
     "statut": "ok",
     "Totals": {
       "0.5": {
         "Plus de": "1.02",
-        "Moins de": "9.4"
+        "Moins de": "12.96"
       },
       "1.5": {
         "Plus de": "1.16",
-        "Moins de": "4.4"
+        "Moins de": "5.14"
       },
       "2.5": {
         "Plus de": "1.53",
-        "Moins de": "2.3"
+        "Moins de": "2.47"
       },
       "3.5": {
-        "Plus de": "2.31",
-        "Moins de": "1.52"
+        "Plus de": "2.28",
+        "Moins de": "1.61"
       },
       "4.5": {
-        "Plus de": "3.85",
-        "Moins de": "1.2"
+        "Plus de": "3.94",
+        "Moins de": "1.24"
       },
       "5.5": {
-        "Plus de": "6.6",
-        "Moins de": "1.07"
+        "Plus de": "7.1",
+        "Moins de": "1.09"
       }
     },
-    "debut": "2026-12-05T16:00:00Z",
+    "debut": "2026-12-08T20:00:00Z",
+    "competition": "Ligue des Champions UEFA",
+    "competition_id": "12541"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "Italy Femmes",
+    "equipe_2": "Finland Femmes",
+    "1X2": {
+      "V1": "1.53",
+      "X": "3.9",
+      "V2": "5.4"
+    },
+    "Total_2.5": {
+      "Plus de": "1.88",
+      "Moins de": "1.79"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "0.5": {
+        "Plus de": "1.04",
+        "Moins de": "7.6"
+      },
+      "1.5": {
+        "Plus de": "1.29",
+        "Moins de": "3.2"
+      },
+      "2.5": {
+        "Plus de": "1.88",
+        "Moins de": "1.79"
+      },
+      "3.5": {
+        "Plus de": "3.15",
+        "Moins de": "1.29"
+      },
+      "4.5": {
+        "Plus de": "5.6",
+        "Moins de": "1.1"
+      },
+      "5.5": {
+        "Plus de": "9.0",
+        "Moins de": "1.02"
+      }
+    },
+    "debut": "2026-12-05T20:15:00Z",
     "competition": "FIFA World Cup, Women, Qualification, UEFA",
     "competition_id": "408196"
   },
   {
     "bookmaker": "betpawa",
-    "equipe_1": "Usfas Bamako",
-    "equipe_2": "Derby Academie",
+    "equipe_1": "CD Inca Aruba U20",
+    "equipe_2": "Alianza FC U20",
     "1X2": {
-      "V1": "3.54",
-      "X": "2.9",
-      "V2": "2.03"
+      "V1": "3.35",
+      "X": "3.89",
+      "V2": "1.84"
     },
     "Total_2.5": {
-      "Plus de": "2.19",
-      "Moins de": "1.55"
+      "Plus de": "1.38",
+      "Moins de": "2.67"
     },
     "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
     "statut": "ok",
     "Totals": {
       "1.5": {
+        "Plus de": "1.1",
+        "Moins de": "5.17"
+      },
+      "2.5": {
         "Plus de": "1.38",
         "Moins de": "2.67"
       },
-      "2.5": {
-        "Plus de": "2.19",
-        "Moins de": "1.55"
+      "3.5": {
+        "Plus de": "1.95",
+        "Moins de": "1.7"
+      },
+      "4.5": {
+        "Plus de": "3.11",
+        "Moins de": "1.28"
+      },
+      "5.5": {
+        "Plus de": "5.13",
+        "Moins de": "1.1"
       }
     },
-    "debut": "2026-12-05T16:00:00Z",
-    "competition": "Ligue 1",
-    "competition_id": "15077"
+    "debut": "2026-12-05T21:00:00Z",
+    "competition": "Primera Division, Reserves, Apertura",
+    "competition_id": "14252"
   },
   {
     "bookmaker": "betpawa",
-    "equipe_1": "Stade Malien de Bamako",
-    "equipe_2": "Djoliba AC",
+    "equipe_1": "Deportes La Serena",
+    "equipe_2": "Audax Italiano",
     "1X2": {
-      "V1": "3.04",
-      "X": "2.8",
-      "V2": "2.31"
+      "V1": "1.64",
+      "X": "3.89",
+      "V2": "4.67"
     },
     "Total_2.5": {
-      "Plus de": "2.67",
-      "Moins de": "1.38"
+      "Plus de": "1.67",
+      "Moins de": "2.07"
     },
     "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
     "statut": "ok",
     "Totals": {
       "1.5": {
-        "Plus de": "1.54",
-        "Moins de": "2.21"
+        "Plus de": "1.2",
+        "Moins de": "4.09"
       },
       "2.5": {
-        "Plus de": "2.67",
-        "Moins de": "1.38"
-      }
-    },
-    "debut": "2026-12-05T16:00:00Z",
-    "competition": "Ligue 1",
-    "competition_id": "15077"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "FC Diarra",
-    "equipe_2": "Afrique Football Elite",
-    "1X2": {
-      "V1": "2.25",
-      "X": "2.89",
-      "V2": "3.04"
-    },
-    "Total_2.5": {
-      "Plus de": "2.57",
-      "Moins de": "1.41"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "1.5": {
-        "Plus de": "1.51",
-        "Moins de": "2.28"
+        "Plus de": "1.67",
+        "Moins de": "2.07"
       },
-      "2.5": {
-        "Plus de": "2.57",
+      "3.5": {
+        "Plus de": "2.68",
         "Moins de": "1.41"
       }
     },
-    "debut": "2026-12-05T16:00:00Z",
-    "competition": "Ligue 1",
-    "competition_id": "15077"
+    "debut": "2026-12-05T21:00:00Z",
+    "competition": "Primera Division",
+    "competition_id": "12199"
   },
   {
     "bookmaker": "betpawa",
-    "equipe_1": "Africain",
-    "equipe_2": "Young Africans SC",
+    "equipe_1": "Huachipato",
+    "equipe_2": "Nublense",
     "1X2": {
-      "V1": "1.82",
-      "X": "3.05",
-      "V2": "4.68"
+      "V1": "3.1",
+      "X": "3.49",
+      "V2": "2.12"
     },
     "Total_2.5": {
-      "Plus de": "2.66",
-      "Moins de": "1.42"
+      "Plus de": "1.84",
+      "Moins de": "1.87"
     },
     "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "1.5": {
+        "Plus de": "1.25",
+        "Moins de": "3.55"
+      },
+      "2.5": {
+        "Plus de": "1.84",
+        "Moins de": "1.87"
+      },
+      "3.5": {
+        "Plus de": "3.1",
+        "Moins de": "1.32"
+      }
+    },
+    "debut": "2026-12-05T21:00:00Z",
+    "competition": "Primera Division",
+    "competition_id": "12199"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "Deportes Limache",
+    "equipe_2": "Deportes Concepcion",
+    "1X2": {
+      "V1": "2.16",
+      "X": "3.73",
+      "V2": "2.86"
+    },
+    "Total_2.5": {
+      "Plus de": "1.54",
+      "Moins de": "2.33"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "1.5": {
+        "Plus de": "1.15",
+        "Moins de": "4.77"
+      },
+      "2.5": {
+        "Plus de": "1.54",
+        "Moins de": "2.33"
+      },
+      "3.5": {
+        "Plus de": "2.34",
+        "Moins de": "1.53"
+      }
+    },
+    "debut": "2026-12-05T21:00:00Z",
+    "competition": "Primera Division",
+    "competition_id": "12199"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "CD Palestino",
+    "equipe_2": "CD Everton Vina del Mar",
+    "1X2": {
+      "V1": "2.29",
+      "X": "3.7",
+      "V2": "2.68"
+    },
+    "Total_2.5": {
+      "Plus de": "1.46",
+      "Moins de": "2.52"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "2.5": {
+        "Plus de": "1.46",
+        "Moins de": "2.52"
+      },
+      "3.5": {
+        "Plus de": "2.17",
+        "Moins de": "1.62"
+      },
+      "4.5": {
+        "Plus de": "3.7",
+        "Moins de": "1.24"
+      }
+    },
+    "debut": "2026-12-05T21:00:00Z",
+    "competition": "Primera Division",
+    "competition_id": "12199"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "Jamaica Femmes",
+    "equipe_2": "Canada Femmes",
+    "1X2": {
+      "V1": "6.4",
+      "X": "4.3",
+      "V2": "1.41"
+    },
+    "Total_2.5": {
+      "Plus de": "1.73",
+      "Moins de": "1.95"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
     "statut": "ok",
     "Totals": {
       "0.5": {
-        "Plus de": "1.1",
-        "Moins de": "5.89"
+        "Plus de": "1.03",
+        "Moins de": "8.2"
       },
       "1.5": {
-        "Plus de": "1.53",
-        "Moins de": "2.34"
+        "Plus de": "1.23",
+        "Moins de": "3.6"
       },
       "2.5": {
-        "Plus de": "2.66",
-        "Moins de": "1.42"
+        "Plus de": "1.73",
+        "Moins de": "1.95"
       },
       "3.5": {
-        "Plus de": "5.27",
-        "Moins de": "1.12"
+        "Plus de": "2.8",
+        "Moins de": "1.37"
       },
       "4.5": {
-        "Plus de": "10.72",
-        "Moins de": "1.01"
+        "Plus de": "4.9",
+        "Moins de": "1.13"
+      },
+      "5.5": {
+        "Plus de": "8.0",
+        "Moins de": "1.04"
       }
     },
-    "debut": "2026-12-05T16:00:00Z",
-    "competition": "Ligue des Champions CAF",
-    "competition_id": "12743"
+    "debut": "2026-12-05T23:30:00Z",
+    "competition": "CONCACAF Championship, Women",
+    "competition_id": "1098315"
   },
   {
     "bookmaker": "betpawa",
-    "equipe_1": "Portugal Femmes U19",
-    "equipe_2": "Sweden Femmes U19",
+    "equipe_1": "Inter Santa Tecla",
+    "equipe_2": "CD Luis Angel Firpo Usulutan",
     "1X2": {
-      "V1": "1.57",
-      "X": "3.8",
-      "V2": "5.0"
+      "V1": "2.39",
+      "X": "3.15",
+      "V2": "2.82"
     },
     "Total_2.5": {
-      "Plus de": "1.75",
+      "Plus de": "1.96",
+      "Moins de": "1.75"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "0.5": {
+        "Plus de": "1.04",
+        "Moins de": "8.26"
+      },
+      "1.5": {
+        "Plus de": "1.3",
+        "Moins de": "3.24"
+      },
+      "2.5": {
+        "Plus de": "1.96",
+        "Moins de": "1.75"
+      },
+      "3.5": {
+        "Plus de": "3.35",
+        "Moins de": "1.28"
+      },
+      "4.5": {
+        "Plus de": "6.48",
+        "Moins de": "1.08"
+      },
+      "5.5": {
+        "Plus de": "11.71",
+        "Moins de": "1.01"
+      }
+    },
+    "debut": "2026-12-06T00:00:00Z",
+    "competition": "Primera Division, Apertura",
+    "competition_id": "14247"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "Managua FC",
+    "equipe_2": "Unan Managua",
+    "1X2": {
+      "V1": "1.17",
+      "X": "6.78",
+      "V2": "10.36"
+    },
+    "Total_2.5": {
+      "Plus de": "1.24",
+      "Moins de": "3.38"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "1.5": {
+        "Plus de": "1.04",
+        "Moins de": "7.14"
+      },
+      "2.5": {
+        "Plus de": "1.24",
+        "Moins de": "3.38"
+      },
+      "3.5": {
+        "Plus de": "1.67",
+        "Moins de": "2.0"
+      },
+      "4.5": {
+        "Plus de": "2.51",
+        "Moins de": "1.43"
+      },
+      "5.5": {
+        "Plus de": "4.14",
+        "Moins de": "1.16"
+      },
+      "6.5": {
+        "Plus de": "7.14",
+        "Moins de": "1.04"
+      }
+    },
+    "debut": "2026-12-06T00:00:00Z",
+    "competition": "Primera Division",
+    "competition_id": "12576"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "Nueva Santa Rosa Cdf",
+    "equipe_2": "CD Mictlan",
+    "1X2": {
+      "V1": "2.07",
+      "X": "2.92",
+      "V2": "3.78"
+    },
+    "Total_2.5": {
+      "Plus de": "1.94",
+      "Moins de": "1.77"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "0.5": {
+        "Plus de": "1.05",
+        "Moins de": "7.85"
+      },
+      "1.5": {
+        "Plus de": "1.27",
+        "Moins de": "3.38"
+      },
+      "2.5": {
+        "Plus de": "1.94",
+        "Moins de": "1.77"
+      },
+      "3.5": {
+        "Plus de": "3.24",
+        "Moins de": "1.3"
+      },
+      "4.5": {
+        "Plus de": "6.26",
+        "Moins de": "1.09"
+      },
+      "5.5": {
+        "Plus de": "10.81",
+        "Moins de": "1.01"
+      }
+    },
+    "debut": "2026-12-06T01:00:00Z",
+    "competition": "Primera Division",
+    "competition_id": "17577"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "CD FAS Santa Ana",
+    "equipe_2": "AD Isidro Metapan",
+    "1X2": {
+      "V1": "1.78",
+      "X": "3.39",
+      "V2": "4.3"
+    },
+    "Total_2.5": {
+      "Plus de": "1.91",
+      "Moins de": "1.79"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "0.5": {
+        "Plus de": "1.04",
+        "Moins de": "8.44"
+      },
+      "1.5": {
+        "Plus de": "1.28",
+        "Moins de": "3.35"
+      },
+      "2.5": {
+        "Plus de": "1.91",
+        "Moins de": "1.79"
+      },
+      "3.5": {
+        "Plus de": "3.24",
+        "Moins de": "1.3"
+      },
+      "4.5": {
+        "Plus de": "6.1",
+        "Moins de": "1.09"
+      },
+      "5.5": {
+        "Plus de": "10.81",
+        "Moins de": "1.01"
+      }
+    },
+    "debut": "2026-12-06T02:00:00Z",
+    "competition": "Primera Division, Apertura",
+    "competition_id": "14247"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "New Taipei Hang Yuan",
+    "equipe_2": "Tatung FC",
+    "1X2": {
+      "V1": "1.7",
+      "X": "3.55",
+      "V2": "4.4"
+    },
+    "Total_2.5": {
+      "Plus de": "1.76",
       "Moins de": "1.92"
     },
     "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
     "statut": "ok",
     "Totals": {
       "0.5": {
@@ -3057,11 +1061,11 @@
         "Moins de": "3.55"
       },
       "2.5": {
-        "Plus de": "1.75",
+        "Plus de": "1.76",
         "Moins de": "1.92"
       },
       "3.5": {
-        "Plus de": "2.85",
+        "Plus de": "2.8",
         "Moins de": "1.36"
       },
       "4.5": {
@@ -3073,381 +1077,205 @@
         "Moins de": "1.03"
       }
     },
-    "debut": "2026-12-05T16:00:00Z",
-    "competition": "U19 European Championship, Women, Qualification",
-    "competition_id": "13235"
+    "debut": "2026-12-06T07:00:00Z",
+    "competition": "Taiwan Football Premier League",
+    "competition_id": "13400"
   },
   {
     "bookmaker": "betpawa",
-    "equipe_1": "Turkiye Femmes U19",
-    "equipe_2": "Finland Femmes U19",
+    "equipe_1": "Taiwan Power Company",
+    "equipe_2": "Taichung Rock FC",
     "1X2": {
-      "V1": "8.4",
-      "X": "5.2",
-      "V2": "1.26"
+      "V1": "1.51",
+      "X": "4.0",
+      "V2": "5.2"
     },
     "Total_2.5": {
-      "Plus de": "1.51",
-      "Moins de": "2.35"
+      "Plus de": "1.54",
+      "Moins de": "2.28"
     },
     "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
     "statut": "ok",
     "Totals": {
       "0.5": {
         "Plus de": "1.02",
-        "Moins de": "9.4"
+        "Moins de": "9.0"
       },
       "1.5": {
-        "Plus de": "1.15",
-        "Moins de": "4.5"
+        "Plus de": "1.16",
+        "Moins de": "4.4"
       },
       "2.5": {
-        "Plus de": "1.51",
-        "Moins de": "2.35"
+        "Plus de": "1.54",
+        "Moins de": "2.28"
       },
       "3.5": {
-        "Plus de": "2.26",
-        "Moins de": "1.55"
+        "Plus de": "2.3",
+        "Moins de": "1.53"
       },
       "4.5": {
-        "Plus de": "3.75",
-        "Moins de": "1.22"
+        "Plus de": "3.85",
+        "Moins de": "1.2"
       },
       "5.5": {
-        "Plus de": "6.2",
+        "Plus de": "6.4",
         "Moins de": "1.07"
       }
     },
-    "debut": "2026-12-05T16:00:00Z",
-    "competition": "U19 European Championship, Women, Qualification",
-    "competition_id": "13235"
+    "debut": "2026-12-06T07:30:00Z",
+    "competition": "Taiwan Football Premier League",
+    "competition_id": "13400"
   },
   {
     "bookmaker": "betpawa",
-    "equipe_1": "Lille OSC",
-    "equipe_2": "AJ Auxerre",
+    "equipe_1": "Tainan City",
+    "equipe_2": "AC Taipei",
     "1X2": {
-      "V1": "1.39",
-      "X": "4.94",
-      "V2": "7.73"
+      "V1": "1.68",
+      "X": "3.55",
+      "V2": "4.5"
     },
     "Total_2.5": {
-      "Plus de": "1.76",
-      "Moins de": "2.03"
+      "Plus de": "1.82",
+      "Moins de": "1.85"
     },
     "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.03",
-        "Moins de": "11.66"
-      },
-      "1.5": {
-        "Plus de": "1.24",
-        "Moins de": "3.96"
-      },
-      "2.5": {
-        "Plus de": "1.76",
-        "Moins de": "2.03"
-      },
-      "3.5": {
-        "Plus de": "2.93",
-        "Moins de": "1.39"
-      },
-      "4.5": {
-        "Plus de": "5.51",
-        "Moins de": "1.14"
-      },
-      "5.5": {
-        "Plus de": "10.89",
-        "Moins de": "1.03"
-      }
-    },
-    "debut": "2026-12-05T16:15:00Z",
-    "competition": "Ligue 1",
-    "competition_id": "12127"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Sliema Wanderers",
-    "equipe_2": "Floriana FC",
-    "1X2": {
-      "V1": "2.14",
-      "X": "3.23",
-      "V2": "3.19"
-    },
-    "Total_2.5": {
-      "Plus de": "1.98",
-      "Moins de": "1.74"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
     "statut": "ok",
     "Totals": {
       "0.5": {
         "Plus de": "1.04",
-        "Moins de": "8.26"
+        "Moins de": "7.6"
       },
       "1.5": {
-        "Plus de": "1.3",
-        "Moins de": "3.19"
+        "Plus de": "1.26",
+        "Moins de": "3.4"
       },
       "2.5": {
-        "Plus de": "1.98",
-        "Moins de": "1.74"
+        "Plus de": "1.82",
+        "Moins de": "1.85"
       },
       "3.5": {
-        "Plus de": "3.4",
-        "Moins de": "1.27"
+        "Plus de": "2.95",
+        "Moins de": "1.33"
       },
       "4.5": {
-        "Plus de": "6.48",
-        "Moins de": "1.08"
+        "Plus de": "5.2",
+        "Moins de": "1.11"
       },
       "5.5": {
-        "Plus de": "11.71",
-        "Moins de": "1.01"
+        "Plus de": "8.4",
+        "Moins de": "1.03"
       }
     },
-    "debut": "2026-12-05T16:30:00Z",
-    "competition": "Premier League",
-    "competition_id": "12336"
+    "debut": "2026-12-06T10:30:00Z",
+    "competition": "Taiwan Football Premier League",
+    "competition_id": "13400"
   },
   {
     "bookmaker": "betpawa",
-    "equipe_1": "Al Arabi",
-    "equipe_2": "Al Sahel",
+    "equipe_1": "Shamakhi FK",
+    "equipe_2": "FK Kapaz",
     "1X2": {
-      "V1": "1.32",
-      "X": "4.96",
-      "V2": "7.82"
+      "V1": "2.17",
+      "X": "3.41",
+      "V2": "3.07"
     },
     "Total_2.5": {
-      "Plus de": "1.6",
-      "Moins de": "2.2"
+      "Plus de": "1.83",
+      "Moins de": "1.88"
     },
     "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.01",
-        "Moins de": "10.81"
-      },
-      "1.5": {
-        "Plus de": "1.18",
-        "Moins de": "4.32"
-      },
-      "2.5": {
-        "Plus de": "1.6",
-        "Moins de": "2.2"
-      },
-      "3.5": {
-        "Plus de": "2.5",
-        "Moins de": "1.47"
-      },
-      "4.5": {
-        "Plus de": "4.4",
-        "Moins de": "1.17"
-      },
-      "5.5": {
-        "Plus de": "8.02",
-        "Moins de": "1.05"
-      }
-    },
-    "debut": "2026-12-05T16:35:00Z",
-    "competition": "Premier League",
-    "competition_id": "12695"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "RFK Akhmat Grozny",
-    "equipe_2": "Lokomotiv Moscow",
-    "1X2": {
-      "V1": "2.2",
-      "X": "3.38",
-      "V2": "3.22"
-    },
-    "Total_2.5": {
-      "Plus de": "1.82",
-      "Moins de": "1.92"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
     "statut": "ok",
     "Totals": {
       "0.5": {
         "Plus de": "1.03",
-        "Moins de": "10.31"
+        "Moins de": "9.04"
       },
       "1.5": {
-        "Plus de": "1.24",
-        "Moins de": "3.76"
+        "Plus de": "1.26",
+        "Moins de": "3.53"
       },
       "2.5": {
-        "Plus de": "1.82",
-        "Moins de": "1.92"
+        "Plus de": "1.83",
+        "Moins de": "1.88"
       },
       "3.5": {
-        "Plus de": "3.03",
-        "Moins de": "1.35"
+        "Plus de": "3.04",
+        "Moins de": "1.33"
       },
       "4.5": {
-        "Plus de": "5.88",
+        "Plus de": "5.68",
         "Moins de": "1.11"
       },
       "5.5": {
-        "Plus de": "11.35",
+        "Plus de": "9.83",
         "Moins de": "1.02"
       }
     },
-    "debut": "2026-12-05T16:45:00Z",
+    "debut": "2026-12-06T10:30:00Z",
     "competition": "Premier League",
-    "competition_id": "12563"
+    "competition_id": "12586"
   },
   {
     "bookmaker": "betpawa",
-    "equipe_1": "ASO Chlef",
-    "equipe_2": "Olympique Akbou",
+    "equipe_1": "Phnom Penh Crown FC",
+    "equipe_2": "Isi Dangkor Senchey FC",
     "1X2": {
-      "V1": "2.62",
-      "X": "2.82",
-      "V2": "2.91"
+      "V1": "1.33",
+      "X": "5.14",
+      "V2": "6.86"
     },
     "Total_2.5": {
-      "Plus de": "2.82",
-      "Moins de": "1.38"
+      "Plus de": "1.4",
+      "Moins de": "2.75"
     },
     "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
     "statut": "ok",
     "Totals": {
-      "0.5": {
+      "1.5": {
         "Plus de": "1.11",
-        "Moins de": "5.64"
-      },
-      "1.5": {
-        "Plus de": "1.57",
-        "Moins de": "2.25"
+        "Moins de": "5.68"
       },
       "2.5": {
-        "Plus de": "2.82",
-        "Moins de": "1.38"
-      }
-    },
-    "debut": "2026-12-05T16:45:00Z",
-    "competition": "Ligue 1",
-    "competition_id": "12724"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "Frosinone Calcio",
-    "equipe_2": "Inter Milano",
-    "1X2": {
-      "V1": "5.1",
-      "X": "5.23",
-      "V2": "1.51"
-    },
-    "Total_2.5": {
-      "Plus de": "1.25",
-      "Moins de": "3.8"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "1.5": {
-        "Plus de": "1.06",
-        "Moins de": "8.62"
-      },
-      "2.5": {
-        "Plus de": "1.25",
-        "Moins de": "3.8"
+        "Plus de": "1.4",
+        "Moins de": "2.75"
       },
       "3.5": {
-        "Plus de": "1.66",
-        "Moins de": "2.19"
+        "Plus de": "2.01",
+        "Moins de": "1.72"
       },
       "4.5": {
-        "Plus de": "2.48",
-        "Moins de": "1.52"
+        "Plus de": "3.24",
+        "Moins de": "1.3"
       },
       "5.5": {
-        "Plus de": "4.09",
-        "Moins de": "1.23"
-      },
-      "6.5": {
-        "Plus de": "7.3",
-        "Moins de": "1.08"
+        "Plus de": "5.68",
+        "Moins de": "1.11"
       }
     },
-    "debut": "2026-12-05T17:00:00Z",
-    "competition": "Serie A",
-    "competition_id": "12097"
+    "debut": "2026-12-06T11:00:00Z",
+    "competition": "Cambodian Premier League",
+    "competition_id": "14104"
   },
   {
     "bookmaker": "betpawa",
-    "equipe_1": "Ireland Femmes",
-    "equipe_2": "Poland Femmes",
+    "equipe_1": "Kaohsiung Attackers",
+    "equipe_2": "Taichung Futuro FC",
     "1X2": {
-      "V1": "1.78",
-      "X": "3.45",
-      "V2": "4.0"
+      "V1": "1.94",
+      "X": "3.5",
+      "V2": "3.35"
     },
     "Total_2.5": {
-      "Plus de": "1.94",
-      "Moins de": "1.74"
+      "Plus de": "1.62",
+      "Moins de": "2.11"
     },
     "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
-    "statut": "ok",
-    "Totals": {
-      "0.5": {
-        "Plus de": "1.05",
-        "Moins de": "7.2"
-      },
-      "1.5": {
-        "Plus de": "1.3",
-        "Moins de": "3.1"
-      },
-      "2.5": {
-        "Plus de": "1.94",
-        "Moins de": "1.74"
-      },
-      "3.5": {
-        "Plus de": "3.25",
-        "Moins de": "1.28"
-      },
-      "4.5": {
-        "Plus de": "5.8",
-        "Moins de": "1.09"
-      },
-      "5.5": {
-        "Plus de": "9.2",
-        "Moins de": "1.02"
-      }
-    },
-    "debut": "2026-12-05T17:00:00Z",
-    "competition": "FIFA World Cup, Women, Qualification, UEFA",
-    "competition_id": "408196"
-  },
-  {
-    "bookmaker": "betpawa",
-    "equipe_1": "South Africa Femmes",
-    "equipe_2": "Uzbekistan Femmes",
-    "1X2": {
-      "V1": "1.14",
-      "X": "6.2",
-      "V2": "16.0"
-    },
-    "Total_2.5": {
-      "Plus de": "1.72",
-      "Moins de": "1.97"
-    },
-    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
-    "derniere_maj": "2026-12-05T11:35:45.767364+00:00",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
     "statut": "ok",
     "Totals": {
       "0.5": {
@@ -3455,28 +1283,1970 @@
         "Moins de": "8.6"
       },
       "1.5": {
-        "Plus de": "1.23",
-        "Moins de": "3.6"
+        "Plus de": "1.19",
+        "Moins de": "4.0"
       },
       "2.5": {
-        "Plus de": "1.72",
-        "Moins de": "1.97"
+        "Plus de": "1.62",
+        "Moins de": "2.11"
       },
       "3.5": {
-        "Plus de": "2.8",
-        "Moins de": "1.37"
+        "Plus de": "2.49",
+        "Moins de": "1.45"
+      },
+      "4.5": {
+        "Plus de": "4.3",
+        "Moins de": "1.17"
+      },
+      "5.5": {
+        "Plus de": "7.2",
+        "Moins de": "1.05"
+      }
+    },
+    "debut": "2026-12-06T11:00:00Z",
+    "competition": "Taiwan Football Premier League",
+    "competition_id": "13400"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "Royal Cambodian Armed Forces FC",
+    "equipe_2": "Kirivong Soksen Chey",
+    "1X2": {
+      "V1": "2.32",
+      "X": "3.91",
+      "V2": "2.48"
+    },
+    "Total_2.5": {
+      "Plus de": "1.38",
+      "Moins de": "2.8"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "1.5": {
+        "Plus de": "1.1",
+        "Moins de": "5.89"
+      },
+      "2.5": {
+        "Plus de": "1.38",
+        "Moins de": "2.8"
+      },
+      "3.5": {
+        "Plus de": "1.97",
+        "Moins de": "1.75"
+      },
+      "4.5": {
+        "Plus de": "3.19",
+        "Moins de": "1.3"
+      },
+      "5.5": {
+        "Plus de": "5.51",
+        "Moins de": "1.11"
+      }
+    },
+    "debut": "2026-12-06T11:00:00Z",
+    "competition": "Cambodian Premier League",
+    "competition_id": "14104"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "PKR Svay Rieng",
+    "equipe_2": "Life FC",
+    "1X2": {
+      "V1": "1.05",
+      "X": "10.5",
+      "V2": "23.85"
+    },
+    "Total_2.5": {
+      "Plus de": "1.19",
+      "Moins de": "4.22"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "1.5": {
+        "Plus de": "1.03",
+        "Moins de": "8.86"
+      },
+      "2.5": {
+        "Plus de": "1.19",
+        "Moins de": "4.22"
+      },
+      "3.5": {
+        "Plus de": "1.51",
+        "Moins de": "2.39"
+      },
+      "4.5": {
+        "Plus de": "2.14",
+        "Moins de": "1.63"
+      },
+      "5.5": {
+        "Plus de": "3.35",
+        "Moins de": "1.28"
+      },
+      "6.5": {
+        "Plus de": "5.51",
+        "Moins de": "1.11"
+      }
+    },
+    "debut": "2026-12-06T11:00:00Z",
+    "competition": "Cambodian Premier League",
+    "competition_id": "14104"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "FC Dynamo Kyiv",
+    "equipe_2": "FC Kharkiv",
+    "1X2": {
+      "V1": "2.22",
+      "X": "3.47",
+      "V2": "2.94"
+    },
+    "Total_2.5": {
+      "Plus de": "1.67",
+      "Moins de": "2.08"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "0.5": {
+        "Plus de": "1.02",
+        "Moins de": "9.83"
+      },
+      "1.5": {
+        "Plus de": "1.19",
+        "Moins de": "4.11"
+      },
+      "2.5": {
+        "Plus de": "1.67",
+        "Moins de": "2.08"
+      },
+      "3.5": {
+        "Plus de": "2.65",
+        "Moins de": "1.42"
       },
       "4.5": {
         "Plus de": "4.8",
-        "Moins de": "1.13"
+        "Moins de": "1.15"
       },
       "5.5": {
-        "Plus de": "8.0",
+        "Plus de": "8.61",
         "Moins de": "1.04"
       }
     },
-    "debut": "2026-12-05T17:00:00Z",
-    "competition": "World Cup Qualification, Women, Inter-Confederation Playoffs",
-    "competition_id": "12677"
+    "debut": "2026-12-06T11:00:00Z",
+    "competition": "Premier League",
+    "competition_id": "12752"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "3K FC",
+    "equipe_2": "Mathare United FC",
+    "1X2": {
+      "V1": "2.4",
+      "X": "2.89",
+      "V2": "2.79"
+    },
+    "Total_2.5": {
+      "Plus de": "2.57",
+      "Moins de": "1.41"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "1.5": {
+        "Plus de": "1.51",
+        "Moins de": "2.28"
+      },
+      "2.5": {
+        "Plus de": "2.57",
+        "Moins de": "1.41"
+      }
+    },
+    "debut": "2026-12-06T11:00:00Z",
+    "competition": "Premier League",
+    "competition_id": "12068"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "Boeung Ket Angkor FC",
+    "equipe_2": "MOI Kompong Dewa FC",
+    "1X2": {
+      "V1": "2.29",
+      "X": "3.59",
+      "V2": "2.68"
+    },
+    "Total_2.5": {
+      "Plus de": "1.59",
+      "Moins de": "2.22"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "0.5": {
+        "Plus de": "1.01",
+        "Moins de": "10.81"
+      },
+      "1.5": {
+        "Plus de": "1.17",
+        "Moins de": "4.43"
+      },
+      "2.5": {
+        "Plus de": "1.59",
+        "Moins de": "2.22"
+      },
+      "3.5": {
+        "Plus de": "2.46",
+        "Moins de": "1.49"
+      },
+      "4.5": {
+        "Plus de": "4.32",
+        "Moins de": "1.18"
+      },
+      "5.5": {
+        "Plus de": "7.85",
+        "Moins de": "1.05"
+      }
+    },
+    "debut": "2026-12-06T11:00:00Z",
+    "competition": "Cambodian Premier League",
+    "competition_id": "14104"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "Genoa CFC",
+    "equipe_2": "Torino FC",
+    "1X2": {
+      "V1": "2.29",
+      "X": "3.13",
+      "V2": "3.4"
+    },
+    "Total_2.5": {
+      "Plus de": "2.24",
+      "Moins de": "1.63"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "0.5": {
+        "Plus de": "1.07",
+        "Moins de": "7.82"
+      },
+      "1.5": {
+        "Plus de": "1.39",
+        "Moins de": "2.93"
+      },
+      "2.5": {
+        "Plus de": "2.24",
+        "Moins de": "1.63"
+      },
+      "3.5": {
+        "Plus de": "4.11",
+        "Moins de": "1.22"
+      },
+      "4.5": {
+        "Plus de": "8.64",
+        "Moins de": "1.06"
+      }
+    },
+    "debut": "2026-12-06T11:30:00Z",
+    "competition": "Serie A",
+    "competition_id": "12097"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "FC Fakel Voronezh",
+    "equipe_2": "FK Rostov",
+    "1X2": {
+      "V1": "3.45",
+      "X": "3.15",
+      "V2": "2.21"
+    },
+    "Total_2.5": {
+      "Plus de": "2.52",
+      "Moins de": "1.49"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "0.5": {
+        "Plus de": "1.08",
+        "Moins de": "6.88"
+      },
+      "1.5": {
+        "Plus de": "1.48",
+        "Moins de": "2.54"
+      },
+      "2.5": {
+        "Plus de": "2.52",
+        "Moins de": "1.49"
+      },
+      "3.5": {
+        "Plus de": "4.99",
+        "Moins de": "1.15"
+      },
+      "4.5": {
+        "Plus de": "10.68",
+        "Moins de": "1.02"
+      }
+    },
+    "debut": "2026-12-06T11:30:00Z",
+    "competition": "Premier League",
+    "competition_id": "12563"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "FC Jurong Reserve",
+    "equipe_2": "Balestier Khalsa Reserve",
+    "1X2": {
+      "V1": "5.5",
+      "X": "4.74",
+      "V2": "1.41"
+    },
+    "Total_2.5": {
+      "Plus de": null,
+      "Moins de": null
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "debut": "2026-12-06T11:30:00Z",
+    "competition": "Premier League 2",
+    "competition_id": "17742"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "Ararat Yerevan FC",
+    "equipe_2": "FC Noah Yerevan",
+    "1X2": {
+      "V1": "11.41",
+      "X": "6.47",
+      "V2": "1.18"
+    },
+    "Total_2.5": {
+      "Plus de": "1.61",
+      "Moins de": "2.18"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "0.5": {
+        "Plus de": "1.01",
+        "Moins de": "11.71"
+      },
+      "1.5": {
+        "Plus de": "1.19",
+        "Moins de": "4.22"
+      },
+      "2.5": {
+        "Plus de": "1.61",
+        "Moins de": "2.18"
+      },
+      "3.5": {
+        "Plus de": "2.55",
+        "Moins de": "1.45"
+      },
+      "4.5": {
+        "Plus de": "4.51",
+        "Moins de": "1.17"
+      },
+      "5.5": {
+        "Plus de": "8.26",
+        "Moins de": "1.04"
+      }
+    },
+    "debut": "2026-12-06T12:00:00Z",
+    "competition": "Premier League",
+    "competition_id": "12833"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "Bandari FC",
+    "equipe_2": "Kenya Police FC",
+    "1X2": {
+      "V1": "3.34",
+      "X": "2.8",
+      "V2": "2.16"
+    },
+    "Total_2.5": {
+      "Plus de": null,
+      "Moins de": null
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "1.5": {
+        "Plus de": "1.61",
+        "Moins de": "2.09"
+      }
+    },
+    "debut": "2026-12-06T12:00:00Z",
+    "competition": "Premier League",
+    "competition_id": "12068"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "Tusker Football Club",
+    "equipe_2": "Mombasa United FC",
+    "1X2": {
+      "V1": "1.66",
+      "X": "3.24",
+      "V2": "4.81"
+    },
+    "Total_2.5": {
+      "Plus de": "2.27",
+      "Moins de": "1.52"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "1.5": {
+        "Plus de": "1.41",
+        "Moins de": "2.57"
+      },
+      "2.5": {
+        "Plus de": "2.27",
+        "Moins de": "1.52"
+      }
+    },
+    "debut": "2026-12-06T12:00:00Z",
+    "competition": "Premier League",
+    "competition_id": "12068"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "Burnley FC",
+    "equipe_2": "Preston North End",
+    "1X2": {
+      "V1": "1.7",
+      "X": "4.11",
+      "V2": "4.61"
+    },
+    "Total_2.5": {
+      "Plus de": "1.63",
+      "Moins de": "2.24"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "0.5": {
+        "Plus de": "1.02",
+        "Moins de": "12.87"
+      },
+      "1.5": {
+        "Plus de": "1.19",
+        "Moins de": "4.58"
+      },
+      "2.5": {
+        "Plus de": "1.63",
+        "Moins de": "2.24"
+      },
+      "3.5": {
+        "Plus de": "2.56",
+        "Moins de": "1.49"
+      },
+      "4.5": {
+        "Plus de": "4.61",
+        "Moins de": "1.19"
+      },
+      "5.5": {
+        "Plus de": "8.81",
+        "Moins de": "1.06"
+      }
+    },
+    "debut": "2026-12-06T12:00:00Z",
+    "competition": "Championship",
+    "competition_id": "12101"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "Sheger Ketema",
+    "equipe_2": "Sidama Bunna SC",
+    "1X2": {
+      "V1": "3.02",
+      "X": "2.56",
+      "V2": "2.51"
+    },
+    "Total_2.5": {
+      "Plus de": null,
+      "Moins de": null
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "1.5": {
+        "Plus de": "1.67",
+        "Moins de": "2.0"
+      }
+    },
+    "debut": "2026-12-06T12:00:00Z",
+    "competition": "Premier League",
+    "competition_id": "12747"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "Aps Bomet FC",
+    "equipe_2": "Posta Rangers FC",
+    "1X2": {
+      "V1": "1.89",
+      "X": "3.04",
+      "V2": "3.82"
+    },
+    "Total_2.5": {
+      "Plus de": "2.4",
+      "Moins de": "1.47"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "1.5": {
+        "Plus de": "1.45",
+        "Moins de": "2.42"
+      },
+      "2.5": {
+        "Plus de": "2.4",
+        "Moins de": "1.47"
+      }
+    },
+    "debut": "2026-12-06T12:00:00Z",
+    "competition": "Premier League",
+    "competition_id": "12068"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "Kakamega Homeboyz",
+    "equipe_2": "Migori Youth FC",
+    "1X2": {
+      "V1": "2.0",
+      "X": "2.9",
+      "V2": "3.64"
+    },
+    "Total_2.5": {
+      "Plus de": "2.57",
+      "Moins de": "1.41"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "1.5": {
+        "Plus de": "1.51",
+        "Moins de": "2.29"
+      },
+      "2.5": {
+        "Plus de": "2.57",
+        "Moins de": "1.41"
+      }
+    },
+    "debut": "2026-12-06T12:00:00Z",
+    "competition": "Premier League",
+    "competition_id": "12068"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "Saint George SC",
+    "equipe_2": "Halaba Ketema",
+    "1X2": {
+      "V1": "1.67",
+      "X": "3.25",
+      "V2": "4.65"
+    },
+    "Total_2.5": {
+      "Plus de": "2.39",
+      "Moins de": "1.47"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "1.5": {
+        "Plus de": "1.43",
+        "Moins de": "2.5"
+      },
+      "2.5": {
+        "Plus de": "2.39",
+        "Moins de": "1.47"
+      }
+    },
+    "debut": "2026-12-06T12:30:00Z",
+    "competition": "Premier League",
+    "competition_id": "12747"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "FC St. Pauli",
+    "equipe_2": "1. FC Heidenheim",
+    "1X2": {
+      "V1": "2.14",
+      "X": "3.68",
+      "V2": "3.11"
+    },
+    "Total_2.5": {
+      "Plus de": "1.55",
+      "Moins de": "2.36"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "1.5": {
+        "Plus de": "1.15",
+        "Moins de": "4.93"
+      },
+      "2.5": {
+        "Plus de": "1.55",
+        "Moins de": "2.36"
+      },
+      "3.5": {
+        "Plus de": "2.36",
+        "Moins de": "1.55"
+      },
+      "4.5": {
+        "Plus de": "4.18",
+        "Moins de": "1.2"
+      },
+      "5.5": {
+        "Plus de": "7.8",
+        "Moins de": "1.06"
+      }
+    },
+    "debut": "2026-12-06T12:30:00Z",
+    "competition": "2. Bundesliga",
+    "competition_id": "12091"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "VFL Wolfsburg",
+    "equipe_2": "1. FC Magdeburg",
+    "1X2": {
+      "V1": "1.75",
+      "X": "4.18",
+      "V2": "3.99"
+    },
+    "Total_2.5": {
+      "Plus de": "1.45",
+      "Moins de": "2.64"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "1.5": {
+        "Plus de": "1.12",
+        "Moins de": "5.68"
+      },
+      "2.5": {
+        "Plus de": "1.45",
+        "Moins de": "2.64"
+      },
+      "3.5": {
+        "Plus de": "2.12",
+        "Moins de": "1.67"
+      },
+      "4.5": {
+        "Plus de": "3.58",
+        "Moins de": "1.26"
+      },
+      "5.5": {
+        "Plus de": "6.51",
+        "Moins de": "1.09"
+      }
+    },
+    "debut": "2026-12-06T12:30:00Z",
+    "competition": "2. Bundesliga",
+    "competition_id": "12091"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "SV Darmstadt 98",
+    "equipe_2": "Eintracht Braunschweig",
+    "1X2": {
+      "V1": "2.4",
+      "X": "3.59",
+      "V2": "2.74"
+    },
+    "Total_2.5": {
+      "Plus de": "1.66",
+      "Moins de": "2.14"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "0.5": {
+        "Plus de": "1.01",
+        "Moins de": "12.17"
+      },
+      "1.5": {
+        "Plus de": "1.19",
+        "Moins de": "4.32"
+      },
+      "2.5": {
+        "Plus de": "1.66",
+        "Moins de": "2.14"
+      },
+      "3.5": {
+        "Plus de": "2.64",
+        "Moins de": "1.45"
+      },
+      "4.5": {
+        "Plus de": "4.86",
+        "Moins de": "1.16"
+      },
+      "5.5": {
+        "Plus de": "9.33",
+        "Moins de": "1.04"
+      }
+    },
+    "debut": "2026-12-06T12:30:00Z",
+    "competition": "2. Bundesliga",
+    "competition_id": "12091"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "RC Celta Fortuna",
+    "equipe_2": "RCD Mallorca",
+    "1X2": {
+      "V1": "4.09",
+      "X": "3.69",
+      "V2": "1.84"
+    },
+    "Total_2.5": {
+      "Plus de": "1.8",
+      "Moins de": "1.94"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "0.5": {
+        "Plus de": "1.02",
+        "Moins de": "10.71"
+      },
+      "1.5": {
+        "Plus de": "1.24",
+        "Moins de": "3.78"
+      },
+      "2.5": {
+        "Plus de": "1.8",
+        "Moins de": "1.94"
+      },
+      "3.5": {
+        "Plus de": "2.99",
+        "Moins de": "1.36"
+      },
+      "4.5": {
+        "Plus de": "5.74",
+        "Moins de": "1.12"
+      },
+      "5.5": {
+        "Plus de": "11.22",
+        "Moins de": "1.02"
+      }
+    },
+    "debut": "2026-12-06T13:00:00Z",
+    "competition": "LaLiga 2",
+    "competition_id": "12142"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "Nairobi United FC",
+    "equipe_2": "Ulinzi Stars FC",
+    "1X2": {
+      "V1": "1.89",
+      "X": "2.96",
+      "V2": "3.94"
+    },
+    "Total_2.5": {
+      "Plus de": "2.42",
+      "Moins de": "1.46"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "1.5": {
+        "Plus de": "1.46",
+        "Moins de": "2.42"
+      },
+      "2.5": {
+        "Plus de": "2.42",
+        "Moins de": "1.46"
+      }
+    },
+    "debut": "2026-12-06T13:00:00Z",
+    "competition": "Premier League",
+    "competition_id": "12068"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "Gor Mahia FC",
+    "equipe_2": "Leopards SC",
+    "1X2": {
+      "V1": "1.76",
+      "X": "3.14",
+      "V2": "4.32"
+    },
+    "Total_2.5": {
+      "Plus de": "2.4",
+      "Moins de": "1.47"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "1.5": {
+        "Plus de": "1.46",
+        "Moins de": "2.42"
+      },
+      "2.5": {
+        "Plus de": "2.4",
+        "Moins de": "1.47"
+      }
+    },
+    "debut": "2026-12-06T13:00:00Z",
+    "competition": "Premier League",
+    "competition_id": "12068"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "US Monastir",
+    "equipe_2": "Avenir S Marsa",
+    "1X2": {
+      "V1": "1.66",
+      "X": "3.15",
+      "V2": "5.91"
+    },
+    "Total_2.5": {
+      "Plus de": "3.04",
+      "Moins de": "1.33"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "0.5": {
+        "Plus de": "1.12",
+        "Moins de": "5.27"
+      },
+      "1.5": {
+        "Plus de": "1.65",
+        "Moins de": "2.11"
+      },
+      "2.5": {
+        "Plus de": "3.04",
+        "Moins de": "1.33"
+      },
+      "3.5": {
+        "Plus de": "6.26",
+        "Moins de": "1.09"
+      }
+    },
+    "debut": "2026-12-06T13:00:00Z",
+    "competition": "Ligue 1",
+    "competition_id": "12000"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "US Ben Guerdane",
+    "equipe_2": "CA Bizertin",
+    "1X2": {
+      "V1": "2.4",
+      "X": "2.59",
+      "V2": "3.5"
+    },
+    "Total_2.5": {
+      "Plus de": "2.95",
+      "Moins de": "1.35"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "0.5": {
+        "Plus de": "1.13",
+        "Moins de": "5.08"
+      },
+      "1.5": {
+        "Plus de": "1.6",
+        "Moins de": "2.19"
+      },
+      "2.5": {
+        "Plus de": "2.95",
+        "Moins de": "1.35"
+      },
+      "3.5": {
+        "Plus de": "5.89",
+        "Moins de": "1.1"
+      },
+      "4.5": {
+        "Plus de": "11.71",
+        "Moins de": "1.01"
+      }
+    },
+    "debut": "2026-12-06T13:00:00Z",
+    "competition": "Ligue 1",
+    "competition_id": "12000"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "SV Ried",
+    "equipe_2": "WSG Tirol",
+    "1X2": {
+      "V1": "2.19",
+      "X": "3.67",
+      "V2": "3.11"
+    },
+    "Total_2.5": {
+      "Plus de": "1.65",
+      "Moins de": "2.21"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "0.5": {
+        "Plus de": "1.02",
+        "Moins de": "12.56"
+      },
+      "1.5": {
+        "Plus de": "1.19",
+        "Moins de": "4.5"
+      },
+      "2.5": {
+        "Plus de": "1.65",
+        "Moins de": "2.21"
+      },
+      "3.5": {
+        "Plus de": "2.59",
+        "Moins de": "1.48"
+      },
+      "4.5": {
+        "Plus de": "4.72",
+        "Moins de": "1.18"
+      },
+      "5.5": {
+        "Plus de": "9.02",
+        "Moins de": "1.05"
+      }
+    },
+    "debut": "2026-12-06T13:30:00Z",
+    "competition": "Bundesliga",
+    "competition_id": "12339"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "Wolfsberger AC",
+    "equipe_2": "Austria Lustenau",
+    "1X2": {
+      "V1": "2.14",
+      "X": "3.73",
+      "V2": "3.17"
+    },
+    "Total_2.5": {
+      "Plus de": "1.63",
+      "Moins de": "2.24"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "0.5": {
+        "Plus de": "1.02",
+        "Moins de": "12.74"
+      },
+      "1.5": {
+        "Plus de": "1.19",
+        "Moins de": "4.6"
+      },
+      "2.5": {
+        "Plus de": "1.63",
+        "Moins de": "2.24"
+      },
+      "3.5": {
+        "Plus de": "2.54",
+        "Moins de": "1.5"
+      },
+      "4.5": {
+        "Plus de": "4.61",
+        "Moins de": "1.19"
+      },
+      "5.5": {
+        "Plus de": "8.75",
+        "Moins de": "1.06"
+      }
+    },
+    "debut": "2026-12-06T13:30:00Z",
+    "competition": "Bundesliga",
+    "competition_id": "12339"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "FSC Bukovyna Chernivtsi",
+    "equipe_2": "FC Chernomorets Odessa",
+    "1X2": {
+      "V1": "1.61",
+      "X": "3.96",
+      "V2": "4.83"
+    },
+    "Total_2.5": {
+      "Plus de": "1.76",
+      "Moins de": "1.96"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "0.5": {
+        "Plus de": "1.02",
+        "Moins de": "9.65"
+      },
+      "1.5": {
+        "Plus de": "1.23",
+        "Moins de": "3.72"
+      },
+      "2.5": {
+        "Plus de": "1.76",
+        "Moins de": "1.96"
+      },
+      "3.5": {
+        "Plus de": "2.89",
+        "Moins de": "1.36"
+      },
+      "4.5": {
+        "Plus de": "5.31",
+        "Moins de": "1.12"
+      },
+      "5.5": {
+        "Plus de": "9.65",
+        "Moins de": "1.02"
+      }
+    },
+    "debut": "2026-12-06T13:30:00Z",
+    "competition": "Premier League",
+    "competition_id": "12752"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "FC Shirak Gyumri",
+    "equipe_2": "FC Van Charentsavan",
+    "1X2": {
+      "V1": "1.73",
+      "X": "3.78",
+      "V2": "4.02"
+    },
+    "Total_2.5": {
+      "Plus de": "1.72",
+      "Moins de": "2.01"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "0.5": {
+        "Plus de": "1.02",
+        "Moins de": "9.83"
+      },
+      "1.5": {
+        "Plus de": "1.22",
+        "Moins de": "3.88"
+      },
+      "2.5": {
+        "Plus de": "1.72",
+        "Moins de": "2.01"
+      },
+      "3.5": {
+        "Plus de": "2.78",
+        "Moins de": "1.39"
+      },
+      "4.5": {
+        "Plus de": "5.08",
+        "Moins de": "1.13"
+      },
+      "5.5": {
+        "Plus de": "9.22",
+        "Moins de": "1.03"
+      }
+    },
+    "debut": "2026-12-06T14:00:00Z",
+    "competition": "Premier League",
+    "competition_id": "12833"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "Lazio Rome",
+    "equipe_2": "Atalanta BC",
+    "1X2": {
+      "V1": "2.01",
+      "X": "3.95",
+      "V2": "3.34"
+    },
+    "Total_2.5": {
+      "Plus de": "1.47",
+      "Moins de": "2.64"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "0.5": {
+        "Plus de": "1.01",
+        "Moins de": "15.35"
+      },
+      "1.5": {
+        "Plus de": "1.13",
+        "Moins de": "5.7"
+      },
+      "2.5": {
+        "Plus de": "1.47",
+        "Moins de": "2.64"
+      },
+      "3.5": {
+        "Plus de": "2.15",
+        "Moins de": "1.68"
+      },
+      "4.5": {
+        "Plus de": "3.64",
+        "Moins de": "1.27"
+      },
+      "5.5": {
+        "Plus de": "6.64",
+        "Moins de": "1.1"
+      }
+    },
+    "debut": "2026-12-06T14:00:00Z",
+    "competition": "Serie A",
+    "competition_id": "12097"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "Matebele",
+    "equipe_2": "Morupule Wanderers",
+    "1X2": {
+      "V1": "2.87",
+      "X": "3.01",
+      "V2": "2.28"
+    },
+    "Total_2.5": {
+      "Plus de": "2.26",
+      "Moins de": "1.52"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "1.5": {
+        "Plus de": "1.39",
+        "Moins de": "2.65"
+      },
+      "2.5": {
+        "Plus de": "2.26",
+        "Moins de": "1.52"
+      }
+    },
+    "debut": "2026-12-06T14:00:00Z",
+    "competition": "Premier League",
+    "competition_id": "12290"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "FK Spartak Moscow",
+    "equipe_2": "FK Dinamo Moscow",
+    "1X2": {
+      "V1": "2.12",
+      "X": "3.54",
+      "V2": "3.26"
+    },
+    "Total_2.5": {
+      "Plus de": "1.71",
+      "Moins de": "2.06"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "0.5": {
+        "Plus de": "1.02",
+        "Moins de": "11.36"
+      },
+      "1.5": {
+        "Plus de": "1.21",
+        "Moins de": "4.13"
+      },
+      "2.5": {
+        "Plus de": "1.71",
+        "Moins de": "2.06"
+      },
+      "3.5": {
+        "Plus de": "2.77",
+        "Moins de": "1.41"
+      },
+      "4.5": {
+        "Plus de": "5.2",
+        "Moins de": "1.14"
+      },
+      "5.5": {
+        "Plus de": "9.98",
+        "Moins de": "1.03"
+      }
+    },
+    "debut": "2026-12-06T14:00:00Z",
+    "competition": "Premier League",
+    "competition_id": "12563"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "Sumqayit FK",
+    "equipe_2": "Turan Tovuz",
+    "1X2": {
+      "V1": "4.51",
+      "X": "3.7",
+      "V2": "1.7"
+    },
+    "Total_2.5": {
+      "Plus de": "1.88",
+      "Moins de": "1.83"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "0.5": {
+        "Plus de": "1.03",
+        "Moins de": "8.86"
+      },
+      "1.5": {
+        "Plus de": "1.27",
+        "Moins de": "3.38"
+      },
+      "2.5": {
+        "Plus de": "1.88",
+        "Moins de": "1.83"
+      },
+      "3.5": {
+        "Plus de": "3.19",
+        "Moins de": "1.3"
+      },
+      "4.5": {
+        "Plus de": "6.1",
+        "Moins de": "1.09"
+      },
+      "5.5": {
+        "Plus de": "10.81",
+        "Moins de": "1.01"
+      }
+    },
+    "debut": "2026-12-06T14:00:00Z",
+    "competition": "Premier League",
+    "competition_id": "12586"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "ESTAC Troyes",
+    "equipe_2": "Olympique Lyon",
+    "1X2": {
+      "V1": "3.77",
+      "X": "3.6",
+      "V2": "1.97"
+    },
+    "Total_2.5": {
+      "Plus de": "1.84",
+      "Moins de": "1.93"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "0.5": {
+        "Plus de": "1.04",
+        "Moins de": "10.42"
+      },
+      "1.5": {
+        "Plus de": "1.26",
+        "Moins de": "3.73"
+      },
+      "2.5": {
+        "Plus de": "1.84",
+        "Moins de": "1.93"
+      },
+      "3.5": {
+        "Plus de": "3.1",
+        "Moins de": "1.36"
+      },
+      "4.5": {
+        "Plus de": "6.02",
+        "Moins de": "1.12"
+      },
+      "5.5": {
+        "Plus de": "11.7",
+        "Moins de": "1.03"
+      }
+    },
+    "debut": "2026-12-06T14:00:00Z",
+    "competition": "Ligue 1",
+    "competition_id": "12127"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "Marsaxlokk FC",
+    "equipe_2": "Valletta FC",
+    "1X2": {
+      "V1": "3.06",
+      "X": "3.11",
+      "V2": "2.27"
+    },
+    "Total_2.5": {
+      "Plus de": "2.09",
+      "Moins de": "1.66"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "0.5": {
+        "Plus de": "1.05",
+        "Moins de": "7.68"
+      },
+      "1.5": {
+        "Plus de": "1.34",
+        "Moins de": "3.0"
+      },
+      "2.5": {
+        "Plus de": "2.09",
+        "Moins de": "1.66"
+      },
+      "3.5": {
+        "Plus de": "3.68",
+        "Moins de": "1.24"
+      },
+      "4.5": {
+        "Plus de": "7.27",
+        "Moins de": "1.06"
+      }
+    },
+    "debut": "2026-12-06T14:00:00Z",
+    "competition": "Premier League",
+    "competition_id": "12336"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "Al Jahra",
+    "equipe_2": "AL Tadhamon",
+    "1X2": {
+      "V1": "3.02",
+      "X": "3.21",
+      "V2": "2.24"
+    },
+    "Total_2.5": {
+      "Plus de": "1.77",
+      "Moins de": "1.94"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "0.5": {
+        "Plus de": "1.03",
+        "Moins de": "9.39"
+      },
+      "1.5": {
+        "Plus de": "1.23",
+        "Moins de": "3.78"
+      },
+      "2.5": {
+        "Plus de": "1.77",
+        "Moins de": "1.94"
+      },
+      "3.5": {
+        "Plus de": "2.84",
+        "Moins de": "1.37"
+      },
+      "4.5": {
+        "Plus de": "5.31",
+        "Moins de": "1.12"
+      },
+      "5.5": {
+        "Plus de": "9.39",
+        "Moins de": "1.03"
+      }
+    },
+    "debut": "2026-12-06T14:20:00Z",
+    "competition": "Premier League",
+    "competition_id": "12695"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "Negelle Arsi",
+    "equipe_2": "Hawassa Kenema SC",
+    "1X2": {
+      "V1": "2.25",
+      "X": "2.66",
+      "V2": "3.35"
+    },
+    "Total_2.5": {
+      "Plus de": null,
+      "Moins de": null
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "1.5": {
+        "Plus de": "1.58",
+        "Moins de": "2.15"
+      }
+    },
+    "debut": "2026-12-06T15:00:00Z",
+    "competition": "Premier League",
+    "competition_id": "12747"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "Universidad de Concepcion",
+    "equipe_2": "CD Universidad Catolica",
+    "1X2": {
+      "V1": "4.08",
+      "X": "3.99",
+      "V2": "1.71"
+    },
+    "Total_2.5": {
+      "Plus de": "1.55",
+      "Moins de": "2.31"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "1.5": {
+        "Plus de": "1.16",
+        "Moins de": "4.66"
+      },
+      "2.5": {
+        "Plus de": "1.55",
+        "Moins de": "2.31"
+      },
+      "3.5": {
+        "Plus de": "2.37",
+        "Moins de": "1.52"
+      }
+    },
+    "debut": "2026-12-06T15:00:00Z",
+    "competition": "Primera Division",
+    "competition_id": "12199"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "CD Castellon",
+    "equipe_2": "UD Almeria",
+    "1X2": {
+      "V1": "1.73",
+      "X": "3.86",
+      "V2": "4.51"
+    },
+    "Total_2.5": {
+      "Plus de": "1.72",
+      "Moins de": "2.05"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "0.5": {
+        "Plus de": "1.02",
+        "Moins de": "11.44"
+      },
+      "1.5": {
+        "Plus de": "1.21",
+        "Moins de": "4.07"
+      },
+      "2.5": {
+        "Plus de": "1.72",
+        "Moins de": "2.05"
+      },
+      "3.5": {
+        "Plus de": "2.78",
+        "Moins de": "1.41"
+      },
+      "4.5": {
+        "Plus de": "5.23",
+        "Moins de": "1.14"
+      },
+      "5.5": {
+        "Plus de": "10.15",
+        "Moins de": "1.03"
+      }
+    },
+    "debut": "2026-12-06T15:15:00Z",
+    "competition": "LaLiga 2",
+    "competition_id": "12142"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "Horoya AC",
+    "equipe_2": "Pyramids FC",
+    "1X2": {
+      "V1": "5.54",
+      "X": "4.11",
+      "V2": "1.5"
+    },
+    "Total_2.5": {
+      "Plus de": "1.74",
+      "Moins de": "1.98"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "0.5": {
+        "Plus de": "1.02",
+        "Moins de": "9.83"
+      },
+      "1.5": {
+        "Plus de": "1.23",
+        "Moins de": "3.78"
+      },
+      "2.5": {
+        "Plus de": "1.74",
+        "Moins de": "1.98"
+      },
+      "3.5": {
+        "Plus de": "2.84",
+        "Moins de": "1.37"
+      },
+      "4.5": {
+        "Plus de": "5.27",
+        "Moins de": "1.12"
+      },
+      "5.5": {
+        "Plus de": "9.39",
+        "Moins de": "1.03"
+      }
+    },
+    "debut": "2026-12-06T16:00:00Z",
+    "competition": "Ligue des Champions CAF",
+    "competition_id": "12743"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "AS Kayes",
+    "equipe_2": "Binga FC",
+    "1X2": {
+      "V1": "3.73",
+      "X": "3.04",
+      "V2": "1.91"
+    },
+    "Total_2.5": {
+      "Plus de": "2.29",
+      "Moins de": "1.51"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "1.5": {
+        "Plus de": "1.42",
+        "Moins de": "2.53"
+      },
+      "2.5": {
+        "Plus de": "2.29",
+        "Moins de": "1.51"
+      }
+    },
+    "debut": "2026-12-06T16:00:00Z",
+    "competition": "Ligue 1",
+    "competition_id": "15077"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "Colombe Sportive Du Dja Et Lobo",
+    "equipe_2": "Simba SC",
+    "1X2": {
+      "V1": "3.61",
+      "X": "2.99",
+      "V2": "2.09"
+    },
+    "Total_2.5": {
+      "Plus de": "2.65",
+      "Moins de": "1.42"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "0.5": {
+        "Plus de": "1.1",
+        "Moins de": "5.89"
+      },
+      "1.5": {
+        "Plus de": "1.52",
+        "Moins de": "2.36"
+      },
+      "2.5": {
+        "Plus de": "2.65",
+        "Moins de": "1.42"
+      },
+      "3.5": {
+        "Plus de": "5.11",
+        "Moins de": "1.13"
+      },
+      "4.5": {
+        "Plus de": "9.83",
+        "Moins de": "1.02"
+      }
+    },
+    "debut": "2026-12-06T16:00:00Z",
+    "competition": "Ligue des Champions CAF",
+    "competition_id": "12743"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "Wiliete SC",
+    "equipe_2": "Atletico Petroleos de Luanda",
+    "1X2": {
+      "V1": "3.3",
+      "X": "2.97",
+      "V2": "2.22"
+    },
+    "Total_2.5": {
+      "Plus de": "2.61",
+      "Moins de": "1.44"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "0.5": {
+        "Plus de": "1.09",
+        "Moins de": "6.05"
+      },
+      "1.5": {
+        "Plus de": "1.52",
+        "Moins de": "2.37"
+      },
+      "2.5": {
+        "Plus de": "2.61",
+        "Moins de": "1.44"
+      },
+      "3.5": {
+        "Plus de": "5.11",
+        "Moins de": "1.13"
+      },
+      "4.5": {
+        "Plus de": "9.83",
+        "Moins de": "1.02"
+      }
+    },
+    "debut": "2026-12-06T16:00:00Z",
+    "competition": "Ligue des Champions CAF",
+    "competition_id": "12743"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "Kagera Sugar",
+    "equipe_2": "Namungo FC",
+    "1X2": {
+      "V1": "2.4",
+      "X": "2.89",
+      "V2": "2.79"
+    },
+    "Total_2.5": {
+      "Plus de": "2.24",
+      "Moins de": "1.53"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "1.5": {
+        "Plus de": "1.39",
+        "Moins de": "2.62"
+      },
+      "2.5": {
+        "Plus de": "2.24",
+        "Moins de": "1.53"
+      }
+    },
+    "debut": "2026-12-06T16:00:00Z",
+    "competition": "Premier League",
+    "competition_id": "12355"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "SK Sturm Graz",
+    "equipe_2": "FK Austria Wien",
+    "1X2": {
+      "V1": "1.82",
+      "X": "3.88",
+      "V2": "4.13"
+    },
+    "Total_2.5": {
+      "Plus de": "1.71",
+      "Moins de": "2.11"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "0.5": {
+        "Plus de": "1.02",
+        "Moins de": "11.93"
+      },
+      "1.5": {
+        "Plus de": "1.22",
+        "Moins de": "4.21"
+      },
+      "2.5": {
+        "Plus de": "1.71",
+        "Moins de": "2.11"
+      },
+      "3.5": {
+        "Plus de": "2.75",
+        "Moins de": "1.44"
+      },
+      "4.5": {
+        "Plus de": "5.11",
+        "Moins de": "1.16"
+      },
+      "5.5": {
+        "Plus de": "9.91",
+        "Moins de": "1.04"
+      }
+    },
+    "debut": "2026-12-06T16:00:00Z",
+    "competition": "Bundesliga",
+    "competition_id": "12339"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "Stade Rennais FC",
+    "equipe_2": "Stade Brest 29",
+    "1X2": {
+      "V1": "2.07",
+      "X": "3.78",
+      "V2": "3.32"
+    },
+    "Total_2.5": {
+      "Plus de": "1.62",
+      "Moins de": "2.26"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "0.5": {
+        "Plus de": "1.02",
+        "Moins de": "12.9"
+      },
+      "1.5": {
+        "Plus de": "1.18",
+        "Moins de": "4.65"
+      },
+      "2.5": {
+        "Plus de": "1.62",
+        "Moins de": "2.26"
+      },
+      "3.5": {
+        "Plus de": "2.52",
+        "Moins de": "1.51"
+      },
+      "4.5": {
+        "Plus de": "4.55",
+        "Moins de": "1.19"
+      },
+      "5.5": {
+        "Plus de": "8.62",
+        "Moins de": "1.06"
+      }
+    },
+    "debut": "2026-12-06T16:15:00Z",
+    "competition": "Ligue 1",
+    "competition_id": "12127"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "US Ouakam",
+    "equipe_2": "ASC Diambars",
+    "1X2": {
+      "V1": "2.96",
+      "X": "2.66",
+      "V2": "2.46"
+    },
+    "Total_2.5": {
+      "Plus de": null,
+      "Moins de": null
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "1.5": {
+        "Plus de": "1.6",
+        "Moins de": "2.1"
+      }
+    },
+    "debut": "2026-12-06T16:30:00Z",
+    "competition": "Premier League",
+    "competition_id": "12780"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "Mosta FC",
+    "equipe_2": "Zabbar Saint Patrick FC",
+    "1X2": {
+      "V1": "3.1",
+      "X": "3.43",
+      "V2": "2.1"
+    },
+    "Total_2.5": {
+      "Plus de": "1.73",
+      "Moins de": "1.99"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "0.5": {
+        "Plus de": "1.02",
+        "Moins de": "9.83"
+      },
+      "1.5": {
+        "Plus de": "1.22",
+        "Moins de": "3.88"
+      },
+      "2.5": {
+        "Plus de": "1.73",
+        "Moins de": "1.99"
+      },
+      "3.5": {
+        "Plus de": "2.8",
+        "Moins de": "1.38"
+      },
+      "4.5": {
+        "Plus de": "5.11",
+        "Moins de": "1.13"
+      },
+      "5.5": {
+        "Plus de": "9.22",
+        "Moins de": "1.03"
+      }
+    },
+    "debut": "2026-12-06T16:30:00Z",
+    "competition": "Premier League",
+    "competition_id": "12336"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "Guediawaye FC",
+    "equipe_2": "Hlm",
+    "1X2": {
+      "V1": "2.3",
+      "X": "2.7",
+      "V2": "3.19"
+    },
+    "Total_2.5": {
+      "Plus de": null,
+      "Moins de": null
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "1.5": {
+        "Plus de": "1.65",
+        "Moins de": "2.03"
+      }
+    },
+    "debut": "2026-12-06T16:30:00Z",
+    "competition": "Premier League",
+    "competition_id": "12780"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "FK Krasnodar",
+    "equipe_2": "FK Rubin Kazan",
+    "1X2": {
+      "V1": "1.75",
+      "X": "3.65",
+      "V2": "4.63"
+    },
+    "Total_2.5": {
+      "Plus de": "1.91",
+      "Moins de": "1.83"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "0.5": {
+        "Plus de": "1.03",
+        "Moins de": "9.72"
+      },
+      "1.5": {
+        "Plus de": "1.28",
+        "Moins de": "3.46"
+      },
+      "2.5": {
+        "Plus de": "1.91",
+        "Moins de": "1.83"
+      },
+      "3.5": {
+        "Plus de": "3.31",
+        "Moins de": "1.3"
+      },
+      "4.5": {
+        "Plus de": "6.53",
+        "Moins de": "1.09"
+      },
+      "5.5": {
+        "Plus de": "12.74",
+        "Moins de": "1.01"
+      }
+    },
+    "debut": "2026-12-06T16:30:00Z",
+    "competition": "Premier League",
+    "competition_id": "12563"
+  },
+  {
+    "bookmaker": "betpawa",
+    "equipe_1": "Stade de Mbour",
+    "equipe_2": "Essamaye FC",
+    "1X2": {
+      "V1": "2.8",
+      "X": "2.75",
+      "V2": "2.5"
+    },
+    "Total_2.5": {
+      "Plus de": "2.69",
+      "Moins de": "1.37"
+    },
+    "url": "https://www.betpawa.cm/events?categoryId=2&marketId=1X2",
+    "derniere_maj": "2026-12-05T19:59:26.991030+00:00",
+    "statut": "ok",
+    "Totals": {
+      "1.5": {
+        "Plus de": "1.55",
+        "Moins de": "2.19"
+      },
+      "2.5": {
+        "Plus de": "2.69",
+        "Moins de": "1.37"
+      }
+    },
+    "debut": "2026-12-06T16:30:00Z",
+    "competition": "Premier League",
+    "competition_id": "12780"
   }
 ]
