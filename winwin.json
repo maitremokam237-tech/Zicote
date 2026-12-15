@@ -1,42 +1,999 @@
 [
   {
     "bookmaker": "winwin",
-    "equipe_1": "Brindisi U19",
-    "equipe_2": "Manfredonia U19",
+    "equipe_1": "Al Riyadi Al Abassiya",
+    "equipe_2": "Tadamon Sour",
     "1X2": {
-      "V1": "2.33",
-      "V2": "2.44",
-      "X": "3.54"
+      "V2": "2.46",
+      "V1": "2.76",
+      "X": "2.83"
+    },
+    "Total_2.5": {
+      "Plus de": "2.28",
+      "Moins de": "1.533"
+    },
+    "url": "https://winwin.bet/fr/line/football",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
+    "statut": "ok",
+    "debut": "2026-12-15T12:15:00+00:00",
+    "competition": "Liban. Premier League",
+    "competition_en": "Lebanon. Premier League",
+    "competition_id": 2908998,
+    "equipe_1_en": "Al Riyadi Al Abassiya",
+    "equipe_2_en": "Tadamon Sour",
+    "Double_Chance": {
+      "12": "1.31",
+      "2X": "1.32",
+      "1X": "1.4"
+    },
+    "BTTS": {
+      "Non": "1.757",
+      "Oui": "1.92"
+    },
+    "Totals": {
+      "2.5": {
+        "Moins de": "1.533",
+        "Plus de": "2.28"
+      },
+      "1.5": {
+        "Plus de": "1.4",
+        "Moins de": "2.56"
+      },
+      "2": {
+        "Plus de": "1.7",
+        "Moins de": "1.94"
+      },
+      "3": {
+        "Plus de": "3.34",
+        "Moins de": "1.24"
+      },
+      "3.5": {
+        "Plus de": "4.1",
+        "Moins de": "1.16"
+      }
+    },
+    "Handicap": {
+      "2 (0)": "1.73",
+      "1 (0)": "1.94",
+      "1 (-1)": "4.95",
+      "2 (-1)": "4.2",
+      "1 (+1)": "1.153",
+      "2 (+1)": "1.106",
+      "1 (-1.5)": "5.9",
+      "2 (-1.5)": "5.1",
+      "1 (+1.5)": "1.1",
+      "2 (+1.5)": "1.068"
+    }
+  },
+  {
+    "bookmaker": "winwin",
+    "equipe_1": "Shabab Al-Sahel",
+    "equipe_2": "Al Akhaa Al Ahli Aley",
+    "1X2": {
+      "V1": "1.58",
+      "X": "3.44",
+      "V2": "5.39"
+    },
+    "Total_2.5": {
+      "Plus de": "2.05",
+      "Moins de": "1.66"
+    },
+    "url": "https://winwin.bet/fr/line/football",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
+    "statut": "ok",
+    "debut": "2026-12-15T12:15:00+00:00",
+    "competition": "Liban. Premier League",
+    "competition_en": "Lebanon. Premier League",
+    "competition_id": 2908998,
+    "equipe_1_en": "Shabab Al-Sahel",
+    "equipe_2_en": "Al Akhaa Al Ahli Aley",
+    "Double_Chance": {
+      "1X": "1.074",
+      "12": "1.21",
+      "2X": "2.09"
+    },
+    "BTTS": {
+      "Non": "1.674",
+      "Oui": "2.03"
+    },
+    "Totals": {
+      "2.5": {
+        "Moins de": "1.66",
+        "Plus de": "2.05"
+      },
+      "1.5": {
+        "Plus de": "1.33",
+        "Moins de": "2.83"
+      },
+      "2": {
+        "Plus de": "1.54",
+        "Moins de": "2.19"
+      },
+      "3": {
+        "Plus de": "2.92",
+        "Moins de": "1.31"
+      },
+      "3.5": {
+        "Plus de": "3.58",
+        "Moins de": "1.21"
+      }
+    },
+    "Handicap": {
+      "2 (+1.5)": "1.37",
+      "1 (-1.5)": "2.66",
+      "1 (0)": "1.179",
+      "2 (0)": "3.88",
+      "1 (-1)": "2.05",
+      "2 (+1)": "1.65",
+      "1 (-2)": "4.5",
+      "2 (+2)": "1.132",
+      "1 (-2.5)": "5.3",
+      "2 (+2.5)": "1.092"
+    }
+  },
+  {
+    "bookmaker": "winwin",
+    "equipe_1": "Uruguay U20",
+    "equipe_2": "Chili U20",
+    "1X2": {
+      "V1": "1.38",
+      "X": "4.43",
+      "V2": "6.22"
+    },
+    "Total_2.5": {
+      "Plus de": "1.6",
+      "Moins de": "2.14"
+    },
+    "url": "https://winwin.bet/fr/line/football",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
+    "statut": "ok",
+    "debut": "2026-12-15T13:00:00+00:00",
+    "competition": "Matchs amicaux U20. Équipes nationales",
+    "competition_en": "Friendlies U20. National Teams",
+    "competition_id": 1136839,
+    "equipe_1_en": "Uruguay U20",
+    "equipe_2_en": "Chile U20",
+    "Double_Chance": {
+      "1X": "1.05",
+      "12": "1.11",
+      "2X": "2.53"
+    },
+    "BTTS": {
+      "Oui": "1.76",
+      "Non": "1.9"
+    },
+    "Totals": {
+      "2.5": {
+        "Plus de": "1.6",
+        "Moins de": "2.14"
+      },
+      "2": {
+        "Plus de": "1.24",
+        "Moins de": "3.49"
+      },
+      "3": {
+        "Plus de": "2.05",
+        "Moins de": "1.65"
+      },
+      "3.5": {
+        "Plus de": "2.65",
+        "Moins de": "1.4"
+      }
+    },
+    "Handicap": {
+      "2 (+1.5)": "1.54",
+      "1 (-1.5)": "2.25",
+      "1 (-1)": "1.71",
+      "2 (+1)": "1.97"
+    }
+  },
+  {
+    "bookmaker": "winwin",
+    "equipe_1": "Cambuur U21",
+    "equipe_2": "Feyenoord U21",
+    "1X2": {
+      "V2": "1.84",
+      "V1": "3.275",
+      "X": "3.84"
+    },
+    "Total_2.5": {
+      "Plus de": "1.33",
+      "Moins de": "2.83"
+    },
+    "url": "https://winwin.bet/fr/line/football",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
+    "statut": "ok",
+    "debut": "2026-12-15T13:00:00+00:00",
+    "competition": "Championnat des Pays-Bas U21",
+    "competition_en": "Netherlands Championship U21",
+    "competition_id": 2137217,
+    "equipe_1_en": "Cambuur U21",
+    "equipe_2_en": "Feyenoord U21",
+    "Double_Chance": {
+      "12": "1.162",
+      "2X": "1.24",
+      "1X": "1.75"
+    },
+    "BTTS": {
+      "Oui": "1.35",
+      "Non": "2.861"
+    },
+    "Totals": {
+      "3.5": {
+        "Moins de": "1.78",
+        "Plus de": "1.89"
+      },
+      "2.5": {
+        "Plus de": "1.33",
+        "Moins de": "2.83"
+      },
+      "3": {
+        "Plus de": "1.5",
+        "Moins de": "2.28"
+      },
+      "4": {
+        "Plus de": "2.43",
+        "Moins de": "1.44"
+      },
+      "4.5": {
+        "Plus de": "2.92",
+        "Moins de": "1.31"
+      }
+    },
+    "Handicap": {
+      "2 (0)": "1.43",
+      "1 (0)": "2.46",
+      "1 (-1)": "5.3",
+      "2 (-1)": "2.41",
+      "1 (+1)": "1.47",
+      "2 (+1)": "1.09",
+      "1 (-1.5)": "6.05",
+      "2 (-1.5)": "2.97",
+      "1 (+1.5)": "1.3",
+      "2 (+1.5)": "1.064"
+    }
+  },
+  {
+    "bookmaker": "winwin",
+    "equipe_1": "Butras",
+    "equipe_2": "AS New Soger",
+    "1X2": {
+      "V1": "1.68",
+      "X": "3.1",
+      "V2": "5.25"
+    },
+    "Total_2.5": {
+      "Plus de": "2.94",
+      "Moins de": "1.33"
+    },
+    "url": "https://winwin.bet/fr/line/football",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
+    "statut": "ok",
+    "debut": "2026-12-15T13:00:00+00:00",
+    "competition": "Championnat du Congo RD. Ligue 1",
+    "competition_en": "Championship Congo DR. League 1",
+    "competition_id": 2331896,
+    "equipe_1_en": "Butras",
+    "equipe_2_en": "AS New Soger",
+    "Double_Chance": {
+      "12": "1.25",
+      "2X": "1.92"
+    },
+    "BTTS": {
+      "Non": "1.41",
+      "Oui": "2.62"
+    },
+    "Totals": {
+      "1.5": {
+        "Plus de": "1.56",
+        "Moins de": "2.21"
+      },
+      "2": {
+        "Plus de": "2.14",
+        "Moins de": "1.6"
+      },
+      "2.5": {
+        "Plus de": "2.94",
+        "Moins de": "1.33"
+      }
+    },
+    "Handicap": {
+      "2 (+1.5)": "1.23",
+      "1 (-1.5)": "3.54",
+      "1 (0)": "1.22",
+      "2 (0)": "3.7",
+      "1 (-1)": "2.56",
+      "2 (+1)": "1.42"
+    }
+  },
+  {
+    "bookmaker": "winwin",
+    "equipe_1": "Kitara",
+    "equipe_2": "NEC Bugolobi",
+    "1X2": {
+      "V1": "2.55",
+      "V2": "2.71",
+      "X": "2.77"
+    },
+    "Total_2.5": {
+      "Plus de": "2.66",
+      "Moins de": "1.37"
+    },
+    "url": "https://winwin.bet/fr/line/football",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
+    "statut": "ok",
+    "debut": "2026-12-15T13:00:00+00:00",
+    "competition": "Ouganda. Première Ligue",
+    "competition_en": "Uganda. Premier League",
+    "competition_id": 1156373,
+    "equipe_1_en": "Kitara",
+    "equipe_2_en": "NEC Bugolobi",
+    "Double_Chance": {
+      "12": "1.32",
+      "1X": "1.33",
+      "2X": "1.38"
+    },
+    "BTTS": {
+      "Non": "1.593",
+      "Oui": "2.16"
+    },
+    "Totals": {
+      "1.5": {
+        "Plus de": "1.55",
+        "Moins de": "2.24"
+      },
+      "0.5": {
+        "Plus de": "1.073",
+        "Moins de": "5.75"
+      },
+      "1": {
+        "Plus de": "1.135",
+        "Moins de": "4.45"
+      },
+      "2": {
+        "Plus de": "1.99",
+        "Moins de": "1.66"
+      },
+      "2.5": {
+        "Plus de": "2.66",
+        "Moins de": "1.37"
+      }
+    },
+    "Handicap": {
+      "1 (0)": "1.78",
+      "2 (0)": "1.88",
+      "1 (-1)": "4.85",
+      "2 (-1)": "5.3",
+      "1 (+1)": "1.09",
+      "2 (+1)": "1.113",
+      "1 (-1.5)": "5.95",
+      "2 (-1.5)": "6.45",
+      "1 (+1.5)": "1.052",
+      "2 (+1.5)": "1.067"
+    }
+  },
+  {
+    "bookmaker": "winwin",
+    "equipe_1": "Uganda People's Defence Force",
+    "equipe_2": "Kigezi Homeboys",
+    "1X2": {
+      "V1": "1.82",
+      "X": "3.08",
+      "V2": "4.27"
+    },
+    "Total_2.5": {
+      "Plus de": "2.18",
+      "Moins de": "1.58"
+    },
+    "url": "https://winwin.bet/fr/line/football",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
+    "statut": "ok",
+    "debut": "2026-12-15T13:00:00+00:00",
+    "competition": "Ouganda. Première Ligue",
+    "competition_en": "Uganda. Premier League",
+    "competition_id": 1156373,
+    "equipe_1_en": "Uganda People's Defence Force",
+    "equipe_2_en": "Kigezi Homeboys",
+    "Double_Chance": {
+      "1X": "1.136",
+      "12": "1.26",
+      "2X": "1.77"
+    },
+    "BTTS": {
+      "Non": "1.716",
+      "Oui": "1.97"
+    },
+    "Totals": {
+      "2.5": {
+        "Moins de": "1.58",
+        "Plus de": "2.18"
+      },
+      "1.5": {
+        "Plus de": "1.36",
+        "Moins de": "2.7"
+      },
+      "2": {
+        "Plus de": "1.63",
+        "Moins de": "2.03"
+      },
+      "3": {
+        "Plus de": "3.2",
+        "Moins de": "1.26"
+      },
+      "3.5": {
+        "Plus de": "3.95",
+        "Moins de": "1.173"
+      }
+    },
+    "Handicap": {
+      "1 (0)": "1.3",
+      "2 (0)": "2.97",
+      "1 (-1)": "2.625",
+      "2 (-1)": "9",
+      "1 (+1)": "1.006",
+      "2 (+1)": "1.4",
+      "1 (-1.5)": "3.34",
+      "2 (+1.5)": "1.24"
+    }
+  },
+  {
+    "bookmaker": "winwin",
+    "equipe_1": "El Gouna",
+    "equipe_2": "Abu Qair Semad",
+    "1X2": {
+      "V1": "2.44",
+      "X": "2.79",
+      "V2": "2.959"
+    },
+    "Total_2.5": {
+      "Plus de": "2.43",
+      "Moins de": "1.44"
+    },
+    "url": "https://winwin.bet/fr/line/football",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
+    "statut": "ok",
+    "debut": "2026-12-15T15:00:00+00:00",
+    "competition": "Championnat d'Égypte. Première Ligue",
+    "competition_en": "Egypt. Premier League",
+    "competition_id": 147087,
+    "equipe_1_en": "El Gouna",
+    "equipe_2_en": "Abu Qair Semad",
+    "Double_Chance": {
+      "1X": "1.3",
+      "12": "1.32",
+      "2X": "1.42"
+    },
+    "BTTS": {
+      "Non": "1.682",
+      "Oui": "2.04"
+    },
+    "Totals": {
+      "1.5": {
+        "Plus de": "1.46",
+        "Moins de": "2.46"
+      },
+      "0.5": {
+        "Plus de": "1.053",
+        "Moins de": "6.4"
+      },
+      "1": {
+        "Plus de": "1.103",
+        "Moins de": "5.05"
+      },
+      "2": {
+        "Plus de": "1.81",
+        "Moins de": "1.81"
+      },
+      "2.5": {
+        "Plus de": "2.43",
+        "Moins de": "1.44"
+      }
+    },
+    "Handicap": {
+      "1 (0)": "1.69",
+      "2 (0)": "1.99",
+      "1 (-1)": "4.4",
+      "2 (-1)": "5.8",
+      "1 (+1)": "1.072",
+      "2 (+1)": "1.139",
+      "1 (-1.5)": "5.5",
+      "2 (-1.5)": "7",
+      "1 (+1.5)": "1.039",
+      "2 (+1.5)": "1.083"
+    }
+  },
+  {
+    "bookmaker": "winwin",
+    "equipe_1": "à domicile",
+    "equipe_2": "à l'extérieur",
+    "1X2": {
+      "V2": "2.136",
+      "V1": "2.254",
+      "X": "5.47"
+    },
+    "Total_2.5": {
+      "Plus de": null,
+      "Moins de": null
+    },
+    "url": "https://winwin.bet/fr/line/football",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
+    "statut": "ok",
+    "debut": "2026-12-15T15:00:00+00:00",
+    "competition": "Championnat d'Égypte. Première Ligue",
+    "competition_en": "Egypt. Premier League",
+    "competition_id": 147087,
+    "equipe_1_en": "Home",
+    "equipe_2_en": "Away",
+    "Double_Chance": {
+      "12": "1.149",
+      "2X": "1.642",
+      "1X": "1.711"
+    },
+    "Totals": {
+      "6.5": {
+        "Plus de": "1.823",
+        "Moins de": "1.984"
+      },
+      "4.5": {
+        "Plus de": "1.2",
+        "Moins de": "4.555"
+      },
+      "5.5": {
+        "Plus de": "1.443",
+        "Moins de": "2.781"
+      },
+      "7.5": {
+        "Plus de": "2.424",
+        "Moins de": "1.562"
+      },
+      "8.5": {
+        "Plus de": "3.515",
+        "Moins de": "1.302"
+      }
+    },
+    "Handicap": {
+      "1 (+1.5)": "1.377",
+      "2 (-1.5)": "3.06",
+      "1 (-1)": "2.871",
+      "2 (-1)": "2.658",
+      "1 (+1)": "1.478",
+      "2 (+1)": "1.42",
+      "2 (-2)": "4.395",
+      "1 (+2)": "1.212",
+      "2 (-2.5)": "4.94",
+      "1 (+2.5)": "1.176"
+    }
+  },
+  {
+    "bookmaker": "winwin",
+    "equipe_1": "El Qanah",
+    "equipe_2": "Al Ittihad Alexandria",
+    "1X2": {
+      "V2": "2.61",
+      "X": "2.66",
+      "V1": "2.78"
+    },
+    "Total_2.5": {
+      "Plus de": "2.42",
+      "Moins de": "1.444"
+    },
+    "url": "https://winwin.bet/fr/line/football",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
+    "statut": "ok",
+    "debut": "2026-12-15T18:00:00+00:00",
+    "competition": "Championnat d'Égypte. Première Ligue",
+    "competition_en": "Egypt. Premier League",
+    "competition_id": 147087,
+    "equipe_1_en": "El Qanah",
+    "equipe_2_en": "Al Ittihad Alexandria",
+    "Double_Chance": {
+      "2X": "1.32",
+      "12": "1.35",
+      "1X": "1.363"
+    },
+    "BTTS": {
+      "Non": "1.702",
+      "Oui": "2.01"
+    },
+    "Totals": {
+      "1.5": {
+        "Plus de": "1.47",
+        "Moins de": "2.44"
+      },
+      "0.5": {
+        "Plus de": "1.073",
+        "Moins de": "5.75"
+      },
+      "1": {
+        "Plus de": "1.124",
+        "Moins de": "4.65"
+      },
+      "2": {
+        "Plus de": "1.81",
+        "Moins de": "1.81"
+      },
+      "2.5": {
+        "Plus de": "2.42",
+        "Moins de": "1.444"
+      }
+    },
+    "Handicap": {
+      "2 (0)": "1.77",
+      "1 (0)": "1.89",
+      "1 (-1)": "5.2",
+      "2 (-1)": "4.7",
+      "1 (+1)": "1.122",
+      "2 (+1)": "1.095",
+      "1 (-1.5)": "6.25",
+      "2 (-1.5)": "5.65",
+      "1 (+1.5)": "1.077",
+      "2 (+1.5)": "1.058"
+    }
+  },
+  {
+    "bookmaker": "winwin",
+    "equipe_1": "Wadi Degla",
+    "equipe_2": "Ceramica Cleopatra",
+    "1X2": {
+      "V2": "2.32",
+      "V1": "2.934",
+      "X": "2.99"
+    },
+    "Total_2.5": {
+      "Plus de": "2.12",
+      "Moins de": "1.615"
+    },
+    "url": "https://winwin.bet/fr/line/football",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
+    "statut": "ok",
+    "debut": "2026-12-15T18:00:00+00:00",
+    "competition": "Championnat d'Égypte. Première Ligue",
+    "competition_en": "Egypt. Premier League",
+    "competition_id": 147087,
+    "equipe_1_en": "Wadi Degla",
+    "equipe_2_en": "Ceramica Cleopatra",
+    "Double_Chance": {
+      "12": "1.28",
+      "2X": "1.31",
+      "1X": "1.47"
+    },
+    "BTTS": {
+      "Oui": "1.84",
+      "Non": "1.846"
+    },
+    "Totals": {
+      "2.5": {
+        "Moins de": "1.615",
+        "Plus de": "2.12"
+      },
+      "1.5": {
+        "Plus de": "1.35",
+        "Moins de": "2.74"
+      },
+      "2": {
+        "Plus de": "1.59",
+        "Moins de": "2.1"
+      },
+      "3": {
+        "Plus de": "3.05",
+        "Moins de": "1.285"
+      },
+      "3.5": {
+        "Plus de": "3.74",
+        "Moins de": "1.193"
+      }
+    },
+    "Handicap": {
+      "2 (0)": "1.65",
+      "1 (0)": "2.05",
+      "1 (-1)": "5.15",
+      "2 (-1)": "3.74",
+      "1 (+1)": "1.193",
+      "2 (+1)": "1.097",
+      "1 (-1.5)": "6.05",
+      "2 (-1.5)": "4.6",
+      "1 (+1.5)": "1.126",
+      "2 (+1.5)": "1.063"
+    }
+  },
+  {
+    "bookmaker": "winwin",
+    "equipe_1": "Barnsley",
+    "equipe_2": "Milton Keynes Dons",
+    "1X2": {
+      "V2": "2",
+      "V1": "3.25",
+      "X": "3.82"
+    },
+    "Total_2.5": {
+      "Plus de": "1.41",
+      "Moins de": "2.52"
+    },
+    "url": "https://winwin.bet/fr/line/football",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
+    "statut": "ok",
+    "debut": "2026-12-15T19:45:00+00:00",
+    "competition": "Angleterre. Ligue 1",
+    "competition_en": "England. League One",
+    "competition_id": 13709,
+    "equipe_1_en": "Barnsley",
+    "equipe_2_en": "Milton Keynes Dons",
+    "Double_Chance": {
+      "12": "1.24",
+      "2X": "1.31",
+      "1X": "1.76"
+    },
+    "BTTS": {
+      "Oui": "1.41",
+      "Non": "2.69"
+    },
+    "Totals": {
+      "3.5": {
+        "Moins de": "1.66",
+        "Plus de": "2.14"
+      },
+      "2.5": {
+        "Plus de": "1.41",
+        "Moins de": "2.52"
+      },
+      "3": {
+        "Plus de": "1.66",
+        "Moins de": "2.01"
+      },
+      "4": {
+        "Plus de": "2.875",
+        "Moins de": "1.33"
+      },
+      "4.5": {
+        "Plus de": "3.5",
+        "Moins de": "1.22"
+      }
+    },
+    "Handicap": {
+      "2 (0)": "1.51",
+      "1 (0)": "2.43",
+      "1 (-1)": "5.55",
+      "2 (-1)": "2.66",
+      "1 (+1)": "1.37",
+      "2 (+1)": "1.081",
+      "1 (-1.5)": "6.45",
+      "2 (-1.5)": "3.34",
+      "1 (+1.5)": "1.24",
+      "2 (+1.5)": "1.052"
+    }
+  },
+  {
+    "bookmaker": "winwin",
+    "equipe_1": "Doncaster Rovers",
+    "equipe_2": "Oxford United",
+    "1X2": {
+      "V2": "2.2",
+      "V1": "3.03",
+      "X": "3.5"
     },
     "Total_2.5": {
       "Plus de": "1.61",
-      "Moins de": "2.13"
+      "Moins de": "2.07"
     },
     "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
     "statut": "ok",
-    "debut": "2026-12-14T13:30:00+00:00",
-    "competition": "Championnat d'Italie U19",
-    "competition_en": "Italy Championship U19",
-    "competition_id": 1710061,
-    "equipe_1_en": "Brindisi U19",
-    "equipe_2_en": "Manfredonia U19",
+    "debut": "2026-12-15T19:45:00+00:00",
+    "competition": "Angleterre. Ligue 1",
+    "competition_en": "England. League One",
+    "competition_id": 13709,
+    "equipe_1_en": "Doncaster Rovers",
+    "equipe_2_en": "Oxford United",
     "Double_Chance": {
-      "12": "1.192",
-      "1X": "1.41",
-      "2X": "1.45"
+      "12": "1.27",
+      "2X": "1.35",
+      "1X": "1.63"
     },
     "BTTS": {
-      "Oui": "1.51",
-      "Non": "2.338"
+      "Oui": "1.54",
+      "Non": "2.317"
     },
     "Totals": {
       "2.5": {
         "Plus de": "1.61",
-        "Moins de": "2.13"
+        "Moins de": "2.07"
       },
       "1.5": {
-        "Plus de": "1.15",
+        "Plus de": "1.169",
+        "Moins de": "4"
+      },
+      "2": {
+        "Plus de": "1.26",
+        "Moins de": "3.2"
+      },
+      "3": {
+        "Plus de": "2.01",
+        "Moins de": "1.66"
+      },
+      "3.5": {
+        "Plus de": "2.59",
+        "Moins de": "1.46"
+      }
+    },
+    "Handicap": {
+      "2 (0)": "1.61",
+      "1 (0)": "2.21",
+      "1 (-1)": "4.9",
+      "2 (-1)": "3.08",
+      "1 (+1)": "1.28",
+      "2 (+1)": "1.11",
+      "1 (-1.5)": "5.7",
+      "2 (-1.5)": "3.8",
+      "1 (+1.5)": "1.188",
+      "2 (+1.5)": "1.076"
+    }
+  },
+  {
+    "bookmaker": "winwin",
+    "equipe_1": "Peterborough United",
+    "equipe_2": "Notts County",
+    "1X2": {
+      "V1": "2.31",
+      "V2": "2.842",
+      "X": "3.5"
+    },
+    "Total_2.5": {
+      "Plus de": "1.86",
+      "Moins de": "1.88"
+    },
+    "url": "https://winwin.bet/fr/line/football",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
+    "statut": "ok",
+    "debut": "2026-12-15T19:45:00+00:00",
+    "competition": "Angleterre. Ligue 1",
+    "competition_en": "England. League One",
+    "competition_id": 13709,
+    "equipe_1_en": "Peterborough United",
+    "equipe_2_en": "Notts County",
+    "Double_Chance": {
+      "12": "1.27",
+      "1X": "1.39",
+      "2X": "1.57"
+    },
+    "BTTS": {
+      "Oui": "1.68",
+      "Non": "2.06"
+    },
+    "Totals": {
+      "2.5": {
+        "Plus de": "1.86",
+        "Moins de": "1.88"
+      },
+      "1.5": {
+        "Plus de": "1.23",
+        "Moins de": "3.42"
+      },
+      "2": {
+        "Plus de": "1.38",
+        "Moins de": "2.66"
+      },
+      "3": {
+        "Plus de": "2.47",
+        "Moins de": "1.44"
+      },
+      "3.5": {
+        "Plus de": "3.08",
+        "Moins de": "1.28"
+      }
+    },
+    "Handicap": {
+      "1 (0)": "1.69",
+      "2 (0)": "2.07",
+      "1 (-1)": "3.58",
+      "2 (-1)": "5",
+      "1 (+1)": "1.105",
+      "2 (+1)": "1.21",
+      "1 (-1.5)": "4.55",
+      "2 (-1.5)": "6.05",
+      "1 (+1.5)": "1.064",
+      "2 (+1.5)": "1.13"
+    }
+  },
+  {
+    "bookmaker": "winwin",
+    "equipe_1": "à domicile",
+    "equipe_2": "à l'extérieur",
+    "1X2": {
+      "V2": "1.933",
+      "V1": "2.454",
+      "X": "6.44"
+    },
+    "Total_2.5": {
+      "Plus de": null,
+      "Moins de": null
+    },
+    "url": "https://winwin.bet/fr/line/football",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
+    "statut": "ok",
+    "debut": "2026-12-15T19:45:00+00:00",
+    "competition": "Angleterre. Ligue 1",
+    "competition_en": "England. League One",
+    "competition_id": 13709,
+    "equipe_1_en": "Home",
+    "equipe_2_en": "Away",
+    "Double_Chance": {
+      "12": "1.114",
+      "2X": "1.554",
+      "1X": "1.887"
+    },
+    "Totals": {
+      "9.5": {
+        "Moins de": "1.748",
+        "Plus de": "2.08"
+      },
+      "7.5": {
+        "Plus de": "1.382",
+        "Moins de": "3.035"
+      },
+      "8.5": {
+        "Plus de": "1.67",
+        "Moins de": "2.204"
+      },
+      "10.5": {
+        "Plus de": "2.745",
+        "Moins de": "1.453"
+      },
+      "11.5": {
+        "Plus de": "3.87",
+        "Moins de": "1.259"
+      }
+    },
+    "Handicap": {
+      "1 (+1.5)": "1.537",
+      "2 (-1.5)": "2.488",
+      "1 (-1)": "3.07",
+      "2 (-1)": "2.202",
+      "1 (+1)": "1.671",
+      "2 (+1)": "1.375",
+      "2 (-2)": "3.135",
+      "1 (+2)": "1.362",
+      "2 (-2.5)": "3.515",
+      "1 (+2.5)": "1.302"
+    }
+  },
+  {
+    "bookmaker": "winwin",
+    "equipe_1": "Dunfermline Athletic",
+    "equipe_2": "Greenock Morton",
+    "1X2": {
+      "V1": "1.22",
+      "X": "5.1",
+      "V2": "11.1"
+    },
+    "Total_2.5": {
+      "Plus de": "1.6",
+      "Moins de": "2.15"
+    },
+    "url": "https://winwin.bet/fr/line/football",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
+    "statut": "ok",
+    "debut": "2026-12-15T19:45:00+00:00",
+    "competition": "Écosse. Championship",
+    "competition_en": "Scotland. Championship",
+    "competition_id": 281713,
+    "equipe_1_en": "Dunfermline Athletic",
+    "equipe_2_en": "Greenock Morton",
+    "Double_Chance": {
+      "1X": "1.012",
+      "12": "1.085",
+      "2X": "3.44"
+    },
+    "BTTS": {
+      "Non": "1.641",
+      "Oui": "2.1"
+    },
+    "Totals": {
+      "2.5": {
+        "Plus de": "1.6",
+        "Moins de": "2.15"
+      },
+      "1.5": {
+        "Plus de": "1.149",
         "Moins de": "4.25"
       },
       "2": {
@@ -44,452 +1001,392 @@
         "Moins de": "3.34"
       },
       "3": {
-        "Plus de": "2",
-        "Moins de": "1.65"
+        "Plus de": "1.96",
+        "Moins de": "1.68"
       },
       "3.5": {
-        "Plus de": "2.56",
-        "Moins de": "1.4"
+        "Plus de": "2.46",
+        "Moins de": "1.43"
       }
     },
     "Handicap": {
-      "1 (0)": "1.79",
-      "2 (0)": "1.87",
-      "1 (-1)": "3.84",
-      "2 (-1)": "4.1",
-      "1 (+1)": "1.161",
-      "2 (+1)": "1.184",
-      "1 (-1.5)": "4.75",
-      "2 (-1.5)": "5",
-      "1 (+1.5)": "1.104",
-      "2 (+1.5)": "1.119"
+      "1 (-1.5)": "1.76",
+      "2 (+1.5)": "1.9",
+      "1 (0)": "1.013",
+      "2 (0)": "8.6",
+      "1 (-1)": "1.34",
+      "2 (+1)": "2.78",
+      "1 (-2)": "2.28",
+      "2 (+2)": "1.5",
+      "1 (-2.5)": "2.875",
+      "2 (+2.5)": "1.32"
     }
   },
   {
     "bookmaker": "winwin",
-    "equipe_1": "Ben Aknoun",
-    "equipe_2": "MC Alger",
+    "equipe_1": "Manchester City",
+    "equipe_2": "Bradford City",
     "1X2": {
-      "V2": "1.97",
-      "X": "2.77",
-      "V1": "4.225"
+      "V1": "1.148",
+      "X": "10.3",
+      "V2": "20"
     },
     "Total_2.5": {
-      "Plus de": "2.81",
-      "Moins de": "1.333"
+      "Plus de": "1.282",
+      "Moins de": "3.6"
     },
     "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
     "statut": "ok",
-    "debut": "2026-12-14T14:00:00+00:00",
-    "competition": "Algérie. Ligue 1",
-    "competition_en": "Algeria. Ligue 1",
-    "competition_id": 28645,
-    "equipe_1_en": "Ben Aknoun",
-    "equipe_2_en": "MC Alger",
+    "debut": "2026-12-15T20:00:00+00:00",
+    "competition": "Angleterre. Coupe de la Ligue",
+    "competition_en": "England. League Cup",
+    "competition_id": 119237,
+    "equipe_1_en": "Manchester City",
+    "equipe_2_en": "Bradford City",
     "Double_Chance": {
-      "2X": "1.145",
-      "12": "1.33",
-      "1X": "1.66"
+      "1X": "1.012",
+      "12": "1.076",
+      "2X": "6.45"
     },
     "BTTS": {
-      "Non": "1.497",
-      "Oui": "2.4"
-    },
-    "Totals": {
-      "1.5": {
-        "Plus de": "1.61",
-        "Moins de": "2.13"
-      },
-      "0.5": {
-        "Plus de": "1.101",
-        "Moins de": "5.1"
-      },
-      "1": {
-        "Plus de": "1.176",
-        "Moins de": "3.92"
-      },
-      "2": {
-        "Plus de": "2.12",
-        "Moins de": "1.58"
-      },
-      "2.5": {
-        "Plus de": "2.81",
-        "Moins de": "1.333"
-      }
-    },
-    "Handicap": {
-      "2 (0)": "1.36",
-      "1 (0)": "2.78",
-      "1 (-1)": "8.8",
-      "2 (-1)": "3.05",
-      "1 (+1)": "1.285",
-      "2 (+1)": "1.008",
-      "2 (-1.5)": "3.98",
-      "1 (+1.5)": "1.17"
-    }
-  },
-  {
-    "bookmaker": "winwin",
-    "equipe_1": "Lekie Filles (Femmes)",
-    "equipe_2": "Hemle (Women)",
-    "1X2": {
-      "V1": "1.067",
-      "X": "9.15",
-      "V2": "21"
-    },
-    "Total_2.5": {
-      "Plus de": "1.335",
-      "Moins de": "2.65"
-    },
-    "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
-    "statut": "ok",
-    "debut": "2026-12-14T14:00:00+00:00",
-    "competition": "Championnat du Cameroun. Femmes",
-    "competition_en": "Cameroon Championship. Women",
-    "competition_id": 1897330,
-    "equipe_1_en": "Lekie Filles (Women)",
-    "equipe_2_en": "Hemle (Women)",
-    "Double_Chance": {
-      "1X": "1.001",
-      "12": "1.016",
-      "2X": "6.4"
+      "Non": "1.796",
+      "Oui": "1.93"
     },
     "Totals": {
       "3.5": {
-        "Moins de": "1.684",
-        "Plus de": "2.003"
+        "Plus de": "1.806",
+        "Moins de": "2.167"
       },
       "2.5": {
-        "Plus de": "1.335",
-        "Moins de": "2.65"
+        "Plus de": "1.282",
+        "Moins de": "3.6"
       },
       "3": {
-        "Plus de": "1.557",
-        "Moins de": "2.123"
+        "Plus de": "1.419",
+        "Moins de": "2.962"
       },
       "4": {
-        "Plus de": "2.637",
-        "Moins de": "1.358"
+        "Plus de": "2.176",
+        "Moins de": "1.734"
       },
       "4.5": {
-        "Plus de": "3.13",
-        "Moins de": "1.233"
+        "Plus de": "2.626",
+        "Moins de": "1.498"
       }
     },
     "Handicap": {
-      "2 (+2.5)": "1.615",
-      "1 (-2.5)": "1.975",
-      "1 (-1.5)": "1.372",
-      "2 (+1.5)": "2.61",
-      "1 (-2)": "1.58",
-      "2 (+2)": "2.054",
-      "1 (-3)": "2.721",
-      "2 (+3)": "1.312",
-      "1 (-3.5)": "3.255",
-      "2 (+3.5)": "1.21"
+      "2 (+2.5)": "1.918",
+      "1 (-2.5)": "2.024",
+      "1 (-1.5)": "1.387",
+      "2 (+1.5)": "2.926",
+      "1 (-2)": "1.595",
+      "2 (+2)": "2.392",
+      "1 (-3)": "2.581",
+      "2 (+3)": "1.532",
+      "1 (-3.5)": "3.095",
+      "2 (+3.5)": "1.367"
     }
   },
   {
     "bookmaker": "winwin",
-    "equipe_1": "Koweït SC",
-    "equipe_2": "Al Fahaheel",
+    "equipe_1": "Al-Kawkab",
+    "equipe_2": "Al-Shoulla Al Kharj",
     "1X2": {
-      "V1": "1.073",
-      "X": "7.4",
-      "V2": "18"
+      "V2": "2.39",
+      "V1": "2.64",
+      "X": "3.08"
     },
     "Total_2.5": {
-      "Plus de": "1.27",
-      "Moins de": "3.14"
+      "Plus de": "1.94",
+      "Moins de": "1.74"
     },
     "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
     "statut": "ok",
-    "debut": "2026-12-14T14:20:00+00:00",
-    "competition": "Championnat du Koweït",
-    "competition_en": "Kuwait. Premier League",
-    "competition_id": 14003,
-    "equipe_1_en": "Al Kuwait SC",
-    "equipe_2_en": "Al Fahaheel",
+    "debut": "2026-12-15T12:10:00+00:00",
+    "competition": "Arabie saoudite. Division 2",
+    "competition_en": "Saudi Arabia. Division 2",
+    "competition_id": 22983,
+    "equipe_1_en": "Al-Kawkab",
+    "equipe_2_en": "Al-Shoulla Al Kharj",
     "Double_Chance": {
-      "12": "1.014",
-      "1X": "1.017",
-      "2X": "5.3"
+      "12": "1.26",
+      "2X": "1.35",
+      "1X": "1.43"
     },
     "BTTS": {
-      "Non": "1.705",
-      "Oui": "1.99"
-    },
-    "Totals": {
-      "3.5": {
-        "Plus de": "1.74",
-        "Moins de": "1.94"
-      },
-      "2.5": {
-        "Plus de": "1.27",
-        "Moins de": "3.14"
-      },
-      "3": {
-        "Plus de": "1.4",
-        "Moins de": "2.56"
-      },
-      "4": {
-        "Plus de": "2.14",
-        "Moins de": "1.57"
-      },
-      "4.5": {
-        "Plus de": "2.59",
-        "Moins de": "1.39"
-      }
-    },
-    "Handicap": {
-      "2 (+2.5)": "1.76",
-      "1 (-2.5)": "1.9",
-      "1 (-1.5)": "1.36",
-      "2 (+1.5)": "2.7",
-      "1 (-2)": "1.53",
-      "2 (+2)": "2.21",
-      "1 (-3)": "2.43",
-      "2 (+3)": "1.44",
-      "1 (-3.5)": "2.92",
-      "2 (+3.5)": "1.31"
-    }
-  },
-  {
-    "bookmaker": "winwin",
-    "equipe_1": "Al-Riyadh U21",
-    "equipe_2": "Al-Hilal Riyadh U21",
-    "1X2": {
-      "V2": "2.07",
-      "V1": "3",
-      "X": "3.42"
-    },
-    "Total_2.5": {
-      "Plus de": "1.69",
-      "Moins de": "2.01"
-    },
-    "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
-    "statut": "ok",
-    "debut": "2026-12-14T14:45:00+00:00",
-    "competition": "Championnat d'Arabie saoudite U21",
-    "competition_en": "Saudi Arabia Championship U21",
-    "competition_id": 1672590,
-    "equipe_1_en": "Al-Riyadh U21",
-    "equipe_2_en": "Al-Hilal Riyadh U21",
-    "Double_Chance": {
-      "12": "1.21",
-      "2X": "1.285",
-      "1X": "1.58"
-    },
-    "BTTS": {
-      "Oui": "1.57",
-      "Non": "2.203"
+      "Oui": "1.727",
+      "Non": "1.954"
     },
     "Totals": {
       "2.5": {
-        "Plus de": "1.69",
-        "Moins de": "2.01"
+        "Moins de": "1.74",
+        "Plus de": "1.94"
       },
       "1.5": {
-        "Plus de": "1.177",
-        "Moins de": "3.9"
-      },
-      "2": {
         "Plus de": "1.285",
         "Moins de": "3.05"
       },
+      "2": {
+        "Plus de": "1.47",
+        "Moins de": "2.35"
+      },
       "3": {
-        "Plus de": "2.15",
-        "Moins de": "1.56"
+        "Plus de": "2.66",
+        "Moins de": "1.37"
       },
       "3.5": {
-        "Plus de": "2.74",
-        "Moins de": "1.35"
+        "Plus de": "3.28",
+        "Moins de": "1.25"
       }
     },
     "Handicap": {
-      "2 (0)": "1.56",
-      "1 (0)": "2.21",
-      "1 (-1)": "5.45",
-      "2 (-1)": "3.08",
-      "1 (+1)": "1.28",
-      "2 (+1)": "1.084",
-      "1 (-1.5)": "6.5",
-      "2 (-1.5)": "3.95",
-      "1 (+1.5)": "1.173",
-      "2 (+1.5)": "1.051"
+      "2 (0)": "1.75",
+      "1 (0)": "1.909",
+      "1 (-1)": "4.55",
+      "2 (-1)": "3.9",
+      "1 (+1)": "1.177",
+      "2 (+1)": "1.13",
+      "1 (-1.5)": "5.4",
+      "2 (-1.5)": "4.75",
+      "1 (+1.5)": "1.118",
+      "2 (+1.5)": "1.087"
     }
   },
   {
     "bookmaker": "winwin",
-    "equipe_1": "Al Hazem U21",
-    "equipe_2": "Al-Faisaly Harmah U21",
+    "equipe_1": "Shimshon Tel-Aviv Football Club",
+    "equipe_2": "Hapoel Azor",
     "1X2": {
-      "V1": "1.49",
-      "X": "4.15",
-      "V2": "5.06"
+      "V1": "2.27",
+      "V2": "2.938",
+      "X": "3.05"
     },
     "Total_2.5": {
-      "Plus de": "1.49",
-      "Moins de": "2.3"
+      "Plus de": "2.05",
+      "Moins de": "1.66"
     },
     "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
     "statut": "ok",
-    "debut": "2026-12-14T14:55:00+00:00",
-    "competition": "Championnat d'Arabie saoudite U21",
-    "competition_en": "Saudi Arabia Championship U21",
-    "competition_id": 1672590,
-    "equipe_1_en": "Al Hazem U21",
-    "equipe_2_en": "Al-Faisaly Harmah U21",
+    "debut": "2026-12-15T12:15:00+00:00",
+    "competition": "Championnat d'Israël. League Alef. Sud",
+    "competition_en": "Israel. Liga Alef. South",
+    "competition_id": 21481,
+    "equipe_1_en": "Shimshon Tel Aviv",
+    "equipe_2_en": "Hapoel Azor",
     "Double_Chance": {
-      "1X": "1.093",
-      "12": "1.136",
-      "2X": "2.25"
+      "12": "1.26",
+      "1X": "1.3",
+      "2X": "1.48"
+    },
+    "BTTS": {
+      "Oui": "1.79",
+      "Non": "1.881"
+    },
+    "Totals": {
+      "2.5": {
+        "Moins de": "1.66",
+        "Plus de": "2.05"
+      },
+      "1.5": {
+        "Plus de": "1.3",
+        "Moins de": "2.97"
+      },
+      "2": {
+        "Plus de": "1.52",
+        "Moins de": "2.24"
+      },
+      "3": {
+        "Plus de": "2.92",
+        "Moins de": "1.31"
+      },
+      "3.5": {
+        "Plus de": "3.68",
+        "Moins de": "1.2"
+      }
+    },
+    "Handicap": {
+      "1 (0)": "1.64",
+      "2 (0)": "2.06",
+      "1 (-1)": "3.78",
+      "2 (-1)": "5.5",
+      "1 (+1)": "1.082",
+      "2 (+1)": "1.189",
+      "1 (-1.5)": "4.75",
+      "2 (-1.5)": "6.6",
+      "1 (+1.5)": "1.048",
+      "2 (+1.5)": "1.117"
+    }
+  },
+  {
+    "bookmaker": "winwin",
+    "equipe_1": "Al-Bukayriyah",
+    "equipe_2": "Jeddah Club",
+    "1X2": {
+      "V1": "2",
+      "X": "3.04",
+      "V2": "3.58"
+    },
+    "Total_2.5": {
+      "Plus de": "2.2",
+      "Moins de": "1.57"
+    },
+    "url": "https://winwin.bet/fr/line/football",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
+    "statut": "ok",
+    "debut": "2026-12-15T12:20:00+00:00",
+    "competition": "Arabie saoudite. Division 1",
+    "competition_en": "Saudi Arabia. Division 1",
+    "competition_id": 245547,
+    "equipe_1_en": "Al-Bukayriyah",
+    "equipe_2_en": "Jeddah Club",
+    "Double_Chance": {
+      "1X": "1.2",
+      "12": "1.27",
+      "2X": "1.63"
+    },
+    "BTTS": {
+      "Non": "1.747",
+      "Oui": "1.93"
+    },
+    "Totals": {
+      "2.5": {
+        "Moins de": "1.57",
+        "Plus de": "2.2"
+      },
+      "1.5": {
+        "Plus de": "1.38",
+        "Moins de": "2.625"
+      },
+      "2": {
+        "Plus de": "1.65",
+        "Moins de": "2"
+      },
+      "3": {
+        "Plus de": "3.28",
+        "Moins de": "1.25"
+      },
+      "3.5": {
+        "Plus de": "3.96",
+        "Moins de": "1.172"
+      }
+    },
+    "Handicap": {
+      "1 (0)": "1.44",
+      "2 (0)": "2.5",
+      "1 (-1)": "2.97",
+      "2 (-1)": "6.9",
+      "1 (+1)": "1.041",
+      "2 (+1)": "1.3",
+      "1 (-1.5)": "3.84",
+      "2 (-1.5)": "7.8",
+      "1 (+1.5)": "1.023",
+      "2 (+1.5)": "1.184"
+    }
+  },
+  {
+    "bookmaker": "winwin",
+    "equipe_1": "Al-Arabi Al Saudi",
+    "equipe_2": "Al-Lewaa",
+    "1X2": {
+      "V1": "2.41",
+      "V2": "2.51",
+      "X": "3.24"
+    },
+    "Total_2.5": {
+      "Plus de": "1.727",
+      "Moins de": "1.952"
+    },
+    "url": "https://winwin.bet/fr/line/football",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
+    "statut": "ok",
+    "debut": "2026-12-15T12:20:00+00:00",
+    "competition": "Arabie saoudite. Division 2",
+    "competition_en": "Saudi Arabia. Division 2",
+    "competition_id": 22983,
+    "equipe_1_en": "Al-Arabi Al Saudi",
+    "equipe_2_en": "Al-Lewaa",
+    "Double_Chance": {
+      "12": "1.24",
+      "1X": "1.39",
+      "2X": "1.42"
     },
     "BTTS": {
       "Oui": "1.58",
       "Non": "2.191"
     },
     "Totals": {
-      "3.5": {
-        "Moins de": "1.52",
-        "Plus de": "2.31"
-      },
       "2.5": {
-        "Plus de": "1.49",
-        "Moins de": "2.3"
+        "Plus de": "1.727",
+        "Moins de": "1.952"
       },
-      "3": {
-        "Plus de": "1.8",
-        "Moins de": "1.82"
-      },
-      "4": {
-        "Plus de": "3.28",
-        "Moins de": "1.25"
-      },
-      "4.5": {
-        "Plus de": "3.92",
-        "Moins de": "1.175"
-      }
-    },
-    "Handicap": {
-      "2 (+1.5)": "1.47",
-      "1 (-1.5)": "2.35",
-      "1 (0)": "1.182",
-      "2 (0)": "3.85",
-      "1 (-1)": "1.833",
-      "2 (+1)": "1.82",
-      "1 (-2)": "3.58",
-      "2 (+2)": "1.21",
-      "1 (-2.5)": "4.3",
-      "2 (+2.5)": "1.147"
-    }
-  },
-  {
-    "bookmaker": "winwin",
-    "equipe_1": "Smouha",
-    "equipe_2": "Zamalek",
-    "1X2": {
-      "V2": "2.17",
-      "X": "2.68",
-      "V1": "3.67"
-    },
-    "Total_2.5": {
-      "Plus de": "2.69",
-      "Moins de": "1.363"
-    },
-    "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
-    "statut": "ok",
-    "debut": "2026-12-14T15:00:00+00:00",
-    "competition": "Championnat d'Égypte. Première Ligue",
-    "competition_en": "Egypt. Premier League",
-    "competition_id": 147087,
-    "equipe_1_en": "Smouha",
-    "equipe_2_en": "Zamalek",
-    "Double_Chance": {
-      "2X": "1.195",
-      "12": "1.35",
-      "1X": "1.533"
-    },
-    "BTTS": {
-      "Non": "1.569",
-      "Oui": "2.23"
-    },
-    "Totals": {
       "1.5": {
-        "Plus de": "1.56",
-        "Moins de": "2.22"
-      },
-      "0.5": {
-        "Plus de": "1.09",
-        "Moins de": "5.3"
-      },
-      "1": {
-        "Plus de": "1.158",
-        "Moins de": "4.15"
+        "Plus de": "1.197",
+        "Moins de": "3.7"
       },
       "2": {
-        "Plus de": "2",
-        "Moins de": "1.65"
+        "Plus de": "1.32",
+        "Moins de": "2.875"
       },
-      "2.5": {
-        "Plus de": "2.69",
-        "Moins de": "1.363"
+      "3": {
+        "Plus de": "2.21",
+        "Moins de": "1.53"
+      },
+      "3.5": {
+        "Plus de": "2.78",
+        "Moins de": "1.34"
       }
     },
     "Handicap": {
-      "2 (0)": "1.47",
-      "1 (0)": "2.41",
-      "1 (-1)": "7.7",
-      "2 (-1)": "3.58",
-      "1 (+1)": "1.21",
-      "2 (+1)": "1.025",
-      "1 (-1.5)": "8.8",
-      "2 (-1.5)": "4.55",
-      "1 (+1.5)": "1.129",
-      "2 (+1.5)": "1.008"
+      "1 (0)": "1.8",
+      "2 (0)": "1.86",
+      "1 (-1)": "3.94",
+      "2 (-1)": "4.2",
+      "1 (+1)": "1.155",
+      "2 (+1)": "1.174",
+      "1 (-1.5)": "4.8",
+      "2 (-1.5)": "5.05",
+      "1 (+1.5)": "1.103",
+      "2 (+1.5)": "1.115"
     }
   },
   {
     "bookmaker": "winwin",
-    "equipe_1": "ZED",
-    "equipe_2": "Petrojet",
+    "equipe_1": "Jubbah",
+    "equipe_2": "Al-Rawdhah",
     "1X2": {
-      "V1": "2.02",
-      "X": "3",
-      "V2": "3.595"
+      "V2": "2.375",
+      "V1": "2.77",
+      "X": "2.94"
     },
     "Total_2.5": {
-      "Plus de": "2.17",
-      "Moins de": "1.59"
+      "Plus de": "2.18",
+      "Moins de": "1.58"
     },
     "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
     "statut": "ok",
-    "debut": "2026-12-14T15:00:00+00:00",
-    "competition": "Championnat d'Égypte. Première Ligue",
-    "competition_en": "Egypt. Premier League",
-    "competition_id": 147087,
-    "equipe_1_en": "ZED",
-    "equipe_2_en": "Petrojet",
+    "debut": "2026-12-15T12:25:00+00:00",
+    "competition": "Arabie saoudite. Division 2",
+    "competition_en": "Saudi Arabia. Division 2",
+    "competition_id": 22983,
+    "equipe_1_en": "Jubbah",
+    "equipe_2_en": "Al-Rawdhah",
     "Double_Chance": {
-      "1X": "1.21",
       "12": "1.28",
-      "2X": "1.62"
+      "2X": "1.32",
+      "1X": "1.43"
     },
     "BTTS": {
-      "Non": "1.784",
-      "Oui": "1.909"
+      "Non": "1.819",
+      "Oui": "1.85"
     },
     "Totals": {
       "2.5": {
-        "Moins de": "1.59",
-        "Plus de": "2.17"
+        "Moins de": "1.58",
+        "Plus de": "2.18"
       },
       "1.5": {
         "Plus de": "1.35",
@@ -504,177 +1401,373 @@
         "Moins de": "1.26"
       },
       "3.5": {
-        "Plus de": "3.98",
-        "Moins de": "1.17"
+        "Plus de": "4",
+        "Moins de": "1.168"
       }
     },
     "Handicap": {
-      "1 (0)": "1.44",
-      "2 (0)": "2.5",
-      "1 (-1)": "3.14",
-      "2 (-1)": "7.5",
-      "1 (+1)": "1.029",
-      "2 (+1)": "1.27",
-      "1 (-1.5)": "4.05",
-      "2 (-1.5)": "8.7",
-      "1 (+1.5)": "1.01",
-      "2 (+1.5)": "1.165"
+      "2 (0)": "1.7",
+      "1 (0)": "1.98",
+      "1 (-1)": "5.3",
+      "2 (-1)": "4.2",
+      "1 (+1)": "1.155",
+      "2 (+1)": "1.09",
+      "1 (-1.5)": "6.45",
+      "2 (-1.5)": "5.2",
+      "1 (+1.5)": "1.095",
+      "2 (+1.5)": "1.052"
     }
   },
   {
     "bookmaker": "winwin",
-    "equipe_1": "à domicile",
-    "equipe_2": "à l'extérieur",
+    "equipe_1": "Damac",
+    "equipe_2": "Al-Raed",
     "1X2": {
-      "V1": "1.224",
-      "V2": "6.95",
-      "X": "10.7"
+      "V1": "1.95",
+      "X": "3.18",
+      "V2": "3.545"
+    },
+    "Total_2.5": {
+      "Plus de": "1.9",
+      "Moins de": "1.77"
+    },
+    "url": "https://winwin.bet/fr/line/football",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
+    "statut": "ok",
+    "debut": "2026-12-15T12:30:00+00:00",
+    "competition": "Arabie saoudite. Division 1",
+    "competition_en": "Saudi Arabia. Division 1",
+    "competition_id": 245547,
+    "equipe_1_en": "Damac",
+    "equipe_2_en": "Al-Raed",
+    "Double_Chance": {
+      "1X": "1.21",
+      "12": "1.24",
+      "2X": "1.66"
+    },
+    "BTTS": {
+      "Oui": "1.75",
+      "Non": "1.932"
+    },
+    "Totals": {
+      "2.5": {
+        "Moins de": "1.77",
+        "Plus de": "1.9"
+      },
+      "1.5": {
+        "Plus de": "1.27",
+        "Moins de": "3.14"
+      },
+      "2": {
+        "Plus de": "1.44",
+        "Moins de": "2.43"
+      },
+      "3": {
+        "Plus de": "2.56",
+        "Moins de": "1.4"
+      },
+      "3.5": {
+        "Plus de": "3.14",
+        "Moins de": "1.27"
+      }
+    },
+    "Handicap": {
+      "1 (0)": "1.43",
+      "2 (0)": "2.53",
+      "1 (-1)": "2.78",
+      "2 (-1)": "6.5",
+      "1 (+1)": "1.051",
+      "2 (+1)": "1.34",
+      "1 (-1.5)": "3.5",
+      "2 (-1.5)": "7.4",
+      "1 (+1.5)": "1.031",
+      "2 (+1.5)": "1.22"
+    }
+  },
+  {
+    "bookmaker": "winwin",
+    "equipe_1": "Mohammedan Dhaka",
+    "equipe_2": "City Club Dhaka",
+    "1X2": {
+      "V1": "1.36",
+      "X": "4.15",
+      "V2": "7.5"
+    },
+    "Total_2.5": {
+      "Plus de": "1.45",
+      "Moins de": "2.41"
+    },
+    "url": "https://winwin.bet/fr/line/football",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
+    "statut": "ok",
+    "debut": "2026-12-15T12:30:00+00:00",
+    "competition": "Coupe du Bangladesh de football",
+    "competition_en": "Bangladesh. Federation Cup",
+    "competition_id": 957641,
+    "equipe_1_en": "Mohammedan Dhaka",
+    "equipe_2_en": "City Club Dhaka",
+    "Double_Chance": {
+      "1X": "1.02",
+      "12": "1.136",
+      "2X": "2.63"
+    },
+    "BTTS": {
+      "Oui": "1.65",
+      "Non": "2.067"
+    },
+    "Totals": {
+      "3.5": {
+        "Moins de": "1.615",
+        "Plus de": "2.12"
+      },
+      "2.5": {
+        "Plus de": "1.45",
+        "Moins de": "2.41"
+      },
+      "3": {
+        "Plus de": "1.69",
+        "Moins de": "1.95"
+      },
+      "4": {
+        "Plus de": "2.875",
+        "Moins de": "1.32"
+      },
+      "4.5": {
+        "Plus de": "3.42",
+        "Moins de": "1.23"
+      }
+    },
+    "Handicap": {
+      "2 (+1.5)": "1.69",
+      "1 (-1.5)": "1.95",
+      "1 (0)": "1.079",
+      "2 (0)": "5.6",
+      "1 (-1)": "1.56",
+      "2 (+1)": "2.21",
+      "1 (-2)": "2.625",
+      "2 (+2)": "1.38",
+      "1 (-2.5)": "3.14",
+      "2 (+2.5)": "1.27"
+    }
+  },
+  {
+    "bookmaker": "winwin",
+    "equipe_1": "Al Qous",
+    "equipe_2": "Al-Entesar",
+    "1X2": {
+      "V2": "2.11",
+      "V1": "2.725",
+      "X": "3.72"
+    },
+    "Total_2.5": {
+      "Plus de": "1.54",
+      "Moins de": "2.26"
+    },
+    "url": "https://winwin.bet/fr/line/football",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
+    "statut": "ok",
+    "debut": "2026-12-15T12:35:00+00:00",
+    "competition": "Arabie saoudite. Division 2",
+    "competition_en": "Saudi Arabia. Division 2",
+    "competition_id": 22983,
+    "equipe_1_en": "Al Qous",
+    "equipe_2_en": "Al-Entesar",
+    "Double_Chance": {
+      "12": "1.17",
+      "2X": "1.34",
+      "1X": "1.55"
+    },
+    "BTTS": {
+      "Oui": "1.48",
+      "Non": "2.39"
+    },
+    "Totals": {
+      "2.5": {
+        "Plus de": "1.54",
+        "Moins de": "2.26"
+      },
+      "2": {
+        "Plus de": "1.2",
+        "Moins de": "3.81"
+      },
+      "3": {
+        "Plus de": "1.92",
+        "Moins de": "1.75"
+      },
+      "3.5": {
+        "Plus de": "2.48",
+        "Moins de": "1.45"
+      }
+    },
+    "Handicap": {
+      "2 (0)": "1.64",
+      "1 (0)": "2.08",
+      "2 (-1)": "3.32",
+      "1 (+1)": "1.26"
+    }
+  },
+  {
+    "bookmaker": "winwin",
+    "equipe_1": "Najran",
+    "equipe_2": "Qilwah",
+    "1X2": {
+      "V1": "2.31",
+      "V2": "2.886",
+      "X": "3.04"
+    },
+    "Total_2.5": {
+      "Plus de": "2.06",
+      "Moins de": "1.65"
+    },
+    "url": "https://winwin.bet/fr/line/football",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
+    "statut": "ok",
+    "debut": "2026-12-15T12:35:00+00:00",
+    "competition": "Arabie saoudite. Division 2",
+    "competition_en": "Saudi Arabia. Division 2",
+    "competition_id": 22983,
+    "equipe_1_en": "Najran",
+    "equipe_2_en": "Qilwah",
+    "Double_Chance": {
+      "12": "1.27",
+      "1X": "1.31",
+      "2X": "1.47"
+    },
+    "BTTS": {
+      "Oui": "1.8",
+      "Non": "1.871"
+    },
+    "Totals": {
+      "2.5": {
+        "Moins de": "1.65",
+        "Plus de": "2.06"
+      },
+      "1.5": {
+        "Plus de": "1.31",
+        "Moins de": "2.92"
+      },
+      "2": {
+        "Plus de": "1.53",
+        "Moins de": "2.21"
+      },
+      "3": {
+        "Plus de": "2.97",
+        "Moins de": "1.3"
+      },
+      "3.5": {
+        "Plus de": "3.72",
+        "Moins de": "1.196"
+      }
+    },
+    "Handicap": {
+      "1 (0)": "1.66",
+      "2 (0)": "2.03",
+      "1 (-1)": "3.9",
+      "2 (-1)": "5.35",
+      "1 (+1)": "1.088",
+      "2 (+1)": "1.178",
+      "1 (-1.5)": "4.9",
+      "2 (-1.5)": "6.45",
+      "1 (+1.5)": "1.052",
+      "2 (+1.5)": "1.11"
+    }
+  },
+  {
+    "bookmaker": "winwin",
+    "equipe_1": "Colchester United U21",
+    "equipe_2": "Coventry City U21",
+    "1X2": {
+      "V2": "1.36",
+      "X": "5.35",
+      "V1": "5.36"
     },
     "Total_2.5": {
       "Plus de": null,
       "Moins de": null
     },
     "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
     "statut": "ok",
-    "debut": "2026-12-14T15:00:00+00:00",
-    "competition": "Championnat d'Égypte. Première Ligue",
-    "competition_en": "Egypt. Premier League",
-    "competition_id": 147087,
-    "equipe_1_en": "Home",
-    "equipe_2_en": "Away",
+    "debut": "2026-12-15T13:00:00+00:00",
+    "competition": "Angleterre U21. Development League",
+    "competition_en": "England. Development League U21",
+    "competition_id": 928187,
+    "equipe_1_en": "Colchester United U21",
+    "equipe_2_en": "Coventry City U21",
     "Double_Chance": {
-      "12": "1.042",
-      "1X": "1.098",
-      "2X": "4.37"
-    },
-    "Totals": {
-      "10.5": {
-        "Moins de": "1.747",
-        "Plus de": "2.083"
-      },
-      "8.5": {
-        "Plus de": "1.407",
-        "Moins de": "2.923"
-      },
-      "9.5": {
-        "Plus de": "1.688",
-        "Moins de": "2.173"
-      },
-      "11.5": {
-        "Plus de": "2.708",
-        "Moins de": "1.463"
-      },
-      "12.5": {
-        "Plus de": "3.745",
-        "Moins de": "1.273"
-      }
-    },
-    "Handicap": {
-      "2 (+3.5)": "1.767",
-      "1 (-3.5)": "2.054",
-      "1 (-2.5)": "1.665",
-      "2 (+2.5)": "2.212",
-      "1 (-3)": "1.834",
-      "2 (+3)": "1.971",
-      "1 (-4)": "2.397",
-      "2 (+4)": "1.574",
-      "1 (-4.5)": "2.685",
-      "2 (+4.5)": "1.47"
-    }
-  },
-  {
-    "bookmaker": "winwin",
-    "equipe_1": "FUS Rabat (Femmes)",
-    "equipe_2": "Union Touarga (Femmes)",
-    "1X2": {
-      "V1": "1.73",
-      "X": "3.64",
-      "V2": "3.895"
-    },
-    "Total_2.5": {
-      "Plus de": "1.65",
-      "Moins de": "2.06"
-    },
-    "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
-    "statut": "ok",
-    "debut": "2026-12-14T15:00:00+00:00",
-    "competition": "Championnat du Maroc. Femmes",
-    "competition_en": "Morocco Championship. Women",
-    "competition_id": 2140152,
-    "equipe_1_en": "FUS Rabat (Women)",
-    "equipe_2_en": "Union Touarga (Women)",
-    "Double_Chance": {
-      "1X": "1.165",
-      "12": "1.181",
-      "2X": "1.87"
-    },
-    "Totals": {
-      "2.5": {
-        "Plus de": "1.65",
-        "Moins de": "2.06"
-      },
-      "1.5": {
-        "Plus de": "1.165",
-        "Moins de": "4.05"
-      },
-      "2": {
-        "Plus de": "1.27",
-        "Moins de": "3.14"
-      },
-      "3": {
-        "Plus de": "2.08",
-        "Moins de": "1.6"
-      },
-      "3.5": {
-        "Plus de": "2.625",
-        "Moins de": "1.38"
-      }
-    },
-    "Handicap": {
-      "1 (0)": "1.31",
-      "2 (0)": "2.92",
-      "1 (-1)": "2.36",
-      "2 (-1)": "7.9",
-      "1 (+1)": "1.021",
-      "2 (+1)": "1.49",
-      "1 (-1.5)": "3.04",
-      "2 (-1.5)": "9",
-      "1 (+1.5)": "1.006",
-      "2 (+1.5)": "1.29"
-    }
-  },
-  {
-    "bookmaker": "winwin",
-    "equipe_1": "UD Leiria U23",
-    "equipe_2": "Braga U23",
-    "1X2": {
-      "V1": "2.34",
-      "V2": "2.43",
-      "X": "3.54"
-    },
-    "Total_2.5": {
-      "Plus de": "1.44",
-      "Moins de": "2.43"
-    },
-    "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
-    "statut": "ok",
-    "debut": "2026-12-14T15:00:00+00:00",
-    "competition": "Championnat du Portugal U23",
-    "competition_en": "Portugal Championship U23",
-    "competition_id": 1794797,
-    "equipe_1_en": "UD Leiria U23",
-    "equipe_2_en": "Braga U23",
-    "Double_Chance": {
-      "12": "1.192",
-      "1X": "1.41",
-      "2X": "1.444"
+      "12": "1.07",
+      "2X": "1.079",
+      "1X": "2.63"
     },
     "BTTS": {
-      "Oui": "1.4",
-      "Non": "2.661"
+      "Oui": "1.23",
+      "Non": "3.61"
+    },
+    "Totals": {
+      "4.5": {
+        "Moins de": "1.75",
+        "Plus de": "1.93"
+      },
+      "3.5": {
+        "Plus de": "1.38",
+        "Moins de": "2.625"
+      },
+      "4": {
+        "Plus de": "1.56",
+        "Moins de": "2.15"
+      },
+      "5": {
+        "Plus de": "2.43",
+        "Moins de": "1.44"
+      },
+      "5.5": {
+        "Plus de": "2.92",
+        "Moins de": "1.31"
+      }
+    },
+    "Handicap": {
+      "1 (+1.5)": "1.72",
+      "2 (-1.5)": "1.909",
+      "1 (0)": "4.3",
+      "2 (0)": "1.146",
+      "2 (-1)": "1.56",
+      "1 (+1)": "2.21",
+      "2 (-2)": "2.49",
+      "1 (+2)": "1.42",
+      "2 (-2.5)": "2.97",
+      "1 (+2.5)": "1.3"
+    }
+  },
+  {
+    "bookmaker": "winwin",
+    "equipe_1": "Fleetwood Town U21",
+    "equipe_2": "Sheffield United U21",
+    "1X2": {
+      "V2": "1.89",
+      "V1": "3.155",
+      "X": "3.8"
+    },
+    "Total_2.5": {
+      "Plus de": "1.42",
+      "Moins de": "2.49"
+    },
+    "url": "https://winwin.bet/fr/line/football",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
+    "statut": "ok",
+    "debut": "2026-12-15T13:00:00+00:00",
+    "competition": "Angleterre U21. Development League",
+    "competition_en": "England. Development League U21",
+    "competition_id": 928187,
+    "equipe_1_en": "Fleetwood Town U21",
+    "equipe_2_en": "Sheffield United U21",
+    "Double_Chance": {
+      "12": "1.165",
+      "2X": "1.26",
+      "1X": "1.71"
+    },
+    "BTTS": {
+      "Oui": "1.42",
+      "Non": "2.589"
     },
     "Totals": {
       "3.5": {
@@ -682,127 +1775,523 @@
         "Plus de": "2.13"
       },
       "2.5": {
-        "Plus de": "1.44",
-        "Moins de": "2.43"
+        "Plus de": "1.42",
+        "Moins de": "2.49"
       },
       "3": {
-        "Plus de": "1.68",
-        "Moins de": "1.96"
+        "Plus de": "1.666",
+        "Moins de": "1.98"
       },
       "4": {
+        "Plus de": "2.875",
+        "Moins de": "1.32"
+      },
+      "4.5": {
+        "Plus de": "3.42",
+        "Moins de": "1.23"
+      }
+    },
+    "Handicap": {
+      "2 (0)": "1.46",
+      "1 (0)": "2.375",
+      "1 (-1)": "5.2",
+      "2 (-1)": "2.6",
+      "1 (+1)": "1.41",
+      "2 (+1)": "1.095",
+      "1 (-1.5)": "5.95",
+      "2 (-1.5)": "3.14",
+      "1 (+1.5)": "1.27",
+      "2 (+1.5)": "1.066"
+    }
+  },
+  {
+    "bookmaker": "winwin",
+    "equipe_1": "Huddersfield Town U21",
+    "equipe_2": "Bolton Wanderers U21",
+    "1X2": {
+      "V1": "1.72",
+      "V2": "3.39",
+      "X": "4.3"
+    },
+    "Total_2.5": {
+      "Plus de": null,
+      "Moins de": null
+    },
+    "url": "https://winwin.bet/fr/line/football",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
+    "statut": "ok",
+    "debut": "2026-12-15T13:00:00+00:00",
+    "competition": "Angleterre U21. Development League",
+    "competition_en": "England. Development League U21",
+    "competition_id": 928187,
+    "equipe_1_en": "Huddersfield Town U21",
+    "equipe_2_en": "Bolton Wanderers U21",
+    "Double_Chance": {
+      "12": "1.125",
+      "1X": "1.22",
+      "2X": "1.88"
+    },
+    "BTTS": {
+      "Oui": "1.21",
+      "Non": "3.785"
+    },
+    "Totals": {
+      "4.5": {
+        "Moins de": "1.58",
+        "Plus de": "2.18"
+      },
+      "3.5": {
+        "Plus de": "1.5",
+        "Moins de": "2.28"
+      },
+      "4": {
+        "Plus de": "1.76",
+        "Moins de": "1.86"
+      },
+      "5": {
         "Plus de": "2.92",
         "Moins de": "1.31"
       },
-      "4.5": {
-        "Plus de": "3.48",
-        "Moins de": "1.222"
+      "5.5": {
+        "Plus de": "3.42",
+        "Moins de": "1.23"
       }
     },
     "Handicap": {
-      "1 (0)": "1.8",
-      "2 (0)": "1.86",
-      "1 (-1)": "3.5",
-      "2 (-1)": "3.74",
-      "1 (+1)": "1.194",
-      "2 (+1)": "1.22",
-      "1 (-1.5)": "4.25",
-      "2 (-1.5)": "4.45",
-      "1 (+1.5)": "1.136",
-      "2 (+1.5)": "1.151"
+      "1 (0)": "1.37",
+      "2 (0)": "2.66",
+      "1 (-1)": "2.19",
+      "2 (-1)": "5.65",
+      "1 (+1)": "1.077",
+      "2 (+1)": "1.57",
+      "1 (-1.5)": "2.66",
+      "2 (-1.5)": "6.45",
+      "1 (+1.5)": "1.052",
+      "2 (+1.5)": "1.37"
     }
   },
   {
     "bookmaker": "winwin",
-    "equipe_1": "Etihad (Femmes)",
-    "equipe_2": "Nashama Al-Mustaqbal (Femmes)",
+    "equipe_1": "Millwall U21",
+    "equipe_2": "Charlton Athletic U21",
     "1X2": {
-      "V1": "1.26",
-      "X": "5.25",
-      "V2": "8"
+      "V2": "2.24",
+      "V1": "2.28",
+      "X": "4.25"
     },
     "Total_2.5": {
-      "Plus de": "1.363",
-      "Moins de": "2.69"
+      "Plus de": "1.2",
+      "Moins de": "3.68"
     },
     "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
     "statut": "ok",
-    "debut": "2026-12-14T15:00:00+00:00",
-    "competition": "Jordanie. Femmes",
-    "competition_en": "Jordan Championship. Women",
-    "competition_id": 281805,
-    "equipe_1_en": "Etihad (Women)",
-    "equipe_2_en": "Nashama Al-Mustaqbal (Women)",
+    "debut": "2026-12-15T13:00:00+00:00",
+    "competition": "Angleterre U21. Development League",
+    "competition_en": "England. Development League U21",
+    "competition_id": 928187,
+    "equipe_1_en": "Millwall U21",
+    "equipe_2_en": "Charlton Athletic U21",
     "Double_Chance": {
-      "1X": "1.01",
-      "12": "1.074",
-      "2X": "3.125"
+      "12": "1.129",
+      "2X": "1.47",
+      "1X": "1.49"
+    },
+    "BTTS": {
+      "Oui": "1.23",
+      "Non": "3.61"
     },
     "Totals": {
       "3.5": {
-        "Moins de": "1.72",
-        "Plus de": "1.96"
+        "Plus de": "1.64",
+        "Moins de": "2.08"
       },
       "2.5": {
-        "Plus de": "1.363",
-        "Moins de": "2.69"
+        "Plus de": "1.2",
+        "Moins de": "3.68"
       },
       "3": {
-        "Plus de": "1.56",
-        "Moins de": "2.15"
+        "Plus de": "1.3",
+        "Moins de": "2.97"
       },
       "4": {
-        "Plus de": "2.59",
-        "Moins de": "1.39"
+        "Plus de": "1.98",
+        "Moins de": "1.67"
       },
       "4.5": {
-        "Plus de": "3.08",
-        "Moins de": "1.28"
+        "Plus de": "2.43",
+        "Moins de": "1.44"
       }
     },
     "Handicap": {
-      "1 (-1.5)": "1.76",
-      "2 (+1.5)": "1.86",
-      "1 (0)": "1.061",
-      "2 (0)": "6.15",
-      "1 (-1)": "1.39",
-      "2 (+1)": "2.59",
-      "1 (-2)": "2.27",
-      "2 (+2)": "1.53",
-      "1 (-2.5)": "2.74",
-      "2 (+2.5)": "1.35"
+      "2 (0)": "1.82",
+      "1 (0)": "1.833",
+      "1 (-1)": "3.42",
+      "2 (-1)": "3.28",
+      "1 (+1)": "1.25",
+      "2 (+1)": "1.23",
+      "1 (-1.5)": "4.15",
+      "2 (-1.5)": "4.05",
+      "1 (+1.5)": "1.166",
+      "2 (+1.5)": "1.158"
     }
   },
   {
     "bookmaker": "winwin",
-    "equipe_1": "Shooting Stars",
-    "equipe_2": "Niger Tornadoes",
+    "equipe_1": "Peterborough United U21",
+    "equipe_2": "Barnsley U21",
     "1X2": {
-      "V1": "1.85",
-      "X": "3.04",
-      "V2": "4.175"
+      "V2": "2.23",
+      "V1": "2.34",
+      "X": "4.05"
+    },
+    "Total_2.5": {
+      "Plus de": "1.21",
+      "Moins de": "3.58"
+    },
+    "url": "https://winwin.bet/fr/line/football",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
+    "statut": "ok",
+    "debut": "2026-12-15T13:00:00+00:00",
+    "competition": "Angleterre U21. Development League",
+    "competition_en": "England. Development League U21",
+    "competition_id": 928187,
+    "equipe_1_en": "Peterborough United U21",
+    "equipe_2_en": "Barnsley U21",
+    "Double_Chance": {
+      "12": "1.144",
+      "2X": "1.444",
+      "1X": "1.49"
+    },
+    "BTTS": {
+      "Oui": "1.23",
+      "Non": "3.61"
+    },
+    "Totals": {
+      "3.5": {
+        "Plus de": "1.61",
+        "Moins de": "2.13"
+      },
+      "2.5": {
+        "Plus de": "1.21",
+        "Moins de": "3.58"
+      },
+      "3": {
+        "Plus de": "1.29",
+        "Moins de": "3.04"
+      },
+      "4": {
+        "Plus de": "1.9",
+        "Moins de": "1.73"
+      },
+      "4.5": {
+        "Plus de": "2.3",
+        "Moins de": "1.49"
+      }
+    },
+    "Handicap": {
+      "2 (0)": "1.79",
+      "1 (0)": "1.87",
+      "1 (-1)": "3.34",
+      "2 (-1)": "3.14",
+      "1 (+1)": "1.27",
+      "2 (+1)": "1.24",
+      "1 (-1.5)": "4",
+      "2 (-1.5)": "3.76",
+      "1 (+1.5)": "1.191",
+      "2 (+1.5)": "1.168"
+    }
+  },
+  {
+    "bookmaker": "winwin",
+    "equipe_1": "Wigan Athletic U21",
+    "equipe_2": "Sheffield Wednesday U21",
+    "1X2": {
+      "V1": "1.94",
+      "V2": "2.799",
+      "X": "4.25"
+    },
+    "Total_2.5": {
+      "Plus de": null,
+      "Moins de": null
+    },
+    "url": "https://winwin.bet/fr/line/football",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
+    "statut": "ok",
+    "debut": "2026-12-15T13:00:00+00:00",
+    "competition": "Angleterre U21. Development League",
+    "competition_en": "England. Development League U21",
+    "competition_id": 928187,
+    "equipe_1_en": "Wigan Athletic U21",
+    "equipe_2_en": "Sheffield Wednesday U21",
+    "Double_Chance": {
+      "12": "1.129",
+      "1X": "1.33",
+      "2X": "1.666"
+    },
+    "BTTS": {
+      "Oui": "1.178",
+      "Non": "4.145"
+    },
+    "Totals": {
+      "4.5": {
+        "Moins de": "1.65",
+        "Plus de": "2.06"
+      },
+      "3.5": {
+        "Plus de": "1.45",
+        "Moins de": "2.41"
+      },
+      "4": {
+        "Plus de": "1.67",
+        "Moins de": "1.98"
+      },
+      "5": {
+        "Plus de": "2.69",
+        "Moins de": "1.363"
+      },
+      "5.5": {
+        "Plus de": "3.14",
+        "Moins de": "1.27"
+      }
+    },
+    "Handicap": {
+      "1 (0)": "1.56",
+      "2 (0)": "2.21",
+      "1 (-1)": "2.52",
+      "2 (-1)": "4.2",
+      "1 (+1)": "1.152",
+      "2 (+1)": "1.41",
+      "1 (-1.5)": "3.08",
+      "2 (-1.5)": "4.9",
+      "1 (+1.5)": "1.11",
+      "2 (+1.5)": "1.28"
+    }
+  },
+  {
+    "bookmaker": "winwin",
+    "equipe_1": "Nagaland United",
+    "equipe_2": "Sreenidi Deccan",
+    "1X2": {
+      "V2": "1.94",
+      "V1": "3.28",
+      "X": "3.46"
+    },
+    "Total_2.5": {
+      "Plus de": "1.615",
+      "Moins de": "2.12"
+    },
+    "url": "https://winwin.bet/fr/line/football",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
+    "statut": "ok",
+    "debut": "2026-12-15T13:00:00+00:00",
+    "competition": "Championnat d'Inde. I-League",
+    "competition_en": "India. I-League",
+    "competition_id": 253537,
+    "equipe_1_en": "Nagaland United",
+    "equipe_2_en": "Sreenidi Deccan",
+    "Double_Chance": {
+      "12": "1.21",
+      "2X": "1.24",
+      "1X": "1.666"
+    },
+    "BTTS": {
+      "Oui": "1.53",
+      "Non": "2.286"
+    },
+    "Totals": {
+      "2.5": {
+        "Plus de": "1.615",
+        "Moins de": "2.12"
+      },
+      "1.5": {
+        "Plus de": "1.152",
+        "Moins de": "4.2"
+      },
+      "2": {
+        "Plus de": "1.25",
+        "Moins de": "3.28"
+      },
+      "3": {
+        "Plus de": "2",
+        "Moins de": "1.65"
+      },
+      "3.5": {
+        "Plus de": "2.56",
+        "Moins de": "1.4"
+      }
+    },
+    "Handicap": {
+      "2 (0)": "1.47",
+      "1 (0)": "2.41",
+      "1 (-1)": "6.05",
+      "2 (-1)": "2.78",
+      "1 (+1)": "1.34",
+      "2 (+1)": "1.064",
+      "1 (-1.5)": "7.1",
+      "2 (-1.5)": "3.5",
+      "1 (+1.5)": "1.22",
+      "2 (+1.5)": "1.038"
+    }
+  },
+  {
+    "bookmaker": "winwin",
+    "equipe_1": "Monza U20",
+    "equipe_2": "Empoli U20",
+    "1X2": {
+      "V2": "1.61",
+      "V1": "3.98",
+      "X": "4.19"
+    },
+    "Total_2.5": {
+      "Plus de": "1.4",
+      "Moins de": "2.64"
+    },
+    "url": "https://winwin.bet/fr/line/football",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
+    "statut": "ok",
+    "debut": "2026-12-15T13:00:00+00:00",
+    "competition": "Italie. Campionato Nazionale Primavera",
+    "competition_en": "Italy. Campionato Nazionale Primavera",
+    "competition_id": 93879,
+    "equipe_1_en": "Monza U20",
+    "equipe_2_en": "Empoli U20",
+    "Double_Chance": {
+      "12": "1.13",
+      "2X": "1.15",
+      "1X": "2.02"
+    },
+    "BTTS": {
+      "Oui": "1.44",
+      "Non": "2.51"
+    },
+    "Totals": {
+      "3.5": {
+        "Moins de": "1.61",
+        "Plus de": "2.12"
+      },
+      "2.5": {
+        "Plus de": "1.4",
+        "Moins de": "2.64"
+      },
+      "3": {
+        "Plus de": "1.65",
+        "Moins de": "2.06"
+      },
+      "4": {
+        "Plus de": "3.05",
+        "Moins de": "1.31"
+      },
+      "4.5": {
+        "Plus de": "3.75",
+        "Moins de": "1.21"
+      }
+    },
+    "Handicap": {
+      "1 (+1.5)": "1.38",
+      "2 (-1.5)": "2.73",
+      "1 (0)": "3.14",
+      "2 (0)": "1.29",
+      "2 (-1)": "2.12",
+      "1 (+1)": "1.61"
+    }
+  },
+  {
+    "bookmaker": "winwin",
+    "equipe_1": "AS Ariana",
+    "equipe_2": "Bouchamma",
+    "1X2": {
+      "V1": "1.5",
+      "X": "3.55",
+      "V2": "6.22"
+    },
+    "Total_2.5": {
+      "Plus de": "2.1",
+      "Moins de": "1.63"
+    },
+    "url": "https://winwin.bet/fr/line/football",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
+    "statut": "ok",
+    "debut": "2026-12-15T13:00:00+00:00",
+    "competition": "Tunisie. Ligue 2",
+    "competition_en": "Tunisia. Ligue 2",
+    "competition_id": 30031,
+    "equipe_1_en": "AS Ariana",
+    "equipe_2_en": "Bouchamma",
+    "Double_Chance": {
+      "1X": "1.051",
+      "12": "1.191",
+      "2X": "2.23"
+    },
+    "BTTS": {
+      "Non": "1.613",
+      "Oui": "2.13"
+    },
+    "Totals": {
+      "2.5": {
+        "Moins de": "1.63",
+        "Plus de": "2.1"
+      },
+      "1.5": {
+        "Plus de": "1.34",
+        "Moins de": "2.78"
+      },
+      "2": {
+        "Plus de": "1.57",
+        "Moins de": "2.14"
+      },
+      "3": {
+        "Plus de": "2.97",
+        "Moins de": "1.3"
+      },
+      "3.5": {
+        "Plus de": "3.68",
+        "Moins de": "1.2"
+      }
+    },
+    "Handicap": {
+      "2 (+1.5)": "1.41",
+      "1 (-1.5)": "2.52",
+      "1 (0)": "1.14",
+      "2 (0)": "4.4",
+      "1 (-1)": "1.909",
+      "2 (+1)": "1.75",
+      "1 (-2)": "4.15",
+      "2 (+2)": "1.158",
+      "1 (-2.5)": "4.9",
+      "2 (+2.5)": "1.109"
+    }
+  },
+  {
+    "bookmaker": "winwin",
+    "equipe_1": "EGS Gafsa",
+    "equipe_2": "Kalaa Kebira Sport",
+    "1X2": {
+      "V1": "1.91",
+      "X": "2.92",
+      "V2": "4.105"
     },
     "Total_2.5": {
       "Plus de": "2.27",
       "Moins de": "1.54"
     },
     "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
     "statut": "ok",
-    "debut": "2026-12-14T15:00:00+00:00",
-    "competition": "Nigeria. Premier League",
-    "competition_en": "Nigeria. Premier League",
-    "competition_id": 611201,
-    "equipe_1_en": "Shooting Stars",
-    "equipe_2_en": "Niger Tornadoes",
+    "debut": "2026-12-15T13:00:00+00:00",
+    "competition": "Tunisie. Ligue 2",
+    "competition_en": "Tunisia. Ligue 2",
+    "competition_id": 30031,
+    "equipe_1_en": "EGS Gafsa",
+    "equipe_2_en": "Kalaa Kebira Sport",
     "Double_Chance": {
-      "1X": "1.144",
-      "12": "1.27",
-      "2X": "1.74"
+      "1X": "1.15",
+      "12": "1.285",
+      "2X": "1.69"
     },
     "BTTS": {
-      "Non": "1.685",
-      "Oui": "2.01"
+      "Non": "1.695",
+      "Oui": "2"
     },
     "Totals": {
       "2.5": {
@@ -810,8 +2299,8 @@
         "Plus de": "2.27"
       },
       "1.5": {
-        "Plus de": "1.4",
-        "Moins de": "2.56"
+        "Plus de": "1.39",
+        "Moins de": "2.59"
       },
       "2": {
         "Plus de": "1.69",
@@ -822,1162 +2311,58 @@
         "Moins de": "1.24"
       },
       "3.5": {
-        "Plus de": "4.1",
-        "Moins de": "1.161"
+        "Plus de": "4",
+        "Moins de": "1.168"
       }
     },
     "Handicap": {
-      "1 (0)": "1.32",
-      "2 (0)": "2.875",
-      "1 (-1)": "2.67",
-      "2 (-1)": "8.3",
-      "1 (+1)": "1.015",
-      "2 (+1)": "1.39",
-      "1 (-1.5)": "3.42",
-      "2 (-1.5)": "9.2",
-      "1 (+1.5)": "1.003",
-      "2 (+1.5)": "1.23"
+      "1 (0)": "1.34",
+      "2 (0)": "2.78",
+      "1 (-1)": "2.78",
+      "2 (-1)": "8.1",
+      "1 (+1)": "1.018",
+      "2 (+1)": "1.36",
+      "1 (-1.5)": "3.5",
+      "2 (-1.5)": "9",
+      "1 (+1.5)": "1.006",
+      "2 (+1.5)": "1.22"
     }
   },
   {
     "bookmaker": "winwin",
-    "equipe_1": "à domicile",
-    "equipe_2": "à l'extérieur",
+    "equipe_1": "Medenine",
+    "equipe_2": "Stade Gabesien",
     "1X2": {
-      "V1": "1.286",
-      "V2": "4.88",
-      "X": "13.9"
+      "V2": "1.92",
+      "X": "3.08",
+      "V1": "3.79"
     },
     "Total_2.5": {
-      "Plus de": null,
-      "Moins de": null
+      "Plus de": "2.33",
+      "Moins de": "1.51"
     },
     "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
     "statut": "ok",
-    "debut": "2026-12-14T15:00:00+00:00",
-    "competition": "Égypte. Premier League. Statistiques du tour",
-    "competition_en": "Egypt. Premier League. Statistics Round",
-    "competition_id": 2728278,
-    "equipe_1_en": "Home",
-    "equipe_2_en": "Away",
+    "debut": "2026-12-15T13:00:00+00:00",
+    "competition": "Tunisie. Ligue 2",
+    "competition_en": "Tunisia. Ligue 2",
+    "competition_id": 30031,
+    "equipe_1_en": "Medenine",
+    "equipe_2_en": "Stade Gabesien",
     "Double_Chance": {
-      "12": "1.019",
-      "1X": "1.179",
-      "2X": "3.72"
-    },
-    "Totals": {
-      "23.5": {
-        "Moins de": "1.853",
-        "Plus de": "1.95"
-      },
-      "21.5": {
-        "Plus de": "1.506",
-        "Moins de": "2.572"
-      },
-      "22.5": {
-        "Plus de": "1.704",
-        "Moins de": "2.147"
-      },
-      "24.5": {
-        "Plus de": "2.278",
-        "Moins de": "1.63"
-      },
-      "25.5": {
-        "Plus de": "2.737",
-        "Moins de": "1.455"
-      }
-    },
-    "Handicap": {
-      "1 (-3.5)": "1.782",
-      "2 (+3.5)": "2.034",
-      "1 (-2.5)": "1.57",
-      "2 (+2.5)": "2.405",
-      "1 (-3)": "1.653",
-      "2 (+3)": "2.234",
-      "1 (-4)": "1.908",
-      "2 (+4)": "1.892",
-      "1 (-4.5)": "2.052",
-      "2 (+4.5)": "1.769"
-    }
-  },
-  {
-    "bookmaker": "winwin",
-    "equipe_1": "Neftchi Baku",
-    "equipe_2": "İmisli",
-    "1X2": {
-      "V1": "1.27",
-      "X": "4.8",
-      "V2": "8.8"
-    },
-    "Total_2.5": {
-      "Plus de": "1.5",
-      "Moins de": "2.28"
-    },
-    "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
-    "statut": "ok",
-    "debut": "2026-12-14T15:15:00+00:00",
-    "competition": "Azerbaïdjan. Premier League",
-    "competition_en": "Azerbaijan. Premier League",
-    "competition_id": 104553,
-    "equipe_1_en": "Neftchi Baku",
-    "equipe_2_en": "İmisli",
-    "Double_Chance": {
-      "1X": "1.04",
-      "12": "1.096",
-      "2X": "3.06"
+      "2X": "1.177",
+      "12": "1.26",
+      "1X": "1.69"
     },
     "BTTS": {
-      "Oui": "1.82",
-      "Non": "1.85"
-    },
-    "Totals": {
-      "3.5": {
-        "Moins de": "1.52",
-        "Plus de": "2.31"
-      },
-      "2.5": {
-        "Plus de": "1.5",
-        "Moins de": "2.28"
-      },
-      "3": {
-        "Plus de": "1.81",
-        "Moins de": "1.81"
-      },
-      "4": {
-        "Plus de": "3.28",
-        "Moins de": "1.25"
-      },
-      "4.5": {
-        "Plus de": "3.98",
-        "Moins de": "1.17"
-      }
-    },
-    "Handicap": {
-      "2 (+1.5)": "1.81",
-      "1 (-1.5)": "1.85",
-      "1 (0)": "1.042",
-      "2 (0)": "6.85",
-      "1 (-1)": "1.43",
-      "2 (+1)": "2.46",
-      "1 (-2)": "2.46",
-      "2 (+2)": "1.43",
-      "1 (-2.5)": "3.05",
-      "2 (+2.5)": "1.285"
-    }
-  },
-  {
-    "bookmaker": "winwin",
-    "equipe_1": "Damac U21",
-    "equipe_2": "Al-Fateh Al-Ahsa U21",
-    "1X2": {
-      "V2": "1.49",
-      "X": "3.92",
-      "V1": "5.49"
-    },
-    "Total_2.5": {
-      "Plus de": "1.51",
-      "Moins de": "2.26"
-    },
-    "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
-    "statut": "ok",
-    "debut": "2026-12-14T15:15:00+00:00",
-    "competition": "Championnat d'Arabie saoudite U21",
-    "competition_en": "Saudi Arabia Championship U21",
-    "competition_id": 1672590,
-    "equipe_1_en": "Damac U21",
-    "equipe_2_en": "Al-Fateh Al-Ahsa U21",
-    "Double_Chance": {
-      "2X": "1.074",
-      "12": "1.155",
-      "1X": "2.25"
-    },
-    "BTTS": {
-      "Oui": "1.6",
-      "Non": "2.15"
+      "Non": "1.665",
+      "Oui": "2.04"
     },
     "Totals": {
       "2.5": {
-        "Plus de": "1.51",
-        "Moins de": "2.26"
-      },
-      "1.5": {
-        "Plus de": "1.2",
-        "Moins de": "4.33"
-      },
-      "2": {
-        "Plus de": "1.193",
-        "Moins de": "3.74"
-      },
-      "3": {
-        "Plus de": "1.82",
-        "Moins de": "1.8"
-      },
-      "3.5": {
-        "Plus de": "2.33",
-        "Moins de": "1.51"
-      }
-    },
-    "Handicap": {
-      "1 (+1.5)": "1.47",
-      "2 (-1.5)": "2.35",
-      "1 (0)": "4.05",
-      "2 (0)": "1.164",
-      "2 (-1)": "1.85",
-      "1 (+1)": "1.81",
-      "2 (-2)": "3.58",
-      "1 (+2)": "1.21",
-      "2 (-2.5)": "4.33",
-      "1 (+2.5)": "1.144"
-    }
-  },
-  {
-    "bookmaker": "winwin",
-    "equipe_1": "Al-Wahda Mecca U21",
-    "equipe_2": "Al Watan U21",
-    "1X2": {
-      "V1": "1.42",
-      "X": "4.45",
-      "V2": "5.54"
-    },
-    "Total_2.5": {
-      "Plus de": "1.35",
-      "Moins de": "2.74"
-    },
-    "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
-    "statut": "ok",
-    "debut": "2026-12-14T15:20:00+00:00",
-    "competition": "Championnat d'Arabie saoudite U21",
-    "competition_en": "Saudi Arabia Championship U21",
-    "competition_id": 1672590,
-    "equipe_1_en": "Al-Wahda Mecca U21",
-    "equipe_2_en": "Al Watan U21",
-    "Double_Chance": {
-      "1X": "1.072",
-      "12": "1.116",
-      "2X": "2.43"
-    },
-    "BTTS": {
-      "Oui": "1.47",
-      "Non": "2.442"
-    },
-    "Totals": {
-      "3.5": {
-        "Moins de": "1.727",
-        "Plus de": "1.952"
-      },
-      "2.5": {
-        "Plus de": "1.35",
-        "Moins de": "2.74"
-      },
-      "3": {
-        "Plus de": "1.54",
-        "Moins de": "2.19"
-      },
-      "4": {
-        "Plus de": "2.59",
-        "Moins de": "1.39"
-      },
-      "4.5": {
-        "Plus de": "3.14",
-        "Moins de": "1.27"
-      }
-    },
-    "Handicap": {
-      "2 (+1.5)": "1.57",
-      "1 (-1.5)": "2.14",
-      "1 (0)": "1.145",
-      "2 (0)": "4.3",
-      "1 (-1)": "1.7",
-      "2 (+1)": "1.98",
-      "1 (-2)": "3.05",
-      "2 (+2)": "1.285",
-      "1 (-2.5)": "3.72",
-      "2 (+2.5)": "1.195"
-    }
-  },
-  {
-    "bookmaker": "winwin",
-    "equipe_1": "Karpaty Lviv",
-    "equipe_2": "Kryvbas",
-    "1X2": {
-      "V1": "1.46",
-      "X": "4.58",
-      "V2": "6.86"
-    },
-    "Total_2.5": {
-      "Plus de": "1.66",
-      "Moins de": "2.14"
-    },
-    "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
-    "statut": "ok",
-    "debut": "2026-12-14T16:00:00+00:00",
-    "competition": "Championnat d'Ukraine. Premier-Liha",
-    "competition_en": "Ukraine. Premier League",
-    "competition_id": 29949,
-    "equipe_1_en": "Karpaty Lviv",
-    "equipe_2_en": "Kryvbas",
-    "Double_Chance": {
-      "1X": "1.1",
-      "12": "1.2",
-      "2X": "2.75"
-    },
-    "BTTS": {
-      "Non": "1.851",
-      "Oui": "1.87"
-    },
-    "Totals": {
-      "2.5": {
-        "Plus de": "1.66",
-        "Moins de": "2.14"
-      },
-      "1.5": {
-        "Plus de": "1.2",
-        "Moins de": "4.05"
-      },
-      "2": {
-        "Plus de": "1.29",
-        "Moins de": "3.27"
-      },
-      "3": {
-        "Plus de": "2.12",
-        "Moins de": "1.72"
-      },
-      "3.5": {
-        "Plus de": "2.58",
-        "Moins de": "1.44"
-      }
-    },
-    "Handicap": {
-      "2 (+1.5)": "1.66",
-      "1 (-1.5)": "2.15",
-      "1 (0)": "1.15",
-      "2 (0)": "4.95",
-      "1 (-1)": "1.67",
-      "2 (+1)": "2.13",
-      "1 (-2)": "3.1",
-      "2 (+2)": "1.34",
-      "1 (-2.5)": "3.77",
-      "2 (+2.5)": "1.24"
-    }
-  },
-  {
-    "bookmaker": "winwin",
-    "equipe_1": "Atalanta",
-    "equipe_2": "Genoa",
-    "1X2": {
-      "V1": "1.874",
-      "X": "3.95",
-      "V2": "4.375"
-    },
-    "Total_2.5": {
-      "Plus de": "1.757",
-      "Moins de": "2.242"
-    },
-    "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
-    "statut": "ok",
-    "debut": "2026-12-14T17:30:00+00:00",
-    "competition": "Italie. Série A",
-    "competition_en": "Italy. Serie A",
-    "competition_id": 110163,
-    "equipe_1_en": "Atalanta",
-    "equipe_2_en": "Genoa",
-    "Double_Chance": {
-      "1X": "1.254",
-      "12": "1.294",
-      "2X": "2.033"
-    },
-    "BTTS": {
-      "Oui": "1.615",
-      "Non": "2.189"
-    },
-    "Totals": {
-      "2.5": {
-        "Plus de": "1.757",
-        "Moins de": "2.242"
-      },
-      "1.5": {
-        "Plus de": "1.216",
-        "Moins de": "4.155"
-      },
-      "2": {
-        "Plus de": "1.331",
-        "Moins de": "3.4"
-      },
-      "3": {
-        "Plus de": "2.152",
-        "Moins de": "1.747"
-      },
-      "3.5": {
-        "Plus de": "2.657",
-        "Moins de": "1.484"
-      }
-    },
-    "Handicap": {
-      "1 (0)": "1.363",
-      "2 (0)": "3.035",
-      "1 (-1)": "2.425",
-      "2 (-1)": "7.39",
-      "1 (+1)": "1.064",
-      "2 (+1)": "1.58",
-      "1 (-1.5)": "3.475",
-      "2 (-1.5)": "8.15",
-      "1 (+1.5)": "1.039",
-      "2 (+1.5)": "1.374"
-    }
-  },
-  {
-    "bookmaker": "winwin",
-    "equipe_1": "à domicile",
-    "equipe_2": "à l'extérieur",
-    "1X2": {
-      "V1": "1.327",
-      "V2": "6.02",
-      "X": "7.1"
-    },
-    "Total_2.5": {
-      "Plus de": null,
-      "Moins de": null
-    },
-    "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
-    "statut": "ok",
-    "debut": "2026-12-14T17:30:00+00:00",
-    "competition": "Italie. Série A",
-    "competition_en": "Italy. Serie A",
-    "competition_id": 110163,
-    "equipe_1_en": "Home",
-    "equipe_2_en": "Away",
-    "Double_Chance": {
-      "12": "1.097",
-      "1X": "1.126",
-      "2X": "3.405"
-    },
-    "BTTS": {
-      "Oui": "1.153",
-      "Non": "4.815"
-    },
-    "Totals": {
-      "5.5": {
-        "Plus de": "1.748",
-        "Moins de": "2.081"
-      },
-      "3.5": {
-        "Plus de": "1.145",
-        "Moins de": "5.56"
-      },
-      "4.5": {
-        "Plus de": "1.373",
-        "Moins de": "3.08"
-      },
-      "6.5": {
-        "Plus de": "2.347",
-        "Moins de": "1.596"
-      },
-      "7.5": {
-        "Plus de": "3.465",
-        "Moins de": "1.309"
-      }
-    },
-    "Handicap": {
-      "2 (+2.5)": "1.673",
-      "1 (-2.5)": "2.198",
-      "1 (-1.5)": "1.651",
-      "2 (+1.5)": "2.237",
-      "1 (-2)": "1.884",
-      "2 (+2)": "1.916",
-      "1 (-3)": "2.807",
-      "2 (+3)": "1.436",
-      "1 (-3.5)": "3.25",
-      "2 (+3.5)": "1.342"
-    }
-  },
-  {
-    "bookmaker": "winwin",
-    "equipe_1": "Al Ahly le Caire",
-    "equipe_2": "Assiout Petroleum",
-    "1X2": {
-      "V1": "1.144",
-      "X": "5.75",
-      "V2": "14.2"
-    },
-    "Total_2.5": {
-      "Plus de": "1.71",
-      "Moins de": "1.98"
-    },
-    "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
-    "statut": "ok",
-    "debut": "2026-12-14T18:00:00+00:00",
-    "competition": "Championnat d'Égypte. Première Ligue",
-    "competition_en": "Egypt. Premier League",
-    "competition_id": 147087,
-    "equipe_1_en": "Al Ahly Cairo",
-    "equipe_2_en": "Asyut Petroleum",
-    "Double_Chance": {
-      "1X": "1.025",
-      "12": "1.06",
-      "2X": "4.15"
-    },
-    "BTTS": {
-      "Non": "1.416",
-      "Oui": "2.64"
-    },
-    "Totals": {
-      "2.5": {
-        "Plus de": "1.71",
-        "Moins de": "1.98"
-      },
-      "1.5": {
-        "Plus de": "1.195",
-        "Moins de": "3.72"
-      },
-      "2": {
-        "Plus de": "1.31",
-        "Moins de": "2.92"
-      },
-      "3": {
-        "Plus de": "2.17",
-        "Moins de": "1.55"
-      },
-      "3.5": {
-        "Plus de": "2.74",
-        "Moins de": "1.35"
-      }
-    },
-    "Handicap": {
-      "1 (-1.5)": "1.61",
-      "2 (+1.5)": "2.07",
-      "1 (0)": "1.03",
-      "2 (0)": "13.5",
-      "1 (-1)": "1.25",
-      "2 (+1)": "3.28",
-      "1 (-2)": "2.06",
-      "2 (+2)": "1.64",
-      "1 (-2.5)": "2.59",
-      "2 (+2.5)": "1.39"
-    }
-  },
-  {
-    "bookmaker": "winwin",
-    "equipe_1": "Pyramids",
-    "equipe_2": "Banque nationale d'Égypte",
-    "1X2": {
-      "V1": "1.46",
-      "X": "3.74",
-      "V2": "6.51"
-    },
-    "Total_2.5": {
-      "Plus de": "1.76",
-      "Moins de": "1.92"
-    },
-    "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
-    "statut": "ok",
-    "debut": "2026-12-14T18:00:00+00:00",
-    "competition": "Championnat d'Égypte. Première Ligue",
-    "competition_en": "Egypt. Premier League",
-    "competition_id": 147087,
-    "equipe_1_en": "Pyramids",
-    "equipe_2_en": "National Bank of Egypt",
-    "Double_Chance": {
-      "1X": "1.046",
-      "12": "1.176",
-      "2X": "2.34"
-    },
-    "BTTS": {
-      "Non": "1.826",
-      "Oui": "1.86"
-    },
-    "Totals": {
-      "2.5": {
-        "Plus de": "1.76",
-        "Moins de": "1.92"
-      },
-      "1.5": {
-        "Plus de": "1.21",
-        "Moins de": "3.58"
-      },
-      "2": {
-        "Plus de": "1.34",
-        "Moins de": "2.78"
-      },
-      "3": {
-        "Plus de": "2.28",
-        "Moins de": "1.5"
-      },
-      "3.5": {
-        "Plus de": "2.83",
-        "Moins de": "1.33"
-      }
-    },
-    "Handicap": {
-      "2 (+1.5)": "1.48",
-      "1 (-1.5)": "2.33",
-      "1 (0)": "1.119",
-      "2 (0)": "4.75",
-      "1 (-1)": "1.82",
-      "2 (+1)": "1.833",
-      "1 (-2)": "3.58",
-      "2 (+2)": "1.21",
-      "1 (-2.5)": "4.4",
-      "2 (+2.5)": "1.139"
-    }
-  },
-  {
-    "bookmaker": "winwin",
-    "equipe_1": "Juventus",
-    "equipe_2": "Monza 1912",
-    "1X2": {
-      "V1": "1.432",
-      "X": "5.07",
-      "V2": "8.3"
-    },
-    "Total_2.5": {
-      "Plus de": "1.765",
-      "Moins de": "2.229"
-    },
-    "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
-    "statut": "ok",
-    "debut": "2026-12-14T19:45:00+00:00",
-    "competition": "Italie. Série A",
-    "competition_en": "Italy. Serie A",
-    "competition_id": 110163,
-    "equipe_1_en": "Juventus",
-    "equipe_2_en": "Monza 1912",
-    "Double_Chance": {
-      "1X": "1.094",
-      "12": "1.207",
-      "2X": "3.055"
-    },
-    "BTTS": {
-      "Non": "1.82",
-      "Oui": "1.9"
-    },
-    "Totals": {
-      "2.5": {
-        "Plus de": "1.765",
-        "Moins de": "2.229"
-      },
-      "1.5": {
-        "Plus de": "1.209",
-        "Moins de": "4.245"
-      },
-      "2": {
-        "Plus de": "1.334",
-        "Moins de": "3.38"
-      },
-      "3": {
-        "Plus de": "2.187",
-        "Moins de": "1.725"
-      },
-      "3.5": {
-        "Plus de": "2.724",
-        "Moins de": "1.464"
-      }
-    },
-    "Handicap": {
-      "2 (+1.5)": "1.784",
-      "1 (-1.5)": "2.199",
-      "1 (0)": "1.096",
-      "2 (0)": "5.8",
-      "1 (-1)": "1.605",
-      "2 (+1)": "2.292",
-      "1 (-2)": "3.06",
-      "2 (+2)": "1.392",
-      "1 (-2.5)": "3.7",
-      "2 (+2.5)": "1.261"
-    }
-  },
-  {
-    "bookmaker": "winwin",
-    "equipe_1": "Hull City",
-    "equipe_2": "Tottenham Hotspur",
-    "1X2": {
-      "V2": "1.9",
-      "X": "3.695",
-      "V1": "4.57"
-    },
-    "Total_2.5": {
-      "Plus de": "1.991",
-      "Moins de": "1.949"
-    },
-    "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
-    "statut": "ok",
-    "debut": "2026-12-14T20:00:00+00:00",
-    "competition": "Angleterre. Premier League",
-    "competition_en": "England. Premier League",
-    "competition_id": 88637,
-    "equipe_1_en": "Hull City",
-    "equipe_2_en": "Tottenham Hotspur",
-    "Double_Chance": {
-      "2X": "1.239",
-      "12": "1.324",
-      "1X": "2.002"
-    },
-    "BTTS": {
-      "Oui": "1.79",
-      "Non": "1.937"
-    },
-    "Totals": {
-      "2.5": {
-        "Moins de": "1.949",
-        "Plus de": "1.991"
-      },
-      "1.5": {
-        "Plus de": "1.284",
-        "Moins de": "3.515"
-      },
-      "2": {
-        "Plus de": "1.47",
-        "Moins de": "2.739"
-      },
-      "3": {
-        "Plus de": "2.67",
-        "Moins de": "1.509"
-      },
-      "3.5": {
-        "Plus de": "3.275",
-        "Moins de": "1.342"
-      }
-    },
-    "Handicap": {
-      "2 (0)": "1.363",
-      "1 (0)": "3.55",
-      "1 (-1)": "9.45",
-      "2 (-1)": "2.549",
-      "1 (+1)": "1.532",
-      "2 (+1)": "1.048",
-      "1 (-1.5)": "11.6",
-      "2 (-1.5)": "3.295",
-      "1 (+1.5)": "1.317",
-      "2 (+1.5)": "1.001"
-    }
-  },
-  {
-    "bookmaker": "winwin",
-    "equipe_1": "Espanyol",
-    "equipe_2": "Celta de Vigo",
-    "1X2": {
-      "V1": "2.7",
-      "V2": "2.984",
-      "X": "3.225"
-    },
-    "Total_2.5": {
-      "Plus de": "2.167",
-      "Moins de": "1.806"
-    },
-    "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
-    "statut": "ok",
-    "debut": "2026-12-14T20:00:00+00:00",
-    "competition": "Espagne. La Liga",
-    "competition_en": "Spain. La Liga",
-    "competition_id": 127733,
-    "equipe_1_en": "Espanyol",
-    "equipe_2_en": "Celta",
-    "Double_Chance": {
-      "12": "1.397",
-      "1X": "1.448",
-      "2X": "1.526"
-    },
-    "BTTS": {
-      "Oui": "1.79",
-      "Non": "1.937"
-    },
-    "Totals": {
-      "2.5": {
-        "Moins de": "1.806",
-        "Plus de": "2.167"
-      },
-      "1.5": {
-        "Plus de": "1.345",
-        "Moins de": "3.13"
-      },
-      "2": {
-        "Plus de": "1.589",
-        "Moins de": "2.404"
-      },
-      "3": {
-        "Plus de": "3.01",
-        "Moins de": "1.413"
-      },
-      "3.5": {
-        "Plus de": "3.61",
-        "Moins de": "1.286"
-      }
-    },
-    "Handicap": {
-      "1 (0)": "1.886",
-      "2 (0)": "2.062",
-      "1 (-1)": "4.435",
-      "2 (-1)": "5.12",
-      "1 (+1)": "1.157",
-      "2 (+1)": "1.213",
-      "1 (-1.5)": "5.27",
-      "2 (-1.5)": "5.91",
-      "1 (+1.5)": "1.092",
-      "2 (+1.5)": "1.135"
-    }
-  },
-  {
-    "bookmaker": "winwin",
-    "equipe_1": "Universidad Catolica Santiago",
-    "equipe_2": "Everton de Vina del Mar",
-    "1X2": {
-      "V1": "1.89",
-      "V2": "3.59",
-      "X": "3.68"
-    },
-    "Total_2.5": {
-      "Plus de": "1.7",
-      "Moins de": "2.06"
-    },
-    "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
-    "statut": "ok",
-    "debut": "2026-12-14T23:00:00+00:00",
-    "competition": "Championnat du Chili. Division 1",
-    "competition_en": "Chile. Primera Division",
-    "competition_id": 28298,
-    "equipe_1_en": "Universidad Catolica Santiago",
-    "equipe_2_en": "Everton de Vina del Mar",
-    "Double_Chance": {
-      "12": "1.23",
-      "1X": "1.25",
-      "2X": "1.82"
-    },
-    "BTTS": {
-      "Oui": "1.615",
-      "Non": "2.172"
-    },
-    "Totals": {
-      "2.5": {
-        "Plus de": "1.7",
-        "Moins de": "2.06"
-      },
-      "1.5": {
-        "Plus de": "1.186",
-        "Moins de": "3.82"
-      },
-      "2": {
-        "Plus de": "1.29",
-        "Moins de": "3.04"
-      },
-      "3": {
-        "Plus de": "2.11",
-        "Moins de": "1.59"
-      },
-      "3.5": {
-        "Plus de": "2.66",
-        "Moins de": "1.37"
-      }
-    },
-    "Handicap": {
-      "1 (0)": "1.39",
-      "2 (0)": "2.59",
-      "1 (-1)": "2.61",
-      "2 (-1)": "6.3",
-      "1 (+1)": "1.056",
-      "2 (+1)": "1.44",
-      "1 (-1.5)": "3.2",
-      "2 (-1.5)": "7.1",
-      "1 (+1.5)": "1.036",
-      "2 (+1.5)": "1.26"
-    }
-  },
-  {
-    "bookmaker": "winwin",
-    "equipe_1": "Asufii U21",
-    "equipe_2": "Garhwal Heroes U21",
-    "1X2": {
-      "V2": "1.73",
-      "V1": "3.325",
-      "X": "4.7"
-    },
-    "Total_2.5": {
-      "Plus de": "1.68",
-      "Moins de": "2.06"
-    },
-    "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
-    "statut": "ok",
-    "debut": "2026-12-14T13:30:00+00:00",
-    "competition": "Inde. RFDL U21",
-    "competition_en": "India. RFDL U21",
-    "competition_id": 2670612,
-    "equipe_1_en": "Asufii U21",
-    "equipe_2_en": "Garhwal Heroes U21",
-    "Double_Chance": {
-      "12": "1.15",
-      "2X": "1.29",
-      "1X": "2"
-    },
-    "BTTS": {
-      "Oui": "1.75",
-      "Non": "2.079"
-    },
-    "Totals": {
-      "2.5": {
-        "Plus de": "1.68",
-        "Moins de": "2.06"
-      },
-      "3": {
-        "Plus de": "2.15",
-        "Moins de": "1.62"
-      },
-      "3.5": {
-        "Plus de": "2.7",
-        "Moins de": "1.4"
-      }
-    },
-    "Handicap": {
-      "2 (0)": "1.4",
-      "1 (0)": "2.75",
-      "2 (-1)": "2.28",
-      "1 (+1)": "1.56",
-      "2 (-1.5)": "2.9",
-      "1 (+1.5)": "1.35"
-    }
-  },
-  {
-    "bookmaker": "winwin",
-    "equipe_1": "ChievoVerona",
-    "equipe_2": "ASD Villa D'Alme",
-    "1X2": {
-      "V1": "1.55",
-      "X": "3.64",
-      "V2": "5.28"
-    },
-    "Total_2.5": {
-      "Plus de": "1.75",
-      "Moins de": "1.93"
-    },
-    "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
-    "statut": "ok",
-    "debut": "2026-12-14T13:30:00+00:00",
-    "competition": "Italie. Série D",
-    "competition_en": "Italy. Serie D",
-    "competition_id": 33957,
-    "equipe_1_en": "ChievoVerona",
-    "equipe_2_en": "ASD Villa D'Alme",
-    "Double_Chance": {
-      "1X": "1.079",
-      "12": "1.181",
-      "2X": "2.14"
-    },
-    "BTTS": {
-      "Oui": "1.78",
-      "Non": "1.892"
-    },
-    "Totals": {
-      "2.5": {
-        "Plus de": "1.75",
-        "Moins de": "1.93"
-      },
-      "1.5": {
-        "Plus de": "1.21",
-        "Moins de": "3.58"
-      },
-      "2": {
-        "Plus de": "1.33",
-        "Moins de": "2.83"
-      },
-      "3": {
-        "Plus de": "2.24",
-        "Moins de": "1.52"
-      },
-      "3.5": {
-        "Plus de": "2.81",
-        "Moins de": "1.333"
-      }
-    },
-    "Handicap": {
-      "2 (+1.5)": "1.41",
-      "1 (-1.5)": "2.52",
-      "1 (0)": "1.175",
-      "2 (0)": "3.92",
-      "1 (-1)": "1.95",
-      "2 (+1)": "1.72",
-      "1 (-2)": "4",
-      "2 (+2)": "1.168",
-      "1 (-2.5)": "4.8",
-      "2 (+2.5)": "1.116"
-    }
-  },
-  {
-    "bookmaker": "winwin",
-    "equipe_1": "Kerala Blasters",
-    "equipe_2": "Punjab FC",
-    "1X2": {
-      "V1": "2.29",
-      "V2": "2.839",
-      "X": "3.15"
-    },
-    "Total_2.5": {
-      "Plus de": "1.81",
-      "Moins de": "1.86"
-    },
-    "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
-    "statut": "ok",
-    "debut": "2026-12-14T14:00:00+00:00",
-    "competition": "Championnat d'Inde. Super League",
-    "competition_en": "India. Super League",
-    "competition_id": 1122087,
-    "equipe_1_en": "Kerala Blasters",
-    "equipe_2_en": "Punjab FC",
-    "Double_Chance": {
-      "12": "1.25",
-      "1X": "1.33",
-      "2X": "1.48"
-    },
-    "BTTS": {
-      "Oui": "1.65",
-      "Non": "2.084"
-    },
-    "Totals": {
-      "2.5": {
-        "Plus de": "1.81",
-        "Moins de": "1.86"
-      },
-      "1.5": {
-        "Plus de": "1.24",
-        "Moins de": "3.34"
-      },
-      "2": {
-        "Plus de": "1.38",
-        "Moins de": "2.625"
-      },
-      "3": {
-        "Plus de": "2.35",
-        "Moins de": "1.47"
-      },
-      "3.5": {
-        "Plus de": "2.92",
-        "Moins de": "1.31"
-      }
-    },
-    "Handicap": {
-      "1 (0)": "1.67",
-      "2 (0)": "2.02",
-      "1 (-1)": "3.5",
-      "2 (-1)": "4.7",
-      "1 (+1)": "1.12",
-      "2 (+1)": "1.22",
-      "1 (-1.5)": "4.33",
-      "2 (-1.5)": "5.5",
-      "1 (+1.5)": "1.082",
-      "2 (+1.5)": "1.144"
-    }
-  },
-  {
-    "bookmaker": "winwin",
-    "equipe_1": "Abong Mbang",
-    "equipe_2": "Panthère sportive du Ndé",
-    "1X2": {
-      "V2": "1.201",
-      "X": "5.4",
-      "V1": "10.9"
-    },
-    "Total_2.5": {
-      "Plus de": "1.444",
-      "Moins de": "2.625"
-    },
-    "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
-    "statut": "ok",
-    "debut": "2026-12-14T14:30:00+00:00",
-    "competition": "Cameroun. Elite One",
-    "competition_en": "Cameroon. Elite One",
-    "competition_id": 34481,
-    "equipe_1_en": "Abong Mbang",
-    "equipe_2_en": "Panthere du Nde",
-    "Double_Chance": {
-      "2X": "1.03",
-      "12": "1.068",
-      "1X": "3.55"
-    },
-    "BTTS": {
-      "Oui": "1.65",
-      "Non": "2.179"
-    },
-    "Totals": {
-      "3.5": {
-        "Plus de": "1.55",
-        "Moins de": "2.24"
-      },
-      "2.5": {
-        "Plus de": "1.444",
-        "Moins de": "2.625"
-      },
-      "3": {
-        "Plus de": "1.29",
-        "Moins de": "3.2"
-      },
-      "4": {
-        "Plus de": "1.86",
-        "Moins de": "1.84"
-      },
-      "4.5": {
-        "Plus de": "2.27",
-        "Moins de": "1.56"
-      }
-    },
-    "Handicap": {
-      "2 (-1.5)": "1.54",
-      "1 (+1.5)": "2.25",
-      "1 (0)": "7.3",
-      "2 (0)": "1.06",
-      "2 (-2)": "2",
-      "1 (+2)": "1.71",
-      "2 (-2.5)": "2.3",
-      "1 (+2.5)": "1.52"
-    }
-  },
-  {
-    "bookmaker": "winwin",
-    "equipe_1": "AS FAN Niamey",
-    "equipe_2": "Urana",
-    "1X2": {
-      "V1": "1.48",
-      "X": "3.4",
-      "V2": "7.17"
-    },
-    "Total_2.5": {
-      "Plus de": "2.31",
-      "Moins de": "1.52"
-    },
-    "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
-    "statut": "ok",
-    "debut": "2026-12-14T14:45:00+00:00",
-    "competition": "Coupe du Niger",
-    "competition_en": "Niger Cup",
-    "competition_id": 2547656,
-    "equipe_1_en": "AS FAN Niamey",
-    "equipe_2_en": "Urana",
-    "Double_Chance": {
-      "1X": "1.028",
-      "12": "1.21",
-      "2X": "2.27"
-    },
-    "BTTS": {
-      "Non": "1.479",
-      "Oui": "2.41"
-    },
-    "Totals": {
-      "2.5": {
-        "Moins de": "1.52",
-        "Plus de": "2.31"
+        "Moins de": "1.51",
+        "Plus de": "2.33"
       },
       "1.5": {
         "Plus de": "1.42",
@@ -1988,999 +2373,223 @@
         "Moins de": "1.89"
       },
       "3": {
-        "Plus de": "3.5",
-        "Moins de": "1.22"
+        "Plus de": "3.58",
+        "Moins de": "1.21"
       },
       "3.5": {
-        "Plus de": "4.25",
-        "Moins de": "1.15"
+        "Plus de": "4.33",
+        "Moins de": "1.143"
       }
     },
     "Handicap": {
-      "2 (+1.5)": "1.42",
-      "1 (-1.5)": "2.49",
-      "1 (0)": "1.107",
-      "2 (0)": "4.95",
-      "1 (-1)": "1.88",
-      "2 (+1)": "1.78",
-      "1 (-2)": "4.1",
-      "2 (+2)": "1.16",
-      "1 (-2.5)": "4.9",
-      "2 (+2.5)": "1.11"
+      "2 (0)": "1.39",
+      "1 (0)": "2.67",
+      "1 (-1)": "7.7",
+      "2 (-1)": "2.875",
+      "1 (+1)": "1.32",
+      "2 (+1)": "1.026",
+      "1 (-1.5)": "8.6",
+      "2 (-1.5)": "3.72",
+      "1 (+1.5)": "1.195",
+      "2 (+1.5)": "1.011"
     }
   },
   {
     "bookmaker": "winwin",
-    "equipe_1": "International Allies",
-    "equipe_2": "WAFA",
+    "equipe_1": "Moknine",
+    "equipe_2": "CS Korba",
     "1X2": {
-      "V1": "1.57",
-      "X": "3.54",
-      "V2": "5.28"
+      "V1": "2.57",
+      "V2": "2.69",
+      "X": "2.77"
     },
     "Total_2.5": {
-      "Plus de": "1.93",
-      "Moins de": "1.75"
+      "Plus de": "2.81",
+      "Moins de": "1.36"
     },
     "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
     "statut": "ok",
-    "debut": "2026-12-14T15:00:00+00:00",
-    "competition": "Championnat du Ghana. Division 1",
-    "competition_en": "Ghana. Division 1",
-    "competition_id": 1436987,
-    "equipe_1_en": "International Allies",
-    "equipe_2_en": "WAFA",
+    "debut": "2026-12-15T13:00:00+00:00",
+    "competition": "Tunisie. Ligue 2",
+    "competition_en": "Tunisia. Ligue 2",
+    "competition_id": 30031,
+    "equipe_1_en": "Moknine",
+    "equipe_2_en": "CS Korba",
     "Double_Chance": {
-      "1X": "1.079",
-      "12": "1.192",
-      "2X": "2.1"
+      "12": "1.32",
+      "1X": "1.34",
+      "2X": "1.37"
     },
     "BTTS": {
-      "Non": "1.754",
-      "Oui": "1.92"
+      "Non": "1.562",
+      "Oui": "2.22"
     },
     "Totals": {
-      "2.5": {
-        "Moins de": "1.75",
-        "Plus de": "1.93"
-      },
       "1.5": {
-        "Plus de": "1.28",
-        "Moins de": "3.08"
+        "Plus de": "1.56",
+        "Moins de": "2.15"
+      },
+      "0.5": {
+        "Plus de": "1.076",
+        "Moins de": "5.7"
+      },
+      "1": {
+        "Plus de": "1.143",
+        "Moins de": "4.33"
       },
       "2": {
-        "Plus de": "1.46",
-        "Moins de": "2.375"
+        "Plus de": "2.06",
+        "Moins de": "1.615"
       },
-      "3": {
-        "Plus de": "2.625",
-        "Moins de": "1.38"
-      },
-      "3.5": {
-        "Plus de": "3.28",
-        "Moins de": "1.25"
+      "2.5": {
+        "Plus de": "2.81",
+        "Moins de": "1.36"
       }
     },
     "Handicap": {
-      "2 (+1.5)": "1.38",
-      "1 (-1.5)": "2.625",
-      "1 (0)": "1.186",
-      "2 (0)": "3.82",
-      "1 (-1)": "2.03",
-      "2 (+1)": "1.666",
-      "1 (-2)": "4.33",
-      "2 (+2)": "1.143",
-      "1 (-2.5)": "5.1",
-      "2 (+2.5)": "1.101"
+      "1 (0)": "1.79",
+      "2 (0)": "1.87",
+      "1 (-1)": "4.95",
+      "2 (-1)": "5.3",
+      "1 (+1)": "1.091",
+      "2 (+1)": "1.106",
+      "1 (-1.5)": "6.1",
+      "2 (-1.5)": "6.45",
+      "1 (+1.5)": "1.052",
+      "2 (+1.5)": "1.062"
     }
   },
   {
     "bookmaker": "winwin",
-    "equipe_1": "Tamale City",
-    "equipe_2": "Sankara Nationals",
+    "equipe_1": "Olympique du Kef",
+    "equipe_2": "Jendouba Sport",
     "1X2": {
-      "V2": "1.77",
-      "X": "3.3",
-      "V1": "4.15"
+      "V1": "2.27",
+      "X": "2.81",
+      "V2": "3.19"
     },
     "Total_2.5": {
-      "Plus de": "2.29",
+      "Plus de": "2.24",
       "Moins de": "1.52"
     },
     "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
     "statut": "ok",
-    "debut": "2026-12-14T15:00:00+00:00",
-    "competition": "Championnat du Ghana. Division 1",
-    "competition_en": "Ghana. Division 1",
-    "competition_id": 1436987,
-    "equipe_1_en": "Tamale City",
-    "equipe_2_en": "Sankara Nationals",
+    "debut": "2026-12-15T13:00:00+00:00",
+    "competition": "Tunisie. Ligue 2",
+    "competition_en": "Tunisia. Ligue 2",
+    "competition_id": 30031,
+    "equipe_1_en": "Olympique du Kef",
+    "equipe_2_en": "Jendouba Sport",
     "Double_Chance": {
-      "2X": "1.14",
-      "12": "1.22",
-      "1X": "1.82"
+      "1X": "1.26",
+      "12": "1.31",
+      "2X": "1.48"
     },
     "BTTS": {
-      "Non": "1.62",
-      "Oui": "2.1"
+      "Non": "1.767",
+      "Oui": "1.909"
     },
     "Totals": {
       "2.5": {
         "Moins de": "1.52",
-        "Plus de": "2.29"
+        "Plus de": "2.24"
       },
       "1.5": {
-        "Plus de": "1.37",
-        "Moins de": "2.74"
+        "Plus de": "1.4",
+        "Moins de": "2.65"
       },
       "2": {
         "Plus de": "1.68",
-        "Moins de": "2.01"
+        "Moins de": "1.96"
       },
       "3": {
-        "Plus de": "3.73",
-        "Moins de": "1.21"
-      }
-    }
-  },
-  {
-    "bookmaker": "winwin",
-    "equipe_1": "Maccabi Petach-Tikva U19",
-    "equipe_2": "Hapoël Kfar Saba U19",
-    "1X2": {
-      "V1": "1.17",
-      "X": "6.05",
-      "V2": "11.2"
-    },
-    "Total_2.5": {
-      "Plus de": "1.22",
-      "Moins de": "3.5"
-    },
-    "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
-    "statut": "ok",
-    "debut": "2026-12-14T15:00:00+00:00",
-    "competition": "Israёl. Coupe de la jeunesse",
-    "competition_en": "Israel Youth Cup",
-    "competition_id": 133517,
-    "equipe_1_en": "Maccabi Petah Tikva U19",
-    "equipe_2_en": "Hapoel Kfar Saba U19",
-    "Double_Chance": {
-      "1X": "1.03",
-      "12": "1.046",
-      "2X": "3.86"
-    },
-    "BTTS": {
-      "Oui": "1.58",
-      "Non": "2.191"
-    },
-    "Totals": {
-      "3.5": {
-        "Plus de": "1.6",
-        "Moins de": "2.15"
-      },
-      "2.5": {
-        "Plus de": "1.22",
-        "Moins de": "3.5"
-      },
-      "3": {
-        "Plus de": "1.3",
-        "Moins de": "2.97"
-      },
-      "4": {
-        "Plus de": "1.86",
-        "Moins de": "1.76"
-      },
-      "4.5": {
-        "Plus de": "2.26",
-        "Moins de": "1.51"
-      }
-    },
-    "Handicap": {
-      "2 (+2.5)": "1.61",
-      "1 (-2.5)": "2.11",
-      "1 (-1.5)": "1.49",
-      "2 (+1.5)": "2.3",
-      "1 (-2)": "1.74",
-      "2 (+2)": "1.89",
-      "1 (-3)": "2.78",
-      "2 (+3)": "1.34",
-      "1 (-3.5)": "3.28",
-      "2 (+3.5)": "1.25"
-    }
-  },
-  {
-    "bookmaker": "winwin",
-    "equipe_1": "Doqara U21",
-    "equipe_2": "Al-Faisaly Amman U21",
-    "1X2": {
-      "V2": "2.03",
-      "V1": "3.045",
-      "X": "3.48"
-    },
-    "Total_2.5": {
-      "Plus de": "1.63",
-      "Moins de": "2.1"
-    },
-    "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
-    "statut": "ok",
-    "debut": "2026-12-14T15:00:00+00:00",
-    "competition": "Jordanie. Coupe Shield U21",
-    "competition_en": "Jordan. Shield Cup U21",
-    "competition_id": 3082811,
-    "equipe_1_en": "Doqara U21",
-    "equipe_2_en": "Al-Faisaly Amman U21",
-    "Double_Chance": {
-      "12": "1.2",
-      "2X": "1.28",
-      "1X": "1.61"
-    },
-    "BTTS": {
-      "Oui": "1.53",
-      "Non": "2.286"
-    },
-    "Totals": {
-      "2.5": {
-        "Plus de": "1.63",
-        "Moins de": "2.1"
-      },
-      "1.5": {
-        "Plus de": "1.162",
-        "Moins de": "4.1"
-      },
-      "2": {
-        "Plus de": "1.26",
-        "Moins de": "3.2"
-      },
-      "3": {
-        "Plus de": "2.02",
-        "Moins de": "1.64"
-      },
-      "3.5": {
-        "Plus de": "2.56",
-        "Moins de": "1.4"
-      }
-    },
-    "Handicap": {
-      "2 (0)": "1.54",
-      "1 (0)": "2.25",
-      "1 (-1)": "5.3",
-      "2 (-1)": "2.97",
-      "1 (+1)": "1.3",
-      "2 (+1)": "1.091",
-      "1 (-1.5)": "6.2",
-      "2 (-1.5)": "3.72",
-      "1 (+1.5)": "1.195",
-      "2 (+1.5)": "1.059"
-    }
-  },
-  {
-    "bookmaker": "winwin",
-    "equipe_1": "Al-Ittihad Bahrain",
-    "equipe_2": "Etehad Al Reef",
-    "1X2": {
-      "V1": "1.096",
-      "X": "7.2",
-      "V2": "14"
-    },
-    "Total_2.5": {
-      "Plus de": "1.28",
-      "Moins de": "3.08"
-    },
-    "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
-    "statut": "ok",
-    "debut": "2026-12-14T16:00:00+00:00",
-    "competition": "Bahreïn. Deuxième division",
-    "competition_en": "Bahrain. Second Division",
-    "competition_id": 203239,
-    "equipe_1_en": "Al-Ittihad Bahrain",
-    "equipe_2_en": "Etehad Al Reef",
-    "Double_Chance": {
-      "12": "1.018",
-      "1X": "1.027",
-      "2X": "4.8"
-    },
-    "BTTS": {
-      "Non": "1.777",
-      "Oui": "1.9"
-    },
-    "Totals": {
-      "3.5": {
-        "Plus de": "1.75",
-        "Moins de": "1.93"
-      },
-      "2.5": {
-        "Plus de": "1.28",
-        "Moins de": "3.08"
-      },
-      "3": {
-        "Plus de": "1.4",
-        "Moins de": "2.56"
-      },
-      "4": {
-        "Plus de": "2.14",
-        "Moins de": "1.57"
-      },
-      "4.5": {
-        "Plus de": "2.59",
-        "Moins de": "1.39"
-      }
-    },
-    "Handicap": {
-      "2 (+2.5)": "1.71",
-      "1 (-2.5)": "1.96",
-      "1 (-1.5)": "1.39",
-      "2 (+1.5)": "2.59",
-      "1 (-2)": "1.59",
-      "2 (+2)": "2.1",
-      "1 (-3)": "2.56",
-      "2 (+3)": "1.4",
-      "1 (-3.5)": "3.05",
-      "2 (+3.5)": "1.285"
-    }
-  },
-  {
-    "bookmaker": "winwin",
-    "equipe_1": "Budaiya",
-    "equipe_2": "Bouri",
-    "1X2": {
-      "V1": "1.78",
-      "X": "3.46",
-      "V2": "3.88"
-    },
-    "Total_2.5": {
-      "Plus de": "1.81",
-      "Moins de": "1.86"
-    },
-    "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
-    "statut": "ok",
-    "debut": "2026-12-14T16:00:00+00:00",
-    "competition": "Bahreïn. Deuxième division",
-    "competition_en": "Bahrain. Second Division",
-    "competition_id": 203239,
-    "equipe_1_en": "Budaiya",
-    "equipe_2_en": "Bouri",
-    "Double_Chance": {
-      "1X": "1.168",
-      "12": "1.21",
-      "2X": "1.81"
-    },
-    "BTTS": {
-      "Oui": "1.72",
-      "Non": "1.964"
-    },
-    "Totals": {
-      "2.5": {
-        "Plus de": "1.81",
-        "Moins de": "1.86"
-      },
-      "1.5": {
-        "Plus de": "1.24",
-        "Moins de": "3.34"
-      },
-      "2": {
-        "Plus de": "1.37",
-        "Moins de": "2.66"
-      },
-      "3": {
-        "Plus de": "2.375",
-        "Moins de": "1.46"
-      },
-      "3.5": {
-        "Plus de": "2.97",
-        "Moins de": "1.3"
-      }
-    },
-    "Handicap": {
-      "1 (0)": "1.35",
-      "2 (0)": "2.83",
-      "1 (-1)": "2.42",
-      "2 (-1)": "7.3",
-      "1 (+1)": "1.033",
-      "2 (+1)": "1.444",
-      "1 (-1.5)": "3.08",
-      "2 (-1.5)": "8.1",
-      "1 (+1.5)": "1.018",
-      "2 (+1.5)": "1.28"
-    }
-  },
-  {
-    "bookmaker": "winwin",
-    "equipe_1": "Slavia Sofia",
-    "equipe_2": "CSKA Sofia",
-    "1X2": {
-      "V2": "1.373",
-      "X": "3.98",
-      "V1": "7.9"
-    },
-    "Total_2.5": {
-      "Plus de": "1.86",
-      "Moins de": "1.81"
-    },
-    "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
-    "statut": "ok",
-    "debut": "2026-12-14T16:00:00+00:00",
-    "competition": "Coupe de Bulgarie",
-    "competition_en": "Bulgarian Cup",
-    "competition_id": 114739,
-    "equipe_1_en": "Slavia Sofia",
-    "equipe_2_en": "CSKA Sofia",
-    "Double_Chance": {
-      "2X": "1.016",
-      "12": "1.154",
-      "1X": "2.61"
-    },
-    "BTTS": {
-      "Non": "1.641",
-      "Oui": "2.1"
-    },
-    "Totals": {
-      "2.5": {
-        "Moins de": "1.81",
-        "Plus de": "1.86"
-      },
-      "1.5": {
-        "Plus de": "1.25",
-        "Moins de": "3.28"
-      },
-      "2": {
-        "Plus de": "1.41",
-        "Moins de": "2.52"
-      },
-      "3": {
-        "Plus de": "2.49",
-        "Moins de": "1.42"
-      },
-      "3.5": {
-        "Plus de": "3.08",
-        "Moins de": "1.28"
-      }
-    },
-    "Handicap": {
-      "1 (+1.5)": "1.56",
-      "2 (-1.5)": "2.15",
-      "1 (0)": "5.65",
-      "2 (0)": "1.077",
-      "2 (-1)": "1.65",
-      "1 (+1)": "2.05",
-      "2 (-2)": "3.2",
-      "1 (+2)": "1.26",
-      "2 (-2.5)": "3.92",
-      "1 (+2.5)": "1.175"
-    }
-  },
-  {
-    "bookmaker": "winwin",
-    "equipe_1": "AlSadd",
-    "equipe_2": "AlRayyan",
-    "1X2": {
-      "V2": "2.19",
-      "V1": "2.5",
-      "X": "3.82"
-    },
-    "Total_2.5": {
-      "Plus de": "1.285",
-      "Moins de": "3.05"
-    },
-    "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
-    "statut": "ok",
-    "debut": "2026-12-14T16:00:00+00:00",
-    "competition": "Coupe du Qatar",
-    "competition_en": "Qatar Cup",
-    "competition_id": 147175,
-    "equipe_1_en": "Al Sadd",
-    "equipe_2_en": "Al Rayyan",
-    "Double_Chance": {
-      "12": "1.169",
-      "2X": "1.4",
-      "1X": "1.52"
-    },
-    "BTTS": {
-      "Oui": "1.29",
-      "Non": "3.22"
-    },
-    "Totals": {
-      "3.5": {
-        "Plus de": "1.79",
-        "Moins de": "1.88"
-      },
-      "2.5": {
-        "Plus de": "1.285",
-        "Moins de": "3.05"
-      },
-      "3": {
-        "Plus de": "1.42",
-        "Moins de": "2.49"
-      },
-      "4": {
-        "Plus de": "2.21",
-        "Moins de": "1.53"
-      },
-      "4.5": {
-        "Plus de": "2.69",
-        "Moins de": "1.363"
-      }
-    },
-    "Handicap": {
-      "2 (0)": "1.72",
-      "1 (0)": "1.95",
-      "1 (-1)": "3.74",
-      "2 (-1)": "3.08",
-      "1 (+1)": "1.28",
-      "2 (+1)": "1.194",
-      "1 (-1.5)": "4.4",
-      "2 (-1.5)": "3.74",
-      "1 (+1.5)": "1.193",
-      "2 (+1.5)": "1.139"
-    }
-  },
-  {
-    "bookmaker": "winwin",
-    "equipe_1": "Gaziantep",
-    "equipe_2": "Besiktas",
-    "1X2": {
-      "V2": "1.553",
-      "X": "4.74",
-      "V1": "5.68"
-    },
-    "Total_2.5": {
-      "Plus de": "1.501",
-      "Moins de": "2.533"
-    },
-    "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
-    "statut": "ok",
-    "debut": "2026-12-14T17:00:00+00:00",
-    "competition": "Championnat de Turquie. Süper Lig",
-    "competition_en": "Turkey. SuperLiga",
-    "competition_id": 11113,
-    "equipe_1_en": "Gaziantep",
-    "equipe_2_en": "Besiktas",
-    "Double_Chance": {
-      "2X": "1.162",
-      "12": "1.211",
-      "1X": "2.549"
-    },
-    "BTTS": {
-      "Oui": "1.57",
-      "Non": "2.255"
-    },
-    "Totals": {
-      "3.5": {
-        "Moins de": "1.67",
-        "Plus de": "2.313"
-      },
-      "2.5": {
-        "Plus de": "1.501",
-        "Moins de": "2.533"
-      },
-      "3": {
-        "Plus de": "1.792",
-        "Moins de": "2.034"
-      },
-      "4": {
-        "Plus de": "3.225",
-        "Moins de": "1.352"
-      },
-      "4.5": {
-        "Plus de": "3.85",
-        "Moins de": "1.248"
-      }
-    },
-    "Handicap": {
-      "1 (+1.5)": "1.625",
-      "2 (-1.5)": "2.406",
-      "1 (0)": "4.3",
-      "2 (0)": "1.198",
-      "2 (-1)": "1.832",
-      "1 (+1)": "1.968",
-      "2 (-2)": "3.51",
-      "1 (+2)": "1.3",
-      "2 (-2.5)": "4.235",
-      "1 (+2.5)": "1.202"
-    }
-  },
-  {
-    "bookmaker": "winwin",
-    "equipe_1": "Kifisias",
-    "equipe_2": "OFI Crete",
-    "1X2": {
-      "V1": "2.06",
-      "X": "3.3",
-      "V2": "3.545"
-    },
-    "Total_2.5": {
-      "Plus de": "2.01",
-      "Moins de": "1.75"
-    },
-    "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
-    "statut": "ok",
-    "debut": "2026-12-14T17:00:00+00:00",
-    "competition": "Championnat de Grèce. Superligue Elláda",
-    "competition_en": "Greece. SuperLeague",
-    "competition_id": 8777,
-    "equipe_1_en": "Kifisias",
-    "equipe_2_en": "OFI Crete",
-    "Double_Chance": {
-      "1X": "1.27",
-      "12": "1.3",
-      "2X": "1.72"
-    },
-    "BTTS": {
-      "Oui": "1.79",
-      "Non": "1.916"
-    },
-    "Totals": {
-      "2.5": {
-        "Moins de": "1.75",
-        "Plus de": "2.01"
-      },
-      "1.5": {
-        "Plus de": "1.28",
-        "Moins de": "3.08"
-      },
-      "2": {
-        "Plus de": "1.48",
-        "Moins de": "2.36"
-      },
-      "3": {
-        "Plus de": "2.74",
-        "Moins de": "1.36"
-      },
-      "3.5": {
         "Plus de": "3.34",
         "Moins de": "1.24"
+      },
+      "3.5": {
+        "Plus de": "4.1",
+        "Moins de": "1.16"
       }
     },
     "Handicap": {
-      "1 (0)": "1.47",
-      "2 (0)": "2.54",
-      "1 (-1)": "2.92",
-      "2 (-1)": "6.7",
-      "1 (+1)": "1.046",
-      "2 (+1)": "1.31",
-      "1 (-1.5)": "3.76",
-      "2 (-1.5)": "7.7",
-      "1 (+1.5)": "1.025",
-      "2 (+1.5)": "1.191"
+      "1 (0)": "1.58",
+      "2 (0)": "2.17",
+      "1 (-1)": "3.72",
+      "2 (-1)": "6.05",
+      "1 (+1)": "1.063",
+      "2 (+1)": "1.196",
+      "1 (-1.5)": "4.65",
+      "2 (-1.5)": "7.1",
+      "1 (+1.5)": "1.037",
+      "2 (+1.5)": "1.124"
     }
   },
   {
     "bookmaker": "winwin",
-    "equipe_1": "Teplice",
-    "equipe_2": "AC Sparta Prague",
+    "equipe_1": "Al Hazem Rass",
+    "equipe_2": "Al-Qadisiyah",
     "1X2": {
-      "V2": "1.63",
-      "X": "4.1",
-      "V1": "4.53"
+      "V2": "1.374",
+      "X": "5.44",
+      "V1": "6.32"
     },
     "Total_2.5": {
-      "Plus de": "1.53",
-      "Moins de": "2.21"
+      "Plus de": "1.338",
+      "Moins de": "2.847"
     },
     "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
     "statut": "ok",
-    "debut": "2026-12-14T18:00:00+00:00",
-    "competition": "Championnat deTchéquie . Première Ligue",
-    "competition_en": "Czech Republic. Chance Liga",
-    "competition_id": 27707,
-    "equipe_1_en": "Teplice",
-    "equipe_2_en": "AC Sparta Prague",
+    "debut": "2026-12-15T14:50:00+00:00",
+    "competition": "Championnat d'Arabie saoudite de football",
+    "competition_en": "Saudi Arabia. Saudi Professional League",
+    "competition_id": 16819,
+    "equipe_1_en": "Al Hazem Rass",
+    "equipe_2_en": "Al-Qadisiyah",
     "Double_Chance": {
-      "2X": "1.155",
-      "12": "1.188",
-      "1X": "2.16"
+      "2X": "1.09",
+      "12": "1.121",
+      "1X": "2.878"
     },
     "BTTS": {
-      "Oui": "1.59",
-      "Non": "2.214"
-    },
-    "Totals": {
-      "2.5": {
-        "Plus de": "1.53",
-        "Moins de": "2.21"
-      },
-      "1.5": {
-        "Plus de": "1.14",
-        "Moins de": "4.4"
-      },
-      "2": {
-        "Plus de": "1.22",
-        "Moins de": "3.5"
-      },
-      "3": {
-        "Plus de": "1.86",
-        "Moins de": "1.77"
-      },
-      "3.5": {
-        "Plus de": "2.4",
-        "Moins de": "1.52"
-      }
-    },
-    "Handicap": {
-      "1 (+1.5)": "1.41",
-      "2 (-1.5)": "2.52",
-      "1 (0)": "3.34",
-      "2 (0)": "1.24",
-      "2 (-1)": "2.03",
-      "1 (+1)": "1.71",
-      "2 (-2)": "3.95",
-      "1 (+2)": "1.173",
-      "2 (-2.5)": "4.65",
-      "1 (+2.5)": "1.124"
-    }
-  },
-  {
-    "bookmaker": "winwin",
-    "equipe_1": "Piast Gliwice",
-    "equipe_2": "Zagłębie Lubin",
-    "1X2": {
-      "V1": "2.02",
-      "V2": "3.3",
-      "X": "3.55"
-    },
-    "Total_2.5": {
-      "Plus de": "1.72",
-      "Moins de": "2.03"
-    },
-    "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
-    "statut": "ok",
-    "debut": "2026-12-14T18:00:00+00:00",
-    "competition": "Championnat de Pologne",
-    "competition_en": "Poland. Ekstraklasa",
-    "competition_id": 27731,
-    "equipe_1_en": "Piast Gliwice",
-    "equipe_2_en": "Zaglebie Lubin",
-    "Double_Chance": {
-      "12": "1.25",
-      "1X": "1.285",
-      "2X": "1.71"
-    },
-    "BTTS": {
-      "Oui": "1.61",
-      "Non": "2.182"
-    },
-    "Totals": {
-      "2.5": {
-        "Plus de": "1.72",
-        "Moins de": "2.03"
-      },
-      "1.5": {
-        "Plus de": "1.186",
-        "Moins de": "3.82"
-      },
-      "2": {
-        "Plus de": "1.3",
-        "Moins de": "2.99"
-      },
-      "3": {
-        "Plus de": "2.16",
-        "Moins de": "1.56"
-      },
-      "3.5": {
-        "Plus de": "2.7",
-        "Moins de": "1.36"
-      }
-    },
-    "Handicap": {
-      "1 (0)": "1.5",
-      "2 (0)": "2.43",
-      "1 (-1)": "2.83",
-      "2 (-1)": "5.85",
-      "1 (+1)": "1.07",
-      "2 (+1)": "1.33",
-      "1 (-1.5)": "3.58",
-      "2 (-1.5)": "6.75",
-      "1 (+1.5)": "1.044",
-      "2 (+1.5)": "1.21"
-    }
-  },
-  {
-    "bookmaker": "winwin",
-    "equipe_1": "Nordsjaelland",
-    "equipe_2": "Lyngby",
-    "1X2": {
-      "V1": "1.39",
-      "X": "5.2",
-      "V2": "5.95"
-    },
-    "Total_2.5": {
-      "Plus de": "1.41",
-      "Moins de": "2.52"
-    },
-    "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
-    "statut": "ok",
-    "debut": "2026-12-14T18:00:00+00:00",
-    "competition": "Coupe du Danemark",
-    "competition_en": "Denmark. Landspokal",
-    "competition_id": 90613,
-    "equipe_1_en": "Nordsjaelland",
-    "equipe_2_en": "Lyngby",
-    "Double_Chance": {
-      "1X": "1.092",
-      "12": "1.12",
-      "2X": "2.78"
-    },
-    "BTTS": {
-      "Oui": "1.81",
-      "Non": "1.895"
+      "Oui": "1.51",
+      "Non": "2.364"
     },
     "Totals": {
       "3.5": {
-        "Moins de": "1.71",
-        "Plus de": "2.05"
+        "Moins de": "1.792",
+        "Plus de": "1.955"
       },
       "2.5": {
-        "Plus de": "1.41",
-        "Moins de": "2.52"
+        "Plus de": "1.338",
+        "Moins de": "2.847"
       },
       "3": {
-        "Plus de": "1.615",
-        "Moins de": "2.07"
+        "Plus de": "1.524",
+        "Moins de": "2.316"
       },
       "4": {
-        "Plus de": "2.68",
-        "Moins de": "1.37"
+        "Plus de": "2.534",
+        "Moins de": "1.445"
       },
       "4.5": {
-        "Plus de": "3.2",
-        "Moins de": "1.26"
+        "Plus de": "3.06",
+        "Moins de": "1.299"
       }
     },
     "Handicap": {
-      "1 (-1.5)": "1.86",
-      "2 (+1.5)": "1.86",
-      "1 (0)": "1.121",
-      "2 (0)": "4.7",
-      "1 (-1)": "1.5",
-      "2 (+1)": "2.28",
-      "1 (-2)": "2.26",
-      "2 (+2)": "1.51",
-      "1 (-2.5)": "2.7",
-      "2 (+2.5)": "1.36"
-    }
-  },
-  {
-    "bookmaker": "winwin",
-    "equipe_1": "Emmen",
-    "equipe_2": "Helmond Sport",
-    "1X2": {
-      "V1": "1.79",
-      "V2": "3.565",
-      "X": "4.15"
-    },
-    "Total_2.5": {
-      "Plus de": "1.35",
-      "Moins de": "2.74"
-    },
-    "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
-    "statut": "ok",
-    "debut": "2026-12-14T19:00:00+00:00",
-    "competition": "Pays-Bas. Eerste Divisie",
-    "competition_en": "Netherlands. Eerste Divisie",
-    "competition_id": 2018747,
-    "equipe_1_en": "Emmen",
-    "equipe_2_en": "Helmond Sport",
-    "Double_Chance": {
-      "12": "1.184",
-      "1X": "1.25",
-      "2X": "1.93"
-    },
-    "BTTS": {
-      "Oui": "1.4",
-      "Non": "2.731"
-    },
-    "Totals": {
-      "3.5": {
-        "Moins de": "1.75",
-        "Plus de": "1.99"
-      },
-      "2.5": {
-        "Plus de": "1.35",
-        "Moins de": "2.74"
-      },
-      "3": {
-        "Plus de": "1.54",
-        "Moins de": "2.2"
-      },
-      "4": {
-        "Plus de": "2.57",
-        "Moins de": "1.4"
-      },
-      "4.5": {
-        "Plus de": "3.08",
-        "Moins de": "1.28"
-      }
-    },
-    "Handicap": {
-      "1 (0)": "1.37",
-      "2 (0)": "2.66",
-      "1 (-1)": "2.29",
-      "2 (-1)": "5.9",
-      "1 (+1)": "1.069",
-      "2 (+1)": "1.56",
-      "1 (-1.5)": "2.78",
-      "2 (-1.5)": "6.6",
-      "1 (+1.5)": "1.048",
-      "2 (+1.5)": "1.34"
-    }
-  },
-  {
-    "bookmaker": "winwin",
-    "equipe_1": "Volendam",
-    "equipe_2": "Eindhoven",
-    "1X2": {
-      "V1": "1.67",
-      "V2": "4.04",
-      "X": "4.3"
-    },
-    "Total_2.5": {
-      "Plus de": "1.24",
-      "Moins de": "3.34"
-    },
-    "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
-    "statut": "ok",
-    "debut": "2026-12-14T19:00:00+00:00",
-    "competition": "Pays-Bas. Eerste Divisie",
-    "competition_en": "Netherlands. Eerste Divisie",
-    "competition_id": 2018747,
-    "equipe_1_en": "Volendam",
-    "equipe_2_en": "Eindhoven",
-    "Double_Chance": {
-      "12": "1.173",
-      "1X": "1.193",
-      "2X": "2.09"
-    },
-    "BTTS": {
-      "Oui": "1.31",
-      "Non": "3.145"
-    },
-    "Totals": {
-      "3.5": {
-        "Plus de": "1.73",
-        "Moins de": "2.02"
-      },
-      "2.5": {
-        "Plus de": "1.24",
-        "Moins de": "3.34"
-      },
-      "3": {
-        "Plus de": "1.36",
-        "Moins de": "2.71"
-      },
-      "4": {
-        "Plus de": "2.09",
-        "Moins de": "1.6"
-      },
-      "4.5": {
-        "Plus de": "2.56",
-        "Moins de": "1.4"
-      }
-    },
-    "Handicap": {
-      "2 (+1.5)": "1.42",
-      "1 (-1.5)": "2.49",
-      "1 (0)": "1.28",
-      "2 (0)": "3.08",
-      "1 (-1)": "2.06",
-      "2 (+1)": "1.69",
-      "1 (-2)": "3.8",
-      "2 (+2)": "1.188",
-      "1 (-2.5)": "4.45",
-      "2 (+2.5)": "1.135"
+      "1 (+1.5)": "1.72",
+      "2 (-1.5)": "2.048",
+      "1 (0)": "4.685",
+      "2 (0)": "1.118",
+      "2 (-1)": "1.581",
+      "1 (+1)": "2.179",
+      "2 (-2)": "2.779",
+      "1 (+2)": "1.369",
+      "2 (-2.5)": "3.29",
+      "1 (+2.5)": "1.254"
     }
   },
   {
@@ -2988,155 +2597,347 @@
     "equipe_1": "à domicile",
     "equipe_2": "à l'extérieur",
     "1X2": {
-      "V1": "1.535",
-      "V2": "3.76",
-      "X": "6.62"
+      "V2": "2.072",
+      "V1": "2.331",
+      "X": "5.48"
     },
     "Total_2.5": {
       "Plus de": null,
       "Moins de": null
     },
     "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
     "statut": "ok",
-    "debut": "2026-12-14T19:00:00+00:00",
-    "competition": "Pays-Bas. Eerste Divisie",
-    "competition_en": "Netherlands. Eerste Divisie",
-    "competition_id": 2018747,
+    "debut": "2026-12-15T14:50:00+00:00",
+    "competition": "Championnat d'Arabie saoudite de football",
+    "competition_en": "Saudi Arabia. Saudi Professional League",
+    "competition_id": 16819,
     "equipe_1_en": "Home",
     "equipe_2_en": "Away",
     "Double_Chance": {
-      "12": "1.109",
-      "1X": "1.265",
-      "2X": "2.548"
+      "12": "1.149",
+      "2X": "1.603",
+      "1X": "1.754"
     },
     "Totals": {
-      "7.5": {
-        "Moins de": "1.868",
-        "Plus de": "1.933"
+      "6.5": {
+        "Plus de": "1.822",
+        "Moins de": "1.985"
+      },
+      "4.5": {
+        "Plus de": "1.2",
+        "Moins de": "4.565"
       },
       "5.5": {
-        "Plus de": "1.269",
-        "Moins de": "3.775"
+        "Plus de": "1.442",
+        "Moins de": "2.784"
       },
-      "6.5": {
-        "Plus de": "1.535",
-        "Moins de": "2.492"
+      "7.5": {
+        "Plus de": "2.421",
+        "Moins de": "1.563"
       },
       "8.5": {
-        "Plus de": "2.574",
-        "Moins de": "1.506"
-      },
-      "9.5": {
-        "Plus de": "3.71",
-        "Moins de": "1.277"
+        "Plus de": "3.51",
+        "Moins de": "1.302"
       }
     },
     "Handicap": {
-      "2 (+1.5)": "1.896",
-      "1 (-1.5)": "1.904",
-      "1 (-1)": "1.661",
-      "2 (-1)": "5.83",
-      "1 (+1)": "1.135",
-      "2 (+1)": "2.22",
-      "1 (-2)": "2.228",
-      "2 (+2)": "1.656",
-      "1 (-2.5)": "2.552",
-      "2 (+2.5)": "1.513"
+      "1 (+1.5)": "1.41",
+      "2 (-1.5)": "2.7",
+      "1 (-1.5)": "2.9",
+      "2 (+1.5)": "1.32",
+      "1 (-2.5)": "4.3",
+      "2 (-2.5)": "3.9",
+      "1 (+2.5)": "1.18",
+      "2 (+2.5)": "1.15",
+      "2 (-3.5)": "5.8",
+      "1 (+3.5)": "1.07"
     }
   },
   {
     "bookmaker": "winwin",
-    "equipe_1": "Eldense",
-    "equipe_2": "Andorra Andorra la Vella",
+    "equipe_1": "Al-Ahli Jeddah",
+    "equipe_2": "Al Ettifaq Dammam",
     "1X2": {
-      "V1": "2.592",
-      "V2": "2.746",
-      "X": "3.425"
+      "V1": "1.445",
+      "X": "4.6",
+      "V2": "6.24"
     },
     "Total_2.5": {
-      "Plus de": "2.022",
-      "Moins de": "1.827"
+      "Plus de": "1.582",
+      "Moins de": "2.285"
     },
     "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
     "statut": "ok",
-    "debut": "2026-12-14T19:30:00+00:00",
-    "competition": "Espagne. Division 2",
-    "competition_en": "Spain. Segunda Division",
-    "competition_id": 27687,
-    "equipe_1_en": "Eldense",
-    "equipe_2_en": "Andorra Andorra la Vella",
+    "debut": "2026-12-15T17:00:00+00:00",
+    "competition": "Championnat d'Arabie saoudite de football",
+    "competition_en": "Saudi Arabia. Saudi Professional League",
+    "competition_id": 16819,
+    "equipe_1_en": "Al-Ahli Jeddah",
+    "equipe_2_en": "Al Ettifaq Dammam",
     "Double_Chance": {
-      "12": "1.324",
-      "1X": "1.464",
-      "2X": "1.512"
+      "1X": "1.093",
+      "12": "1.165",
+      "2X": "2.609"
     },
     "BTTS": {
-      "Oui": "1.74",
-      "Non": "1.977"
+      "Oui": "1.7",
+      "Non": "2.012"
     },
     "Totals": {
       "2.5": {
-        "Moins de": "1.827",
-        "Plus de": "2.022"
+        "Plus de": "1.582",
+        "Moins de": "2.285"
       },
       "1.5": {
-        "Plus de": "1.322",
-        "Moins de": "3.18"
+        "Plus de": "1.141",
+        "Moins de": "4.345"
       },
       "2": {
-        "Plus de": "1.516",
-        "Moins de": "2.502"
+        "Plus de": "1.233",
+        "Moins de": "3.535"
       },
       "3": {
-        "Plus de": "2.775",
-        "Moins de": "1.44"
+        "Plus de": "1.885",
+        "Moins de": "1.804"
       },
       "3.5": {
-        "Plus de": "3.405",
-        "Moins de": "1.298"
+        "Plus de": "2.374",
+        "Moins de": "1.486"
       }
     },
     "Handicap": {
-      "1 (0)": "1.865",
-      "2 (0)": "1.978",
-      "1 (-1)": "4.155",
-      "2 (-1)": "4.48",
-      "1 (+1)": "1.183",
-      "2 (+1)": "1.221",
-      "1 (-1.5)": "5",
-      "2 (-1.5)": "5.34",
-      "1 (+1.5)": "1.114",
-      "2 (+1.5)": "1.148"
+      "2 (+1.5)": "1.583",
+      "1 (-1.5)": "2.14",
+      "1 (0)": "1.141",
+      "2 (0)": "5.18",
+      "1 (-1)": "1.672",
+      "2 (+1)": "2.027",
+      "1 (-2)": "3.055",
+      "2 (+2)": "1.287",
+      "1 (-2.5)": "3.69",
+      "2 (+2.5)": "1.194"
     }
   },
   {
     "bookmaker": "winwin",
-    "equipe_1": "Sochaux-Montbeliard",
-    "equipe_2": "Montpellier HSC",
+    "equipe_1": "CE Europa",
+    "equipe_2": "Málaga",
     "1X2": {
-      "V2": "1.95",
-      "X": "3.4",
-      "V1": "3.8"
+      "V2": "2.32",
+      "V1": "3.07",
+      "X": "3.5"
     },
     "Total_2.5": {
-      "Plus de": "1.909",
-      "Moins de": "1.83"
+      "Plus de": "1.74",
+      "Moins de": "2.1"
     },
     "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
     "statut": "ok",
-    "debut": "2026-12-14T19:45:00+00:00",
-    "competition": "France. Ligue 2",
-    "competition_en": "France. Ligue 2",
-    "competition_id": 12829,
-    "equipe_1_en": "Sochaux-Montbeliard",
-    "equipe_2_en": "Montpellier HSC",
+    "debut": "2026-12-15T18:00:00+00:00",
+    "competition": "Espagne. Coupe du Roi",
+    "competition_en": "Spain Copa del Rey",
+    "competition_id": 119243,
+    "equipe_1_en": "CE Europa",
+    "equipe_2_en": "Malaga",
     "Double_Chance": {
-      "2X": "1.24",
-      "12": "1.285",
-      "1X": "1.8"
+      "12": "1.32",
+      "2X": "1.39",
+      "1X": "1.64"
+    },
+    "BTTS": {
+      "Oui": "1.57",
+      "Non": "2.281"
+    },
+    "Totals": {
+      "2.5": {
+        "Plus de": "1.74",
+        "Moins de": "2.1"
+      },
+      "1.5": {
+        "Plus de": "1.193",
+        "Moins de": "3.96"
+      },
+      "2": {
+        "Plus de": "1.32",
+        "Moins de": "3.125"
+      },
+      "3": {
+        "Plus de": "2.15",
+        "Moins de": "1.63"
+      },
+      "3.5": {
+        "Plus de": "2.66",
+        "Moins de": "1.4"
+      }
+    },
+    "Handicap": {
+      "2 (0)": "1.666",
+      "1 (0)": "2.22",
+      "1 (-1)": "5.2",
+      "2 (-1)": "3.34",
+      "1 (+1)": "1.27",
+      "2 (+1)": "1.12",
+      "1 (-1.5)": "5.95",
+      "2 (-1.5)": "4.1",
+      "1 (+1.5)": "1.171",
+      "2 (+1.5)": "1.075"
+    }
+  },
+  {
+    "bookmaker": "winwin",
+    "equipe_1": "Zamora",
+    "equipe_2": "Real Betis Balompié",
+    "1X2": {
+      "V2": "1.39",
+      "X": "5.05",
+      "V1": "8"
+    },
+    "Total_2.5": {
+      "Plus de": "1.57",
+      "Moins de": "2.42"
+    },
+    "url": "https://winwin.bet/fr/line/football",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
+    "statut": "ok",
+    "debut": "2026-12-15T18:00:00+00:00",
+    "competition": "Espagne. Coupe du Roi",
+    "competition_en": "Spain Copa del Rey",
+    "competition_id": 119243,
+    "equipe_1_en": "Zamora",
+    "equipe_2_en": "Real Betis",
+    "Double_Chance": {
+      "2X": "1.085",
+      "12": "1.181",
+      "1X": "3.125"
+    },
+    "BTTS": {
+      "Oui": "1.78",
+      "Non": "1.948"
+    },
+    "Totals": {
+      "2.5": {
+        "Plus de": "1.57",
+        "Moins de": "2.42"
+      },
+      "1.5": {
+        "Plus de": "1.131",
+        "Moins de": "4.85"
+      },
+      "2": {
+        "Plus de": "1.22",
+        "Moins de": "3.86"
+      },
+      "3": {
+        "Plus de": "1.86",
+        "Moins de": "1.86"
+      },
+      "3.5": {
+        "Plus de": "2.31",
+        "Moins de": "1.52"
+      }
+    },
+    "Handicap": {
+      "1 (+1.5)": "1.79",
+      "2 (-1.5)": "2.03",
+      "1 (0)": "5.65",
+      "2 (0)": "1.086",
+      "2 (-1)": "1.53",
+      "1 (+1)": "2.34",
+      "2 (-2)": "2.73",
+      "1 (+2)": "1.4",
+      "2 (-2.5)": "3.35",
+      "1 (+2.5)": "1.26"
+    }
+  },
+  {
+    "bookmaker": "winwin",
+    "equipe_1": "à domicile",
+    "equipe_2": "à l'extérieur",
+    "1X2": {
+      "V2": "1.01",
+      "V1": "21",
+      "X": "30"
+    },
+    "Total_2.5": {
+      "Plus de": null,
+      "Moins de": null
+    },
+    "url": "https://winwin.bet/fr/line/football",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
+    "statut": "ok",
+    "debut": "2026-12-15T18:00:00+00:00",
+    "competition": "Espagne. Coupe du Roi",
+    "competition_en": "Spain Copa del Rey",
+    "competition_id": 119243,
+    "equipe_1_en": "Home",
+    "equipe_2_en": "Away",
+    "Double_Chance": {
+      "1X": "11"
+    },
+    "Totals": {
+      "17.5": {
+        "Moins de": "1.769",
+        "Plus de": "2.051"
+      },
+      "15.5": {
+        "Plus de": "1.507",
+        "Moins de": "2.57"
+      },
+      "16.5": {
+        "Plus de": "1.744",
+        "Moins de": "2.087"
+      },
+      "18.5": {
+        "Plus de": "2.493",
+        "Moins de": "1.535"
+      },
+      "19.5": {
+        "Plus de": "3.145",
+        "Moins de": "1.361"
+      }
+    },
+    "Handicap": {
+      "1 (+7.5)": "1.774",
+      "2 (-7.5)": "2.045",
+      "2 (-6.5)": "1.737",
+      "1 (+6.5)": "2.096",
+      "2 (-7)": "1.877",
+      "1 (+7)": "1.924",
+      "2 (-8)": "2.287",
+      "1 (+8)": "1.625",
+      "2 (-8.5)": "2.492",
+      "1 (+8.5)": "1.535"
+    }
+  },
+  {
+    "bookmaker": "winwin",
+    "equipe_1": "Colchester United",
+    "equipe_2": "Port Vale",
+    "1X2": {
+      "V2": "2.2",
+      "X": "3.2",
+      "V1": "3.205"
+    },
+    "Total_2.5": {
+      "Plus de": "1.97",
+      "Moins de": "1.77"
+    },
+    "url": "https://winwin.bet/fr/line/football",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
+    "statut": "ok",
+    "debut": "2026-12-15T19:45:00+00:00",
+    "competition": "Angleterre. Ligue 2",
+    "competition_en": "England. League Two",
+    "competition_id": 24637,
+    "equipe_1_en": "Colchester United",
+    "equipe_2_en": "Port Vale",
+    "Double_Chance": {
+      "12": "1.3",
+      "2X": "1.3",
+      "1X": "1.6"
     },
     "BTTS": {
       "Oui": "1.75",
@@ -3144,103 +2945,301 @@
     },
     "Totals": {
       "2.5": {
-        "Moins de": "1.83",
-        "Plus de": "1.909"
+        "Moins de": "1.77",
+        "Plus de": "1.97"
       },
       "1.5": {
-        "Plus de": "1.25",
-        "Moins de": "3.28"
+        "Plus de": "1.27",
+        "Moins de": "3.14"
       },
       "2": {
-        "Plus de": "1.41",
-        "Moins de": "2.56"
+        "Plus de": "1.45",
+        "Moins de": "2.42"
       },
       "3": {
-        "Plus de": "2.56",
-        "Moins de": "1.41"
+        "Plus de": "2.68",
+        "Moins de": "1.37"
       },
       "3.5": {
-        "Plus de": "3.14",
-        "Moins de": "1.27"
+        "Plus de": "3.34",
+        "Moins de": "1.24"
       }
     },
     "Handicap": {
-      "2 (0)": "1.41",
-      "1 (0)": "2.74",
-      "1 (-1)": "7.6",
-      "2 (-1)": "2.7",
-      "1 (+1)": "1.36",
-      "2 (+1)": "1.027",
-      "1 (-1.5)": "8.7",
-      "2 (-1.5)": "3.5",
-      "1 (+1.5)": "1.22",
-      "2 (+1.5)": "1.009"
+      "2 (0)": "1.57",
+      "1 (0)": "2.27",
+      "1 (-1)": "6",
+      "2 (-1)": "3.34",
+      "1 (+1)": "1.24",
+      "2 (+1)": "1.065",
+      "1 (-1.5)": "7.1",
+      "2 (-1.5)": "4.25",
+      "1 (+1.5)": "1.149",
+      "2 (+1.5)": "1.037"
     }
   },
   {
     "bookmaker": "winwin",
-    "equipe_1": "Benfica",
-    "equipe_2": "Braga",
+    "equipe_1": "Bologna1909",
+    "equipe_2": "Cittàdi Palermo",
     "1X2": {
-      "V1": "1.454",
-      "X": "5.1",
-      "V2": "6.79"
+      "V1": "1.64",
+      "X": "4.275",
+      "V2": "5.48"
     },
     "Total_2.5": {
-      "Plus de": "1.48",
-      "Moins de": "2.595"
+      "Plus de": "1.839",
+      "Moins de": "2.074"
     },
     "url": "https://winwin.bet/fr/line/football",
-    "derniere_maj": "2026-12-14T13:02:27.661515+00:00",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
     "statut": "ok",
-    "debut": "2026-12-14T20:15:00+00:00",
-    "competition": "Portugal. Primeira Liga",
-    "competition_en": "Portugal. Primeira Liga",
-    "competition_id": 3007689,
-    "equipe_1_en": "Benfica",
-    "equipe_2_en": "Braga",
+    "debut": "2026-12-15T20:00:00+00:00",
+    "competition": "Coupe d`Italie",
+    "competition_en": "Coppa Italia",
+    "competition_id": 127759,
+    "equipe_1_en": "Bologna 1909",
+    "equipe_2_en": "Citta di Palermo",
     "Double_Chance": {
-      "1X": "1.125",
-      "12": "1.19",
-      "2X": "2.871"
+      "1X": "1.178",
+      "12": "1.254",
+      "2X": "2.373"
     },
     "BTTS": {
-      "Oui": "1.63",
-      "Non": "2.142"
+      "Oui": "1.79",
+      "Non": "1.937"
     },
     "Totals": {
-      "3.5": {
-        "Moins de": "1.703",
-        "Plus de": "2.253"
-      },
       "2.5": {
-        "Plus de": "1.48",
-        "Moins de": "2.595"
+        "Plus de": "1.839",
+        "Moins de": "2.074"
+      },
+      "1.5": {
+        "Plus de": "1.231",
+        "Moins de": "3.935"
+      },
+      "2": {
+        "Plus de": "1.377",
+        "Moins de": "3.075"
       },
       "3": {
-        "Plus de": "1.761",
-        "Moins de": "2.076"
+        "Plus de": "2.364",
+        "Moins de": "1.61"
       },
-      "4": {
-        "Plus de": "3.06",
-        "Moins de": "1.385"
-      },
-      "4.5": {
-        "Plus de": "3.65",
-        "Moins de": "1.273"
+      "3.5": {
+        "Plus de": "2.978",
+        "Moins de": "1.39"
       }
     },
     "Handicap": {
-      "2 (+1.5)": "1.762",
-      "1 (-1.5)": "2.158",
-      "1 (0)": "1.13",
-      "2 (0)": "4.99",
-      "1 (-1)": "1.639",
-      "2 (+1)": "2.199",
-      "1 (-2)": "2.975",
-      "2 (+2)": "1.393",
-      "1 (-2.5)": "3.54",
-      "2 (+2.5)": "1.274"
+      "2 (+1.5)": "1.506",
+      "1 (-1.5)": "2.764",
+      "1 (0)": "1.23",
+      "2 (0)": "3.95",
+      "1 (-1)": "2.042",
+      "2 (+1)": "1.782",
+      "1 (-2)": "4.515",
+      "2 (+2)": "1.205",
+      "1 (-2.5)": "5.27",
+      "2 (+2.5)": "1.141"
+    }
+  },
+  {
+    "bookmaker": "winwin",
+    "equipe_1": "Antequera",
+    "equipe_2": "Villarreal",
+    "1X2": {
+      "V2": "1.39",
+      "X": "5.15",
+      "V1": "7.8"
+    },
+    "Total_2.5": {
+      "Plus de": "1.48",
+      "Moins de": "2.41"
+    },
+    "url": "https://winwin.bet/fr/line/football",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
+    "statut": "ok",
+    "debut": "2026-12-15T20:00:00+00:00",
+    "competition": "Espagne. Coupe du Roi",
+    "competition_en": "Spain Copa del Rey",
+    "competition_id": 119243,
+    "equipe_1_en": "Antequera",
+    "equipe_2_en": "Villarreal",
+    "Double_Chance": {
+      "2X": "1.089",
+      "12": "1.175",
+      "1X": "3.125"
+    },
+    "BTTS": {
+      "Oui": "1.73",
+      "Non": "2.012"
+    },
+    "Totals": {
+      "3.5": {
+        "Moins de": "1.63",
+        "Plus de": "2.29"
+      },
+      "2.5": {
+        "Plus de": "1.48",
+        "Moins de": "2.41"
+      },
+      "3": {
+        "Plus de": "1.77",
+        "Moins de": "1.95"
+      },
+      "4": {
+        "Plus de": "3.125",
+        "Moins de": "1.32"
+      },
+      "4.5": {
+        "Plus de": "3.68",
+        "Moins de": "1.222"
+      }
+    },
+    "Handicap": {
+      "1 (+1.5)": "1.81",
+      "2 (-1.5)": "2",
+      "1 (0)": "5.55",
+      "2 (0)": "1.09",
+      "2 (-1)": "1.52",
+      "1 (+1)": "2.375",
+      "2 (-2)": "2.62",
+      "1 (+2)": "1.43",
+      "2 (-2.5)": "3.18",
+      "1 (+2.5)": "1.285"
+    }
+  },
+  {
+    "bookmaker": "winwin",
+    "equipe_1": "Cartagena",
+    "equipe_2": "Séville",
+    "1X2": {
+      "V2": "1.64",
+      "X": "4.35",
+      "V1": "4.94"
+    },
+    "Total_2.5": {
+      "Plus de": "1.53",
+      "Moins de": "2.29"
+    },
+    "url": "https://winwin.bet/fr/line/football",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
+    "statut": "ok",
+    "debut": "2026-12-15T20:00:00+00:00",
+    "competition": "Espagne. Coupe du Roi",
+    "competition_en": "Spain Copa del Rey",
+    "competition_id": 119243,
+    "equipe_1_en": "Cartagena",
+    "equipe_2_en": "Sevilla",
+    "Double_Chance": {
+      "2X": "1.181",
+      "12": "1.23",
+      "1X": "2.34"
+    },
+    "BTTS": {
+      "Oui": "1.6",
+      "Non": "2.22"
+    },
+    "Totals": {
+      "2.5": {
+        "Plus de": "1.53",
+        "Moins de": "2.29"
+      },
+      "1.5": {
+        "Plus de": "1.127",
+        "Moins de": "4.6"
+      },
+      "2": {
+        "Plus de": "1.197",
+        "Moins de": "3.74"
+      },
+      "3": {
+        "Plus de": "1.87",
+        "Moins de": "1.84"
+      },
+      "3.5": {
+        "Plus de": "2.44",
+        "Moins de": "1.56"
+      }
+    },
+    "Handicap": {
+      "1 (+1.5)": "1.46",
+      "2 (-1.5)": "2.53",
+      "1 (0)": "3.66",
+      "2 (0)": "1.23",
+      "2 (-1)": "2",
+      "1 (+1)": "1.81",
+      "2 (-2)": "3.92",
+      "1 (+2)": "1.195",
+      "2 (-2.5)": "4.55",
+      "1 (+2.5)": "1.13"
+    }
+  },
+  {
+    "bookmaker": "winwin",
+    "equipe_1": "Real Zaragoza",
+    "equipe_2": "Barcelone",
+    "1X2": {
+      "V2": "1.119",
+      "X": "11.3",
+      "V1": "23"
+    },
+    "Total_2.5": {
+      "Plus de": null,
+      "Moins de": null
+    },
+    "url": "https://winwin.bet/fr/line/football",
+    "derniere_maj": "2026-12-15T12:00:28.117738+00:00",
+    "statut": "ok",
+    "debut": "2026-12-15T20:00:00+00:00",
+    "competition": "Espagne. Coupe du Roi",
+    "competition_en": "Spain Copa del Rey",
+    "competition_id": 119243,
+    "equipe_1_en": "Real Zaragoza",
+    "equipe_2_en": "Barcelona",
+    "Double_Chance": {
+      "2X": "1.005",
+      "12": "1.061",
+      "1X": "7.3"
+    },
+    "BTTS": {
+      "Oui": "1.77",
+      "Non": "1.961"
+    },
+    "Totals": {
+      "4.5": {
+        "Moins de": "1.787",
+        "Plus de": "2.145"
+      },
+      "3.5": {
+        "Plus de": "1.496",
+        "Moins de": "2.575"
+      },
+      "4": {
+        "Plus de": "1.732",
+        "Moins de": "2.139"
+      },
+      "5": {
+        "Plus de": "2.754",
+        "Moins de": "1.469"
+      },
+      "5.5": {
+        "Plus de": "3.2",
+        "Moins de": "1.346"
+      }
+    },
+    "Handicap": {
+      "2 (-2.5)": "1.795",
+      "1 (+2.5)": "2.134",
+      "2 (-1.5)": "1.303",
+      "1 (+1.5)": "3.345",
+      "2 (-2)": "1.434",
+      "1 (+2)": "2.828",
+      "2 (-3)": "2.148",
+      "1 (+3)": "1.729",
+      "2 (-3.5)": "2.56",
+      "1 (+3.5)": "1.505"
     }
   }
 ]
